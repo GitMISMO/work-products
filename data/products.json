@@ -1688,26 +1688,35 @@
     },
     {
       "id": "mortgage-insurance-estimated-rate-quote-api",
-      "title": "Mortgage Insurance Estimated Rate Quote API",
-      "summary": "MISMO® announced revisions to the MI Estimated Rate Quote API for a 30-day public comment period, open through October 29, 2026. The public comment period allows those who participated in the proposal at least 30-days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 1,
+      "title": "MI Estimated Rate Quote JSON API Annual Maintenance",
+      "summary": "The JSON Estimated Rate Quote is designed to provide lenders with the MI Rate prior to submitting an MI Order. Generally this type of rate quote is used early in the process to obtain a rate quote for disclosure. The JSON Estimated Rate Quote was created for trading partners who would like to utilize a more lightweight REST Based API transaction than the XML Estimated Rate Quote.",
+      "category": "APIs",
+      "version": "WR2025-03",
+      "status": "Candidate Recommendation",
+      "published": "2026-12-01",
+      "license": 4,
       "membersOnly": false,
       "libraryUrl": "https://www.mismo.org/viewdocument/mi-rate-quote-api-comment-period-ve",
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
         {
-          "name": "MISMO 3.5 JSON MI Estimated Rate Quote 20260921 CommentPeriod (ZIP)",
-          "file": "mismo-3-5-json-mi-estimated-rate-quote-20260921-commentperio-028495f3d1.zip",
-          "url": "https://resources.mismo.org/work-products/files/mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-mi-estimated-rate-quote-20260921-commentperio-028495f3d1.zip",
-          "bytes": 95885
+          "name": "MISMO 3.5 JSON Estimated Rate Quote API I-Guide 20261030 CR (XLSX)",
+          "file": "mismo-3-5-json-estimated-rate-quote-api-i-guide-20261030-cr.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-estimated-rate-quote-api-i-guide-20261030-cr.xlsx",
+          "bytes": 96910
+        },
+        {
+          "name": "MISMO 3.5 JSON MI Estimated Rate Quote 20261030 CR (ZIP)",
+          "file": "mismo-3-5-json-mi-estimated-rate-quote-20261030-cr.zip",
+          "url": "https://resources.mismo.org/work-products/files/mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-mi-estimated-rate-quote-20261030-cr.zip",
+          "bytes": 21671
         }
       ],
-      "aliases": []
+      "aliases": [
+        "Mortgage Insurance Estimated Rate Quote API"
+      ],
+      "ticket": "WR2025_03"
     },
     {
       "id": "data-governance-and-management-resources-v2",
