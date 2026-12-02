@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:22:39Z",
+  "updated": "2026-12-02T20:40:14Z",
   "source": "MISMO Manufacturing System",
   "count": 129,
   "products": [
@@ -1510,7 +1510,7 @@
       "published": "2026-12-01",
       "license": 4,
       "membersOnly": false,
-      "libraryUrl": "https://www.mismo.org/viewdocument/mi-rate-quote-api-comment-period-ve",
+      "libraryUrl": "https://www.mismo.org/viewdocument/mi-estimated-rate-quote-json-api",
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
