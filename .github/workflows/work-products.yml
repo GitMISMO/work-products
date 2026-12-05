@@ -47,9 +47,5 @@ jobs:
       - name: Build catalog.json
         run: node .github/wp/build-catalog.mjs
       - name: Save
-        run: |
-          git config user.name "MMS Work Products"; git config user.email "workrequests@mismo.org"
-          git add -A
-          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
-          git commit -q -m "Work products: catalog.json rebuilt"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1
+        # Pushes this run's changes; if main moved meanwhile, rebuilds catalog.json and checks.json from the newest main first (CN-206).
+        run: bash .github/wp/save.sh
