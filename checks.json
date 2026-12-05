@@ -1,13 +1,7 @@
 {
-  "at": "2026-12-05T20:41:18Z",
+  "at": "2026-12-05T21:08:22Z",
   "products": 129,
   "filesWithoutLicense": [],
-  "badFiles": [
-    {
-      "id": "logical-data-model-3-6",
-      "file": "v3-6-logical-data-model-cr-bff032918b.zip",
-      "problem": "does not start with \"PK\""
-    }
-  ],
+  "badFiles": [],
   "unlistedFiles": []
 }
