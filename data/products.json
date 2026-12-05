@@ -3735,11 +3735,11 @@
     {
       "id": "avm-testing-guidance",
       "title": "Automated Valuation Model Testing Guidance and Best Practices",
-      "summary": "MISMO® announced the release of the Automated Valuation Model Testing Guidance and Best Practices as Final on September 29, 2026.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
+      "summary": "MISMO® published the Automated Valuation Model Testing Guidance and Best Practices as Final on September 29, 2026. Prepared by the MISMO Automated Valuation Model Development Workgroup, it gives guidance and best practices for testing automated valuation models.",
+      "category": "Guides and Guidelines",
+      "version": "WR2024-18",
+      "status": "Final",
+      "published": "2026-11-03",
       "license": 2,
       "membersOnly": false,
       "libraryUrl": "https://www.mismo.org/viewdocument/automated-valuation-model-testing-guidance-and-best-practices",
@@ -3748,12 +3748,16 @@
       "files": [
         {
           "name": "AVM Testing Guidance and Best Practices 09.28.26 Final (DOCX)",
-          "file": "avm-testing-guidance-and-best-practices-09-28-26-final-2cdf695440.docx",
-          "url": "https://resources.mismo.org/work-products/files/avm-testing-guidance/avm-testing-guidance-and-best-practices-09-28-26-final-2cdf695440.docx",
+          "file": "avm-testing-guidance-and-best-practices-09-28-26-final.docx",
+          "url": "https://resources.mismo.org/work-products/files/avm-testing-guidance/avm-testing-guidance-and-best-practices-09-28-26-final.docx",
           "bytes": 217346
         }
       ],
-      "aliases": []
+      "aliases": [
+        "AVM Testing Guidance",
+        "AVM Accuracy Testing"
+      ],
+      "ticket": "WR2024_18_03"
     }
   ]
 }
