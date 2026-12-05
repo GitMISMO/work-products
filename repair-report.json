@@ -1,33 +1,29 @@
 {
-  "at": "2026-11-29T01:53:34Z",
+  "at": "2026-12-05T20:41:17Z",
   "source": "https://higherlogicdownload.s3.amazonaws.com/MISMO/b0af7660-1193-44cf-ad90-4073559f7527/UploadedImages/Standards_Downloads/",
   "checked": {
-    "files": 260,
-    "zips": 155
+    "files": 258,
+    "zips": 152
   },
-  "fixed": [],
-  "failed": [
+  "fixed": [
     {
       "id": "mismo-version-3-6-1-reference-model",
       "file": "mismo-reference-model-v3-6-1-cr-non-member-1b3d7ede52.zip",
       "problem": "does not start with \"PK\"",
       "savedBytes": 15287791,
-      "why": "the original does not start with \"PK\""
+      "from": "incoming",
+      "bytes": 20530671
     },
     {
       "id": "mismo-version-3-6",
       "file": "mismo-reference-model-version-3-6-cr-77014ba9cc.zip",
       "problem": "does not start with \"PK\"",
       "savedBytes": 13768218,
-      "why": "the original does not start with \"PK\""
-    },
-    {
-      "id": "logical-data-model-3-6",
-      "file": "v3-6-logical-data-model-cr-bff032918b.zip",
-      "problem": "does not start with \"PK\"",
-      "savedBytes": 2647648,
-      "why": "the original does not start with \"PK\""
-    },
+      "from": "incoming",
+      "bytes": 19011098
+    }
+  ],
+  "failed": [
     {
       "id": "logical-data-model-3-6",
       "file": "v3-6-logical-data-model-cr-bff032918b.zip",
@@ -36,18 +32,5 @@
       "why": "the original does not start with \"PK\""
     }
   ],
-  "comment": [
-    {
-      "wr": "WR2026_01",
-      "file": "enhanced-ldd-v3-6-4-b380.xlsx",
-      "bytes": 54427289,
-      "saved": true
-    },
-    {
-      "wr": "WR2026_01",
-      "file": "uniqueid-matrix-v3-6-4-b380.xlsb",
-      "bytes": 39242869,
-      "saved": true
-    }
-  ]
+  "comment": []
 }
