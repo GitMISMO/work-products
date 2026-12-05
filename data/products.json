@@ -253,18 +253,6 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://resources.mismo.org/work-products/files/appraisal-procurement-dataset-specification/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/appraisal-procurement-dataset-specification/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
-        {
           "name": "PaVS Appraisal Procurement Dataset Specification v1.2 04.27.26 (XLSX)",
           "file": "pavs-appraisal-procurement-dataset-specification-v1-2-04-27--3aabb465ba.xlsx",
           "url": "https://resources.mismo.org/work-products/files/appraisal-procurement-dataset-specification/pavs-appraisal-procurement-dataset-specification-v1-2-04-27--3aabb465ba.xlsx",
