@@ -64,6 +64,7 @@ for (const p of d.products || []) {
   const names = new Set(); listed.set(p.id, names);
   for (const f of p.files || []) {
     const key = `${p.id}/${f.file}`; names.add(f.file);
+    if (rec.files[key]) continue;   /* the same file listed twice on one product (20 were, Dec 6, 2026) */
     try {
       if (!SAFE.test(f.file || '')) throw new Error('is not a file name a release takes');
       const lp = path.join('files', p.id, f.file), buf = fs.existsSync(lp) ? fs.readFileSync(lp) : null;
