@@ -1,0 +1,1672 @@
+{
+  "updated": "2026-12-06T17:29:30Z",
+  "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
+  "files": {
+    "va-form-26-1805-va-request-for-determination-of-reasonable-value/mismo-va-form-26-1805-dataset-version-1-0-10-16-26-cp-165c5a49e2.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-1805-va-request-for-determination-of-reasonable-value/mismo-va-form-26-1805-dataset-version-1-0-10-16-26-cp-165c5a49e2.xlsx",
+      "bytes": 1606189,
+      "sha256": "eb053dcd735f2cde8434d170e67fba9b3077e9c07dd20ce260306fe535c867cb",
+      "assetId": 841857215,
+      "at": "2026-12-06T17:23:52Z"
+    },
+    "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip",
+      "bytes": 212004,
+      "sha256": "b3951d8812a8d96ab6ce5c65c3e698178ce606db72985e9e3a98810786474b8b",
+      "assetId": 841857358,
+      "at": "2026-12-06T17:23:54Z"
+    },
+    "title-order-dataset-specification-part-b/title-and-closing-dataset-specification-11-5-2026-cp-9a81b6de3a.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/title-order-dataset-specification-part-b/title-and-closing-dataset-specification-11-5-2026-cp-9a81b6de3a.zip",
+      "bytes": 18451119,
+      "sha256": "c0286c94d139b5a482b6d7f44af4507e9d59bedc7f197909a990e5b4cdff720c",
+      "assetId": 841857456,
+      "at": "2026-12-06T17:23:57Z"
+    },
+    "mortgage-insurance-activation-api/mismo-3-5-json-mi-activation-api-cr-57e20671ef.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-insurance-activation-api/mismo-3-5-json-mi-activation-api-cr-57e20671ef.zip",
+      "bytes": 68186,
+      "sha256": "1b50265419900e02980df7c02c0bd78511a72bc8f28c04a0ae8f6b8943d57712",
+      "assetId": 841857592,
+      "at": "2026-12-06T17:23:58Z"
+    },
+    "mismo-version-3-0/reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-0/reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
+      "bytes": 243014,
+      "sha256": "dad14cd504da190f5fe8e5976fc8f665d6f1edf260af8a58750460a265994327",
+      "assetId": 841857907,
+      "at": "2026-12-06T17:24:01Z"
+    },
+    "mismo-version-3-0/v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-0/v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
+      "bytes": 937417,
+      "sha256": "26a2db2fdde803f193bae07f5c48bbec5158651c1d346fd284aa40beaa266096",
+      "assetId": 841858009,
+      "at": "2026-12-06T17:24:03Z"
+    },
+    "remote-online-notarization-ron-standards-v1/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-ron-standards-v1/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
+      "bytes": 423606,
+      "sha256": "1b441463e242379a08d4cd1578084d122f807b1450817bdaa98d98bca3a06393",
+      "assetId": 841858157,
+      "at": "2026-12-06T17:24:05Z"
+    },
+    "va-form-26-8937-verification-of-va-benefits/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-8937-verification-of-va-benefits/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841858287,
+      "at": "2026-12-06T17:24:07Z"
+    },
+    "va-form-26-8937-verification-of-va-benefits/va-verification-of-benefits-form-26-8937-final-c8a8c17426.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-8937-verification-of-va-benefits/va-verification-of-benefits-form-26-8937-final-c8a8c17426.zip",
+      "bytes": 2343113,
+      "sha256": "c626e2e642f6dadf70ecb7e78ded06801fe508797d7fc18a4638cc34e8a02dd7",
+      "assetId": 841858368,
+      "at": "2026-12-06T17:24:08Z"
+    },
+    "mismo-engineering-guideline-meg-0042/meg-0016-v1-3-66fd20d789.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-0042/meg-0016-v1-3-66fd20d789.docx",
+      "bytes": 51072,
+      "sha256": "e743fa610d62388479801586f4e1fc773186f69377371072c9c1a07c932a52a2",
+      "assetId": 841858514,
+      "at": "2026-12-06T17:24:10Z"
+    },
+    "mismo-engineering-guideline-meg-0042/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-0042/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
+      "bytes": 148482,
+      "sha256": "088d07cbb0f2fccf5722d1adb3e2b4744770843bd54c767c4e8d59e209eb1f63",
+      "assetId": 841858550,
+      "at": "2026-12-06T17:24:10Z"
+    },
+    "appraisal-procurement-dataset-specification/pavs-appraisal-procurement-dataset-specification-v1-2-04-27--3aabb465ba.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/appraisal-procurement-dataset-specification/pavs-appraisal-procurement-dataset-specification-v1-2-04-27--3aabb465ba.xlsx",
+      "bytes": 1611836,
+      "sha256": "7e7412dd1790b99d8053a6874422289287edd2b6c60a092a6ca364c10106732c",
+      "assetId": 841858603,
+      "at": "2026-12-06T17:24:12Z"
+    },
+    "industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
+      "bytes": 1324468,
+      "sha256": "89792c083972b3c4d3719b24063998dd18c732322f7a3c0c189c3a9261a32adf",
+      "assetId": 841858685,
+      "at": "2026-12-06T17:24:13Z"
+    },
+    "industry-loan-application-dataset-ilad-2-5-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841858720,
+      "at": "2026-12-06T17:24:14Z"
+    },
+    "industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-v2-5-0-cr-27e174778e.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-v2-5-0-cr-27e174778e.zip",
+      "bytes": 1945509,
+      "sha256": "b3271156ce0edcbe588434f14406e7bb7cf2620d640fe184f1123dc7853cd2b1",
+      "assetId": 841858764,
+      "at": "2026-12-06T17:24:15Z"
+    },
+    "mismo-version-3-6-1-reference-model/mismo-reference-model-v3-6-1-cr-non-member-1b3d7ede52.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-6-1-reference-model/mismo-reference-model-v3-6-1-cr-non-member-1b3d7ede52.zip",
+      "bytes": 20530671,
+      "sha256": "68418954d3bb3d624fffdc9df3217a9c9d05f5615642a509e9b79977f0031dcf",
+      "assetId": 841858882,
+      "at": "2026-12-06T17:24:17Z"
+    },
+    "mortgage-insurance-implementation-guide-for-v3-3-and-v3-3-1-aug-2018/mismo-mi-implementation-guide-version-3-3-and-3-3-1-february-22-2022.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-insurance-implementation-guide-for-v3-3-and-v3-3-1-aug-2018/mismo-mi-implementation-guide-version-3-3-and-3-3-1-february-22-2022.xlsx",
+      "bytes": 1434947,
+      "sha256": "2c5d8e4fefd2cb5c9f7bbe452c043c90b9a286697a72f27f5a9203242e112477",
+      "assetId": 841858989,
+      "at": "2026-12-06T17:24:19Z"
+    },
+    "mismo-version-3-3-1/v3-3-1b307-cr-2015-01-06-publication-5e91aa1484.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-3-1/v3-3-1b307-cr-2015-01-06-publication-5e91aa1484.zip",
+      "bytes": 16970646,
+      "sha256": "0896dd8ce34c2e523bfd0815b4428cd433826654ac21a1472e102dcf5673b1c9",
+      "assetId": 841859083,
+      "at": "2026-12-06T17:24:21Z"
+    },
+    "mismo-version-3-3-1/v3-3-1b307-cr-2015-01-06-ldd-4ff8c55500.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-3-1/v3-3-1b307-cr-2015-01-06-ldd-4ff8c55500.zip",
+      "bytes": 7454370,
+      "sha256": "d8caf5b0f5faa63581d76c81a11ff3a22205b7f171be572117a5f08a7f753770",
+      "assetId": 841859155,
+      "at": "2026-12-06T17:24:22Z"
+    },
+    "mismo-version-3-3-1/mismo-v3-3-1-releasenotes-ad243836d1.doc": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-3-1/mismo-v3-3-1-releasenotes-ad243836d1.doc",
+      "bytes": 3641344,
+      "sha256": "8a19b3300cf62d78b0bcefc0a9c0a684b3e19e035843a5727627ca2dad2b2c02",
+      "assetId": 841859220,
+      "at": "2026-12-06T17:24:23Z"
+    },
+    "mismo-version-1/aus-v1-0-52fd3e0425.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/aus-v1-0-52fd3e0425.zip",
+      "bytes": 238626,
+      "sha256": "9842ce18b99b99df9a8c391545060edc11f5d7833d9e4959cf749baffc6a5379",
+      "assetId": 841859338,
+      "at": "2026-12-06T17:24:25Z"
+    },
+    "mismo-version-1/credit-reporting-v1-0-90b488a656.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/credit-reporting-v1-0-90b488a656.zip",
+      "bytes": 162033,
+      "sha256": "2fe57d1d3a70ea7ec6ea33f8498754586fe4863cf20deb0f9c386f36bad88cc8",
+      "assetId": 841859376,
+      "at": "2026-12-06T17:24:26Z"
+    },
+    "mismo-version-1/mortgage-insurance-application-v1-0-51eb1f4b03.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/mortgage-insurance-application-v1-0-51eb1f4b03.zip",
+      "bytes": 113309,
+      "sha256": "c9f64149cce9a7031e518a9094496db1abff90ad326abe09f52ac06aa2bfdfaa",
+      "assetId": 841859411,
+      "at": "2026-12-06T17:24:26Z"
+    },
+    "mismo-version-1/credit-reporting-v1-0-1-48d97e2d99.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/credit-reporting-v1-0-1-48d97e2d99.zip",
+      "bytes": 81304,
+      "sha256": "233b093b358f94bf02c5d79c3b3aa0b2d7e3e369603eb52c40800173cecc82d0",
+      "assetId": 841859468,
+      "at": "2026-12-06T17:24:27Z"
+    },
+    "mismo-version-1/aus-v1-1-53a1ae80a2.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/aus-v1-1-53a1ae80a2.zip",
+      "bytes": 107516,
+      "sha256": "a008d76c6c7e1181a7da9d1519ca46c42d1596f4f97585d270d8cad3069d2e25",
+      "assetId": 841859502,
+      "at": "2026-12-06T17:24:27Z"
+    },
+    "mismo-version-1/credit-reporting-v1-1-657b2eda84.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/credit-reporting-v1-1-657b2eda84.zip",
+      "bytes": 76491,
+      "sha256": "8c08bf6ac2a21f61df4e546840db3cb02ebcb3c182b1ad3ef2e6f54e19ac72da",
+      "assetId": 841859537,
+      "at": "2026-12-06T17:24:28Z"
+    },
+    "mismo-version-1/mi-loan-boarding-v1-1-d40788cf64.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/mi-loan-boarding-v1-1-d40788cf64.zip",
+      "bytes": 31261,
+      "sha256": "2151ec68f1a35827bd481829badca64e84c139266817be792e2a01ccd5554a22",
+      "assetId": 841859578,
+      "at": "2026-12-06T17:24:29Z"
+    },
+    "mismo-version-1/mortgage-insurance-application-v1-1-cdbe1b16d6.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/mortgage-insurance-application-v1-1-cdbe1b16d6.zip",
+      "bytes": 60849,
+      "sha256": "1119bdca359ecb827ea08dea83a2032b0a9b9688285d287dd7b4a320736dc70d",
+      "assetId": 841859609,
+      "at": "2026-12-06T17:24:29Z"
+    },
+    "mismo-version-1/secondary-v1-1-a2e583a82b.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/secondary-v1-1-a2e583a82b.zip",
+      "bytes": 35982,
+      "sha256": "2b4754e089cbebb3f7316d2977f135043e6ebc687d22f63ddcb1d812bb825cdb",
+      "assetId": 841859655,
+      "at": "2026-12-06T17:24:30Z"
+    },
+    "mismo-version-1/service-order-v1-1-8d6ef5532c.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-1/service-order-v1-1-8d6ef5532c.zip",
+      "bytes": 16612,
+      "sha256": "3425d482069274d148e559f80598fb7de76ae4c64f9741dd698df63f6fb96ef0",
+      "assetId": 841859707,
+      "at": "2026-12-06T17:24:31Z"
+    },
+    "business-glossary-user-guide/business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/business-glossary-user-guide/business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
+      "bytes": 2163609,
+      "sha256": "47db031ab50282fcdac5d59bbd95994dd7e0a787fa7314dad5f18f244108f015",
+      "assetId": 841859798,
+      "at": "2026-12-06T17:24:32Z"
+    },
+    "loan-boarding-data-segment-of-the-industry-transfer-of-servicing-dataset-itsd/mismo-loan-boarding-data-segment-of-itsd-version-1-1-0827202-f0980d5da5.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/loan-boarding-data-segment-of-the-industry-transfer-of-servicing-dataset-itsd/mismo-loan-boarding-data-segment-of-itsd-version-1-1-0827202-f0980d5da5.xlsx",
+      "bytes": 1150522,
+      "sha256": "abe583d6144213680267d5046c20f5cc5c1b2a62ba2d29f7503c2c6ac31a320e",
+      "assetId": 841859886,
+      "at": "2026-12-06T17:24:35Z"
+    },
+    "version-3-implementation-guides/mismo-v3-xml-reference-model-general-iguide-cp-58b56c7a4e.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/version-3-implementation-guides/mismo-v3-xml-reference-model-general-iguide-cp-58b56c7a4e.docx",
+      "bytes": 2450334,
+      "sha256": "3776c92fe6c097522735bdd6028da8161e40f3844f611d9cc1289d173b1630dc",
+      "assetId": 841860029,
+      "at": "2026-12-06T17:24:36Z"
+    },
+    "v3-5-property-and-valuation-services-implementation-guide/v3-5-property-and-valuation-services-implementation-guide-f-50f1830c12.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/v3-5-property-and-valuation-services-implementation-guide/v3-5-property-and-valuation-services-implementation-guide-f-50f1830c12.docx",
+      "bytes": 867835,
+      "sha256": "91a874b22c9d409fa14a1c3798d0595c4ce132a43fa0375f311c02fd88afe89a",
+      "assetId": 841860134,
+      "at": "2026-12-06T17:24:38Z"
+    },
+    "servicing-transfer-phase-2-loan-boarding-dataset-schema-wrapper-file/mismo-sd-v1-0-wrapper-files-20260422-cr-2b10dff5c4.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-phase-2-loan-boarding-dataset-schema-wrapper-file/mismo-sd-v1-0-wrapper-files-20260422-cr-2b10dff5c4.zip",
+      "bytes": 734658,
+      "sha256": "6c39aafb9611167b3fd4e639982edc5bc08fc3b3d0a29ac7c456e41542c14448",
+      "assetId": 841860263,
+      "at": "2026-12-06T17:24:40Z"
+    },
+    "mortgage-insurance-implementation-guide-for-v3-4/mi-v3-4-iguide-wrapper-files-20260629-8bb202f0d9.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-insurance-implementation-guide-for-v3-4/mi-v3-4-iguide-wrapper-files-20260629-8bb202f0d9.zip",
+      "bytes": 2856720,
+      "sha256": "2e77015145ee36ff670df6ef93c1d4427e1187bad9f549b8cd69b1ef37b4a0fc",
+      "assetId": 841860365,
+      "at": "2026-12-06T17:24:42Z"
+    },
+    "artificial-intelligence-glossary/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
+      "bytes": 1324468,
+      "sha256": "89792c083972b3c4d3719b24063998dd18c732322f7a3c0c189c3a9261a32adf",
+      "assetId": 841860476,
+      "at": "2026-12-06T17:24:44Z"
+    },
+    "artificial-intelligence-glossary/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841860510,
+      "at": "2026-12-06T17:24:44Z"
+    },
+    "artificial-intelligence-glossary/wr2024-14-aiglossary-vcr-f1c5ada964.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/wr2024-14-aiglossary-vcr-f1c5ada964.zip",
+      "bytes": 216975,
+      "sha256": "fba4c35ebe0e42fee995cb9f67a7f50428660b0a10509673dfc76d059c5b58a5",
+      "assetId": 841860547,
+      "at": "2026-12-06T17:24:45Z"
+    },
+    "smart-doc-components/wr2024-28-smartdoc-v1-02iguide-v2-4-vcr-ef2975edbc.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-components/wr2024-28-smartdoc-v1-02iguide-v2-4-vcr-ef2975edbc.zip",
+      "bytes": 2084440,
+      "sha256": "4448e3206bd696fbb2460251454459204cca031191c81512dcdb00445a90272c",
+      "assetId": 841860672,
+      "at": "2026-12-06T17:24:47Z"
+    },
+    "smart-doc-components/wr2022-22-wr2022-24-wr2023-01-smartdociguideupdates-20240613-78ba352f33.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-components/wr2022-22-wr2022-24-wr2023-01-smartdociguideupdates-20240613-78ba352f33.zip",
+      "bytes": 769638,
+      "sha256": "1c455a3e3c9e2d50023eb30be8689f976280f8b673ae4f2f9fd4f06957607f04",
+      "assetId": 841860740,
+      "at": "2026-12-06T17:24:48Z"
+    },
+    "smart-doc-components/fnma-smart-doc-validator-patent-0d0b1ef2a8.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-components/fnma-smart-doc-validator-patent-0d0b1ef2a8.pdf",
+      "bytes": 636765,
+      "sha256": "a494ba26b622f015568be937ad209c2ec5bc8dff4bb1e74675312c734846d5df",
+      "assetId": 841860789,
+      "at": "2026-12-06T17:24:48Z"
+    },
+    "smart-doc-components/emortgage-smart-doc-faqs-v-1-0-4d6f7667fb.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-components/emortgage-smart-doc-faqs-v-1-0-4d6f7667fb.pdf",
+      "bytes": 115785,
+      "sha256": "70b06a36aab560f00801749616b46edeac95e2d47ee830870fef30475ceffee3",
+      "assetId": 841860818,
+      "at": "2026-12-06T17:24:49Z"
+    },
+    "smart-doc-components/emortgage-smart-doc-techoverview-v-1-0-c5054158a1.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-components/emortgage-smart-doc-techoverview-v-1-0-c5054158a1.pdf",
+      "bytes": 182172,
+      "sha256": "e9edf44f5fca445df79af6399b8db51eeb462e29efd7a2e704b5e5045377019a",
+      "assetId": 841860851,
+      "at": "2026-12-06T17:24:50Z"
+    },
+    "smart-doc-components/faqusingmismoversion3withdocuments-09212016-5031ec1b7b.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-components/faqusingmismoversion3withdocuments-09212016-5031ec1b7b.docx",
+      "bytes": 35456,
+      "sha256": "3519065698c659aa88c88bfc43313fb7e6b02a4c9b0297dcfcadc45a524f9c5e",
+      "assetId": 841860873,
+      "at": "2026-12-06T17:24:50Z"
+    },
+    "mismo-engineering-guideline-meg-7/meg-0007-class-words-and-definition-guidelines-v1-5-final-a7a5d3e24b.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-7/meg-0007-class-words-and-definition-guidelines-v1-5-final-a7a5d3e24b.docx",
+      "bytes": 153781,
+      "sha256": "1582fbea7a10538fb62adfe5da977921c1d0286bc28791f273fc2e2d796384ec",
+      "assetId": 841860956,
+      "at": "2026-12-06T17:24:52Z"
+    },
+    "mismo-version-3-4/v3-4-b324-cr-2016-01-28-publication-43cac18774.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-4/v3-4-b324-cr-2016-01-28-publication-43cac18774.zip",
+      "bytes": 12116973,
+      "sha256": "d54cb3660a83da66d0133c0274836ee31742d5de39eaf836beadaf743cc5f43b",
+      "assetId": 841861067,
+      "at": "2026-12-06T17:24:54Z"
+    },
+    "mismo-version-3-4/v3-4-b324-r-2016-01-28-ldd-911707be46.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-4/v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
+      "bytes": 9327980,
+      "sha256": "7edb977782746f1202f746512b1e411448a570ad2bc5fb36e3d9287482c9396e",
+      "assetId": 841861210,
+      "at": "2026-12-06T17:24:56Z"
+    },
+    "mismo-version-3-4/v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-4/v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
+      "bytes": 1607028,
+      "sha256": "95028914418b5d577be58eae78fee076735351fa22555ad060b35f07e32057a9",
+      "assetId": 841861312,
+      "at": "2026-12-06T17:24:58Z"
+    },
+    "housing-counseling-white-paper/housingcounselingwhitepaper-20240726-vcr-2321d85b06.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/housing-counseling-white-paper/housingcounselingwhitepaper-20240726-vcr-2321d85b06.pdf",
+      "bytes": 868866,
+      "sha256": "689a44af3d03aba7ead65b31522834a341dac787e4b2bec69af3e126644c6a74",
+      "assetId": 841861394,
+      "at": "2026-12-06T17:25:00Z"
+    },
+    "irs-form-4506-c-4506-t/4506-c-revised-dataset-specification-and-sample-05082024-0fdcb91529.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/irs-form-4506-c-4506-t/4506-c-revised-dataset-specification-and-sample-05082024-0fdcb91529.zip",
+      "bytes": 2072867,
+      "sha256": "1fb1996f4c2aba869a75de57bdfc730df8b14b4eeacd80e3f9c17afa24245ce1",
+      "assetId": 841861475,
+      "at": "2026-12-06T17:25:02Z"
+    },
+    "smart-doc-version-3/wr-2026-04-smartdocv3iguideupdates-vcp-3df3cff8c7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-version-3/wr-2026-04-smartdocv3iguideupdates-vcp-3df3cff8c7.zip",
+      "bytes": 8842379,
+      "sha256": "7609e02b76a3acda631724e8d5e1da41938e762022823fca1d610921933f136b",
+      "assetId": 841861551,
+      "at": "2026-12-06T17:25:04Z"
+    },
+    "mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx",
+      "bytes": 51072,
+      "sha256": "e743fa610d62388479801586f4e1fc773186f69377371072c9c1a07c932a52a2",
+      "assetId": 841861637,
+      "at": "2026-12-06T17:25:06Z"
+    },
+    "mismo-engineering-guideline-meg-47/meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-47/meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx",
+      "bytes": 54174,
+      "sha256": "24e492d02394a0627fda82b3de83acbed76289b2e8a99c53b6f49568fd6cb310",
+      "assetId": 841861681,
+      "at": "2026-12-06T17:25:06Z"
+    },
+    "bpm-reference-model-toolkit/wr2023-05-bpm-reference-model-toolkit-cr-1-96ef0e998a.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/bpm-reference-model-toolkit/wr2023-05-bpm-reference-model-toolkit-cr-1-96ef0e998a.zip",
+      "bytes": 1271062,
+      "sha256": "35caa2d7f5c8c503f6f38c07e251ed7e9d8195d232facb86e5c89e5a5ca1af42",
+      "assetId": 841861781,
+      "at": "2026-12-06T17:25:08Z"
+    },
+    "mismo-engineering-guidelines-0002-xml-1-0-profile-v1-1-x263610/meg-0002-mismo-xml-1-0-profile-v2-0-final-40b1f23642.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines-0002-xml-1-0-profile-v1-1-x263610/meg-0002-mismo-xml-1-0-profile-v2-0-final-40b1f23642.docx",
+      "bytes": 210247,
+      "sha256": "2e4165c673967fc7da6a5d01eead77d7e9647da746ef8d48cee1e53bfdeecc35",
+      "assetId": 841861848,
+      "at": "2026-12-06T17:25:10Z"
+    },
+    "hud-addendum-to-urla-dataset/hud-addendum-to-urla-92900a-dataset-12-22-25-cr-c95c885ce4.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/hud-addendum-to-urla-dataset/hud-addendum-to-urla-92900a-dataset-12-22-25-cr-c95c885ce4.xlsx",
+      "bytes": 2978825,
+      "sha256": "6335dff38abf42b935f0879aafa4cbdd98bfdb7a2493d6a623243680e84f02cb",
+      "assetId": 841861934,
+      "at": "2026-12-06T17:25:12Z"
+    },
+    "bwic-template-mapping-specification/bwic-standard-template-and-mapping-specification-part-c-publ-60db95876d.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/bwic-template-mapping-specification/bwic-standard-template-and-mapping-specification-part-c-publ-60db95876d.xlsx",
+      "bytes": 76019,
+      "sha256": "6e4e29d6b2623b5341e3ce280762de32766acbc0679ed1897c6bb5f138cf3627",
+      "assetId": 841862053,
+      "at": "2026-12-06T17:25:13Z"
+    },
+    "mismo-version-3-6/mismo-reference-model-version-3-6-cr-77014ba9cc.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-6/mismo-reference-model-version-3-6-cr-77014ba9cc.zip",
+      "bytes": 19011098,
+      "sha256": "10ab215543b359bd672861151e16d335e7f4b2dd21367ca736fc61ac50df4288",
+      "assetId": 841862214,
+      "at": "2026-12-06T17:25:17Z"
+    },
+    "information-security-guidelines/eclosing-security-section-v4-1-66c5cde72b.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/information-security-guidelines/eclosing-security-section-v4-1-66c5cde72b.pdf",
+      "bytes": 34147,
+      "sha256": "e4392a10b126386b573c0cfdcc43315b166e0c9d8281782813f1f54ab90414d5",
+      "assetId": 841862325,
+      "at": "2026-12-06T17:25:18Z"
+    },
+    "information-security-guidelines/i-guide-section-3-security-principles-4871da8705.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/information-security-guidelines/i-guide-section-3-security-principles-4871da8705.pdf",
+      "bytes": 246373,
+      "sha256": "e54f4f77043b47b59f65828a45fa2956deb5a75a3c3b9f126963d395aaad91ae",
+      "assetId": 841862352,
+      "at": "2026-12-06T17:25:19Z"
+    },
+    "information-security-guidelines/xml-signature-section-for-general-i-guide-1-f182481d5e.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/information-security-guidelines/xml-signature-section-for-general-i-guide-1-f182481d5e.pdf",
+      "bytes": 30903,
+      "sha256": "18dc587fbb9f9daaf0c3ec9699bb5c04df502bf019b0764acd7bc3cd616d2e92",
+      "assetId": 841862390,
+      "at": "2026-12-06T17:25:20Z"
+    },
+    "information-security-guidelines/gidentifyingandsafeguardingpiguidelinesfinal-7e3444363b.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/information-security-guidelines/gidentifyingandsafeguardingpiguidelinesfinal-7e3444363b.pdf",
+      "bytes": 2953939,
+      "sha256": "8565e05b18e1086410f473b183ffd8a94a275ec96bfd07265813bbc65a11d89d",
+      "assetId": 841862422,
+      "at": "2026-12-06T17:25:21Z"
+    },
+    "information-security-guidelines/finalreviewofdatapointsforpi-fe4d511df1.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/information-security-guidelines/finalreviewofdatapointsforpi-fe4d511df1.pdf",
+      "bytes": 60761,
+      "sha256": "72b34677ee2606e616c3e2f68d126ffd9b1344cf0f35e907799e12e81ea597d8",
+      "assetId": 841862469,
+      "at": "2026-12-06T17:25:21Z"
+    },
+    "information-security-guidelines/mismo-remote-authentication-whitepaper-750f8168c9.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/information-security-guidelines/mismo-remote-authentication-whitepaper-750f8168c9.pdf",
+      "bytes": 487180,
+      "sha256": "a6d2e897f21b7c9e6351ac58aaa5b4ebf8549a0e7a8c19efc4c560ad6f707d60",
+      "assetId": 841862503,
+      "at": "2026-12-06T17:25:22Z"
+    },
+    "title-and-settlement-as-data-post-closing-title-policy/title-policy-dataset-specification-mapping-1-28-26-cr-d8444b7f79.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/title-and-settlement-as-data-post-closing-title-policy/title-policy-dataset-specification-mapping-1-28-26-cr-d8444b7f79.xlsx",
+      "bytes": 1547995,
+      "sha256": "d8cf45414db160064331848e0df4d18ab1f2dccbf6ea26764c2723644faae761",
+      "assetId": 841862580,
+      "at": "2026-12-06T17:25:24Z"
+    },
+    "title-and-settlement-as-data-closing-settlement-statement/alta-settlement-statement-cr-5f990f7f10.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/title-and-settlement-as-data-closing-settlement-statement/alta-settlement-statement-cr-5f990f7f10.zip",
+      "bytes": 1910014,
+      "sha256": "4631ae199074daf542d914995057cf257b33f651c1acebd74667acf90a0a09b0",
+      "assetId": 841862700,
+      "at": "2026-12-06T17:25:26Z"
+    },
+    "industry-loan-application-dataset-ilad-2-2-0/ilad-2-2-0-859a4215f2.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-2-0/ilad-2-2-0-859a4215f2.zip",
+      "bytes": 1380877,
+      "sha256": "b80e56b1eb0310232abbe51811023001ec012bba34a9e4a53b90c067f97d4a42",
+      "assetId": 841862814,
+      "at": "2026-12-06T17:25:27Z"
+    },
+    "mismo-engineering-guideline-meg-21/meg-0021-final-july2021-a3291be170.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-21/meg-0021-final-july2021-a3291be170.pdf",
+      "bytes": 266850,
+      "sha256": "9d28b681b453f7788bc5ad92cc372454eb828d149057c7790f319145039567c5",
+      "assetId": 841862955,
+      "at": "2026-12-06T17:25:29Z"
+    },
+    "smart-doc-v3-security-instrument-specification/wr2023-02-securityinstrument-vcr-6bee502d89.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-v3-security-instrument-specification/wr2023-02-securityinstrument-vcr-6bee502d89.zip",
+      "bytes": 42742774,
+      "sha256": "8cba5c6ccf544e82fc645fe103a9829401f9673e7c9fb3821b43ac98bd2f7af1",
+      "assetId": 841863065,
+      "at": "2026-12-06T17:25:32Z"
+    },
+    "mismo-version-3-2/referencemodel-v3-2-0-b292-201200928-1f7d945f37.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-2/referencemodel-v3-2-0-b292-201200928-1f7d945f37.zip",
+      "bytes": 1516567,
+      "sha256": "256f4d56069abdcb1d90c19a030bcd34165c6ffe60c7b32464380572d80de9d6",
+      "assetId": 841863288,
+      "at": "2026-12-06T17:25:34Z"
+    },
+    "mismo-version-3-2/lddreport-v3-2-0-0-b292-20120928-e154d016ab.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-2/lddreport-v3-2-0-0-b292-20120928-e154d016ab.zip",
+      "bytes": 1366283,
+      "sha256": "65e6b694050d8c881d2cd12e9a20394cbf413f39b1a4303c22432fdbf53240d4",
+      "assetId": 841863363,
+      "at": "2026-12-06T17:25:35Z"
+    },
+    "private-label-rmbs-dataset/mismo-pl-rmbs-specification-and-iguide-v1-2-20230426-vcr-vf-aa63507fc8.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/private-label-rmbs-dataset/mismo-pl-rmbs-specification-and-iguide-v1-2-20230426-vcr-vf-aa63507fc8.zip",
+      "bytes": 516194,
+      "sha256": "2c1d7121155d83a29633acda852a85def9d9e0d7c2ea2797245e378600d61527",
+      "assetId": 841863479,
+      "at": "2026-12-06T17:25:37Z"
+    },
+    "mismo-version-3-3/v3-3-0-r-2017-04-publication-262f067d72.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-3/v3-3-0-r-2017-04-publication-262f067d72.zip",
+      "bytes": 8652722,
+      "sha256": "3df570c2273bf35d0ebe01eb065b8d9a84567f7449b355ba96ad1ff66e113fd6",
+      "assetId": 841863604,
+      "at": "2026-12-06T17:25:39Z"
+    },
+    "mismo-version-3-3/v3-3-0-r-2017-04-ldd-5ca37dcf01.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-3/v3-3-0-r-2017-04-ldd-5ca37dcf01.zip",
+      "bytes": 6743958,
+      "sha256": "f0367e7f4f03297cffdf09932eb7c0d52feb730aa9af39b189dd5a0a33bccd44",
+      "assetId": 841863676,
+      "at": "2026-12-06T17:25:40Z"
+    },
+    "mismo-version-3-3/v3-3-0-r-2017-04-documentation-9d0476a257.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-3/v3-3-0-r-2017-04-documentation-9d0476a257.zip",
+      "bytes": 848336,
+      "sha256": "80e7492c297a155ef1ede5294778bb48d0916ca655b3526056b2439e10cb555e",
+      "assetId": 841863719,
+      "at": "2026-12-06T17:25:41Z"
+    },
+    "title-and-closing-dataset-specifications/title-and-closing-dataset-specification-11-5-2026-vcr.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/title-and-closing-dataset-specifications/title-and-closing-dataset-specification-11-5-2026-vcr.zip",
+      "bytes": 18451119,
+      "sha256": "c0286c94d139b5a482b6d7f44af4507e9d59bedc7f197909a990e5b4cdff720c",
+      "assetId": 841863843,
+      "at": "2026-12-06T17:25:43Z"
+    },
+    "industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
+      "bytes": 1324468,
+      "sha256": "89792c083972b3c4d3719b24063998dd18c732322f7a3c0c189c3a9261a32adf",
+      "assetId": 841864124,
+      "at": "2026-12-06T17:25:47Z"
+    },
+    "industry-loan-application-dataset-ilad-2-4-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841864057,
+      "at": "2026-12-06T17:25:46Z"
+    },
+    "remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
+      "bytes": 43928,
+      "sha256": "e07404a0e8fed6a9636d556946bd91c84bfbd435cde25b5422286cf8f6f51732",
+      "assetId": 841864264,
+      "at": "2026-12-06T17:25:50Z"
+    },
+    "remote-online-notarization-standards/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
+      "bytes": 423606,
+      "sha256": "1b441463e242379a08d4cd1578084d122f807b1450817bdaa98d98bca3a06393",
+      "assetId": 841864297,
+      "at": "2026-12-06T17:25:50Z"
+    },
+    "industry-loan-application-dataset-ilad-2-1-0/ilad-2-1-0-candidate-recommendation-ca4e0f2adb.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-1-0/ilad-2-1-0-candidate-recommendation-ca4e0f2adb.zip",
+      "bytes": 1513855,
+      "sha256": "06ede2ebeba54890fcc679c868b08b87e1d4ec0f39cb1159ca8ed5abc92e316c",
+      "assetId": 841864398,
+      "at": "2026-12-06T17:25:52Z"
+    },
+    "credit-scoring-implementation-artifacts/credit-scoring-implementation-guide-final-b94c8544f2.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/credit-scoring-implementation-artifacts/credit-scoring-implementation-guide-final-b94c8544f2.zip",
+      "bytes": 149770,
+      "sha256": "78d78748d97489cc773110957f045205f84a83c39f35e9c2f36bb30ca685d88e",
+      "assetId": 841864467,
+      "at": "2026-12-06T17:25:54Z"
+    },
+    "emortgage-vaulting-guide/emortgage-vaulting-guide-ver-3-0-final-draft-03-08-06-71e82d735e.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emortgage-vaulting-guide/emortgage-vaulting-guide-ver-3-0-final-draft-03-08-06-71e82d735e.pdf",
+      "bytes": 733728,
+      "sha256": "79fbfcbee2fb7b13c62486e111d7ee56b82e74b2dcd79b5490e8cb9372fff557",
+      "assetId": 841864544,
+      "at": "2026-12-06T17:25:55Z"
+    },
+    "taxpayer-consent-language/mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/taxpayer-consent-language/mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
+      "bytes": 192878,
+      "sha256": "de03aab31f3cd284adf915584734e491eedf4dd3305d0fbc922550281918c1bf",
+      "assetId": 841864713,
+      "at": "2026-12-06T17:25:58Z"
+    },
+    "title-settlement-pricing-dataset/title-and-settlement-pricing-service-dataset-09-03-26-cp-b2ef24c5cc.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/title-settlement-pricing-dataset/title-and-settlement-pricing-service-dataset-09-03-26-cp-b2ef24c5cc.xlsx",
+      "bytes": 447186,
+      "sha256": "23c89e5de3824de27291c30e2a7a9af6bd12ae18044203d55a90971bae96bbd3",
+      "assetId": 841864816,
+      "at": "2026-12-06T17:26:00Z"
+    },
+    "mismo-engineering-guideline-meg-25/meg-0025-extending-a-standard-mismo-xml-schema-file-v2-0-fin-5ecd753d7c.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-25/meg-0025-extending-a-standard-mismo-xml-schema-file-v2-0-fin-5ecd753d7c.docx",
+      "bytes": 213529,
+      "sha256": "c37ab98beedab4f42557a017cb7e885f84f5ba6a9996c8d8370d60731ede09a1",
+      "assetId": 841864903,
+      "at": "2026-12-06T17:26:01Z"
+    },
+    "commercial-green-utility-data-standards/commercial-green-utility-dataset-final-84c7d5d9fc.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-green-utility-data-standards/commercial-green-utility-dataset-final-84c7d5d9fc.zip",
+      "bytes": 1907258,
+      "sha256": "fc768612f058ce58f46dc40192a28dfd4da3c020baa71deea994ab86009227d1",
+      "assetId": 841865021,
+      "at": "2026-12-06T17:26:03Z"
+    },
+    "logical-data-model-3-5/public-ldm-final-a4821d26ed.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/logical-data-model-3-5/public-ldm-final-a4821d26ed.zip",
+      "bytes": 2830243,
+      "sha256": "948316ecaf96aafe02ab1ff5c5d50a96c421f165dd50e1fd88fd131454a7869b",
+      "assetId": 841865196,
+      "at": "2026-12-06T17:26:07Z"
+    },
+    "mismo-unique-identifiers-implementation-guide/meg-0047-mismo-unique-identifiers-v1-0-02-05-2025-1-b372aa8228.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-unique-identifiers-implementation-guide/meg-0047-mismo-unique-identifiers-v1-0-02-05-2025-1-b372aa8228.docx",
+      "bytes": 125130,
+      "sha256": "63c0e4c2eb5d14de7def5473d03215d17a0144275c119d2166c501f7b8cf467c",
+      "assetId": 841865319,
+      "at": "2026-12-06T17:26:08Z"
+    },
+    "meg-0027/meg-0027-v1-0-04529cbcea.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/meg-0027/meg-0027-v1-0-04529cbcea.pdf",
+      "bytes": 262267,
+      "sha256": "91c79c34ab5041e16dd86dfffebf3104915e7fc337360bae803f15b4f959aeb8",
+      "assetId": 841865412,
+      "at": "2026-12-06T17:26:10Z"
+    },
+    "smart-doc-1-02-specification-x142958/wr2024-28-smartdoc-v1-02iguide-v2-4-vcr-ef2975edbc.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-1-02-specification-x142958/wr2024-28-smartdoc-v1-02iguide-v2-4-vcr-ef2975edbc.zip",
+      "bytes": 2084440,
+      "sha256": "4448e3206bd696fbb2460251454459204cca031191c81512dcdb00445a90272c",
+      "assetId": 841865522,
+      "at": "2026-12-06T17:26:12Z"
+    },
+    "industry-loan-application-dataset-ilad-2-3-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-3-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841865679,
+      "at": "2026-12-06T17:26:15Z"
+    },
+    "mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-estimated-rate-quote-api-i-guide-20261030-cr.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-estimated-rate-quote-api-i-guide-20261030-cr.xlsx",
+      "bytes": 96910,
+      "sha256": "cf0855b332d4d3e53b56e8a0bd45cc4c972ba887532d509f354f67a98ceef21c",
+      "assetId": 841865772,
+      "at": "2026-12-06T17:26:16Z"
+    },
+    "mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-mi-estimated-rate-quote-20261030-cr.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-insurance-estimated-rate-quote-api/mismo-3-5-json-mi-estimated-rate-quote-20261030-cr.zip",
+      "bytes": 21671,
+      "sha256": "094ede6f602343a41ad46f61c9757820d9c3f66f6181cc08901c1b3a26a4ca1d",
+      "assetId": 841865805,
+      "at": "2026-12-06T17:26:17Z"
+    },
+    "mismo-engineering-guideline-meg-6/meg-0006-final-may2021-227cc3183f.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-6/meg-0006-final-may2021-227cc3183f.pdf",
+      "bytes": 217861,
+      "sha256": "a9a3b6ac0582d30aa68004ce0b66f0272b6d2f0e76bdc68cf269d27bb67f1c7f",
+      "assetId": 841865878,
+      "at": "2026-12-06T17:26:19Z"
+    },
+    "consumer-facing-charge-and-fee-guide/consumer-facing-charge-and-fee-naming-guide-v2-8-18-25-cr-1038550d85.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/consumer-facing-charge-and-fee-guide/consumer-facing-charge-and-fee-naming-guide-v2-8-18-25-cr-1038550d85.zip",
+      "bytes": 352044,
+      "sha256": "09a1c0442c094317f83604f83521f2e0adeeaf5aa7964207af7bc4ed7bbd2b8b",
+      "assetId": 841865944,
+      "at": "2026-12-06T17:26:20Z"
+    },
+    "blockchain-white-paper/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/blockchain-white-paper/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
+      "bytes": 250214,
+      "sha256": "61769a986f3ba02b674146b03d888ab75ee4d2eaadf839eb7798b1dcb0286399",
+      "assetId": 841866095,
+      "at": "2026-12-06T17:26:23Z"
+    },
+    "blockchain-white-paper/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/blockchain-white-paper/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841866058,
+      "at": "2026-12-06T17:26:23Z"
+    },
+    "mismo-engineering-guideline-meg-3/meg-0003-final-april2021-50445a9777.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-3/meg-0003-final-april2021-50445a9777.pdf",
+      "bytes": 260555,
+      "sha256": "70c102fd734940d42e47e1c7c8f47d31c482180144c396e5ee3145208cbfc881",
+      "assetId": 841866141,
+      "at": "2026-12-06T17:26:25Z"
+    },
+    "mismo-version-3-6-3-reference-model/mismo-v3-6-3-b375-reference-model-non-members-d883309cf3.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-6-3-reference-model/mismo-v3-6-3-b375-reference-model-non-members-d883309cf3.zip",
+      "bytes": 4553822,
+      "sha256": "5e33a56742c5b9925aa2727e9ae56fb62b4b7001b18d91e50be8143093078e05",
+      "assetId": 841866220,
+      "at": "2026-12-06T17:26:27Z"
+    },
+    "smart-doc-v3-eheloc-specification/eheloc-v3-20250708-vcr-905ba4a8c1.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-v3-eheloc-specification/eheloc-v3-20250708-vcr-905ba4a8c1.zip",
+      "bytes": 1610423,
+      "sha256": "cfa177d235834b4a4be94c11112a07ac0942f9bf41e4beda3a03e358cab07535",
+      "assetId": 841866315,
+      "at": "2026-12-06T17:26:29Z"
+    },
+    "mismo-engineering-guidelines/meg-0003-final-april2021-50445a9777.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0003-final-april2021-50445a9777.pdf",
+      "bytes": 260555,
+      "sha256": "70c102fd734940d42e47e1c7c8f47d31c482180144c396e5ee3145208cbfc881",
+      "assetId": 841866598,
+      "at": "2026-12-06T17:26:35Z"
+    },
+    "mismo-engineering-guidelines/meg-0006-final-may2021-227cc3183f.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0006-final-may2021-227cc3183f.pdf",
+      "bytes": 217861,
+      "sha256": "a9a3b6ac0582d30aa68004ce0b66f0272b6d2f0e76bdc68cf269d27bb67f1c7f",
+      "assetId": 841866703,
+      "at": "2026-12-06T17:26:37Z"
+    },
+    "mismo-engineering-guidelines/meg-0016-v1-3-66fd20d789.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0016-v1-3-66fd20d789.docx",
+      "bytes": 51072,
+      "sha256": "e743fa610d62388479801586f4e1fc773186f69377371072c9c1a07c932a52a2",
+      "assetId": 841866871,
+      "at": "2026-12-06T17:26:40Z"
+    },
+    "mismo-engineering-guidelines/meg-0021-final-july2021-a3291be170.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0021-final-july2021-a3291be170.pdf",
+      "bytes": 266850,
+      "sha256": "9d28b681b453f7788bc5ad92cc372454eb828d149057c7790f319145039567c5",
+      "assetId": 841866909,
+      "at": "2026-12-06T17:26:41Z"
+    },
+    "mismo-engineering-guidelines/meg-0040-final-july2021-768db35689.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0040-final-july2021-768db35689.pdf",
+      "bytes": 353009,
+      "sha256": "b79230b0be294137766b398ab01e8cb9fcc2f35aeea18e9f99f13fae089f4b8a",
+      "assetId": 841867036,
+      "at": "2026-12-06T17:26:44Z"
+    },
+    "mismo-engineering-guidelines/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
+      "bytes": 148482,
+      "sha256": "088d07cbb0f2fccf5722d1adb3e2b4744770843bd54c767c4e8d59e209eb1f63",
+      "assetId": 841867150,
+      "at": "2026-12-06T17:26:45Z"
+    },
+    "mismo-engineering-guidelines/meg-0002-mismo-xml-1-0-profile-v2-0-final-40b1f23642.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0002-mismo-xml-1-0-profile-v2-0-final-40b1f23642.docx",
+      "bytes": 210247,
+      "sha256": "2e4165c673967fc7da6a5d01eead77d7e9647da746ef8d48cee1e53bfdeecc35",
+      "assetId": 841866568,
+      "at": "2026-12-06T17:26:34Z"
+    },
+    "mismo-engineering-guidelines/meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx",
+      "bytes": 80907,
+      "sha256": "03530f8d822055ceb7c122284370a792e9d0c36c333527f0e6fb72ba9bf72a8d",
+      "assetId": 841866632,
+      "at": "2026-12-06T17:26:36Z"
+    },
+    "mismo-engineering-guidelines/meg-0005-unicode-and-internationalization-final-399b6be98f.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
+      "bytes": 56928,
+      "sha256": "a0701f239981cddf4ad1347e7d2a6cf916f3196c7b5d251d1940884521410d0d",
+      "assetId": 841866654,
+      "at": "2026-12-06T17:26:36Z"
+    },
+    "mismo-engineering-guidelines/meg-0007-class-words-and-definition-guidelines-v1-5-final-a7a5d3e24b.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0007-class-words-and-definition-guidelines-v1-5-final-a7a5d3e24b.docx",
+      "bytes": 153781,
+      "sha256": "1582fbea7a10538fb62adfe5da977921c1d0286bc28791f273fc2e2d796384ec",
+      "assetId": 841866747,
+      "at": "2026-12-06T17:26:38Z"
+    },
+    "mismo-engineering-guidelines/meg-0008-1-2-1-3ce4f8f244.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0008-1-2-1-3ce4f8f244.docx",
+      "bytes": 53573,
+      "sha256": "ccbdab3ac6ac57ca5a10faea5abfa5dafc13a53c451a8691c4ce79cbb92a1cbf",
+      "assetId": 841866775,
+      "at": "2026-12-06T17:26:39Z"
+    },
+    "mismo-engineering-guidelines/meg-0010-v-1-2-0ed79f0737.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0010-v-1-2-0ed79f0737.pdf",
+      "bytes": 131811,
+      "sha256": "ec7e27f6a279e22fab1bd638321d9fc3dd3d8b4d34a7674a31e14e04c38f1c4c",
+      "assetId": 841866835,
+      "at": "2026-12-06T17:26:39Z"
+    },
+    "mismo-engineering-guidelines/meg-0024-v1-0-may-2023-final-a471c0900a.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0024-v1-0-may-2023-final-a471c0900a.pdf",
+      "bytes": 284279,
+      "sha256": "ec16edda15cb73b676e8e9e30869baa1859df03265a9aeed4472fd7b252b6cad",
+      "assetId": 841866953,
+      "at": "2026-12-06T17:26:42Z"
+    },
+    "mismo-engineering-guidelines/meg-0036-v-1-0-4e9e64f6df.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0036-v-1-0-4e9e64f6df.pdf",
+      "bytes": 73194,
+      "sha256": "92a1d9b3dbf786743cecf4ffa187aa411ec3ceb5055994659bcec1a023b6f843",
+      "assetId": 841866985,
+      "at": "2026-12-06T17:26:43Z"
+    },
+    "mismo-engineering-guidelines/meg-0041-v-1-1-064d74c1fb.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0041-v-1-1-064d74c1fb.pdf",
+      "bytes": 54443,
+      "sha256": "a64d1a71d87590f550470e5034a12dbb222aec2fcd0658f329b1442c515b2afe",
+      "assetId": 841867071,
+      "at": "2026-12-06T17:26:45Z"
+    },
+    "mismo-engineering-guidelines/meg-0043-v1-0-final-610f923521.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0043-v1-0-final-610f923521.pdf",
+      "bytes": 598967,
+      "sha256": "702f8880fae0a4e145b30737d0cc2c9b22a0d84be3802bd7db2df20b232f80bb",
+      "assetId": 841867177,
+      "at": "2026-12-06T17:26:46Z"
+    },
+    "mismo-engineering-guidelines/meg-44-dmn-final-posted-document-492b792a83.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-44-dmn-final-posted-document-492b792a83.pdf",
+      "bytes": 143156,
+      "sha256": "887c161d0d878afbaf12e58a56cce3bc74bf3566da8df1e857bb556fac99f1c8",
+      "assetId": 841867202,
+      "at": "2026-12-06T17:26:47Z"
+    },
+    "mismo-engineering-guidelines/mismo-v3-reference-model-general-i-guide-2018-05-10-0469159aac.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/mismo-v3-reference-model-general-i-guide-2018-05-10-0469159aac.pdf",
+      "bytes": 2377098,
+      "sha256": "0257df8e09e6f3972da8bb007b5328bc5d836c6756e70d2012be606bd4fc158a",
+      "assetId": 841867241,
+      "at": "2026-12-06T17:26:47Z"
+    },
+    "commercial-appraisal-dataset/mismo-commercial-appraisal-dataset-20241218-vcr-c917d84e61.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-appraisal-dataset/mismo-commercial-appraisal-dataset-20241218-vcr-c917d84e61.zip",
+      "bytes": 401100,
+      "sha256": "d6a8a5ae34fcaa0839133a102456ed63c878d485903c514bbcc5c0bba180f1c4",
+      "assetId": 841867346,
+      "at": "2026-12-06T17:26:49Z"
+    },
+    "commercial-enotes-data-glossary/wr-commercial-enotes-glossary-20260925-vcp-6f5babfab1.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-enotes-data-glossary/wr-commercial-enotes-glossary-20260925-vcp-6f5babfab1.zip",
+      "bytes": 105502,
+      "sha256": "5b5be94e95e2e0e70c0a01349229942b6aaa397f791c221a7ec5b2fe8dcaaed0",
+      "assetId": 841867446,
+      "at": "2026-12-06T17:26:51Z"
+    },
+    "mismo-engineering-guidelines-0005-unicode-and-internationalization-v1-0-x263614/meg-0005-unicode-and-internationalization-final-399b6be98f.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines-0005-unicode-and-internationalization-v1-0-x263614/meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
+      "bytes": 56928,
+      "sha256": "a0701f239981cddf4ad1347e7d2a6cf916f3196c7b5d251d1940884521410d0d",
+      "assetId": 841867544,
+      "at": "2026-12-06T17:26:53Z"
+    },
+    "mortgage-compliance-dataset-mcd/wr2025-01-enhanced-mortgage-compliance-dataset-f7d1c119c0.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-compliance-dataset-mcd/wr2025-01-enhanced-mortgage-compliance-dataset-f7d1c119c0.zip",
+      "bytes": 8012607,
+      "sha256": "582c54324750d969d8995dfe55a26ca63c386177a1ba2f4d1d3b2dda1c5e4b65",
+      "assetId": 841867643,
+      "at": "2026-12-06T17:26:55Z"
+    },
+    "emessaging-and-epackaging/epackage-requirements-v-1-0-ab798c1134.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emessaging-and-epackaging/epackage-requirements-v-1-0-ab798c1134.pdf",
+      "bytes": 12046,
+      "sha256": "0352215a5e0f18b7f7c4d0543fd347ded4a40df38296655abb14cd12e280e329",
+      "assetId": 841867734,
+      "at": "2026-12-06T17:26:56Z"
+    },
+    "emessaging-and-epackaging/enveloping-v2-4-errata1-1-357df14eaf.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emessaging-and-epackaging/enveloping-v2-4-errata1-1-357df14eaf.zip",
+      "bytes": 1260827,
+      "sha256": "9f5ae7e35ed00c7cefed102f42e328cb9cc2a372671b465903fb53a7d842a123",
+      "assetId": 841867763,
+      "at": "2026-12-06T17:26:57Z"
+    },
+    "emessaging-and-epackaging/epackagingspecification-v-1-0-18b72703d0.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emessaging-and-epackaging/epackagingspecification-v-1-0-18b72703d0.pdf",
+      "bytes": 283665,
+      "sha256": "24713371f2637f5c12bf2218c8be3a74f45aab7991548e0dabc30caadb73c21a",
+      "assetId": 841867797,
+      "at": "2026-12-06T17:26:58Z"
+    },
+    "emessaging-and-epackaging/epackage-i-guide-v-1-0-b0a54373e2.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emessaging-and-epackaging/epackage-i-guide-v-1-0-b0a54373e2.pdf",
+      "bytes": 167505,
+      "sha256": "c6ed7b672af12c2061c7c4b321f3bbd419f3c5bb1e43c22789bd2dbf890e3ef3",
+      "assetId": 841867826,
+      "at": "2026-12-06T17:26:58Z"
+    },
+    "emessaging-and-epackaging/emortgage-package-v2-4-errata1-933e530302.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emessaging-and-epackaging/emortgage-package-v2-4-errata1-933e530302.zip",
+      "bytes": 1767879,
+      "sha256": "eaaaa0d81b848cf8408d76a11e026bc01b51f10dea269b7200486098f7f414fc",
+      "assetId": 841867865,
+      "at": "2026-12-06T17:26:59Z"
+    },
+    "emessaging-and-epackaging/emessage-requestresponse-i-guide-v-1-0-e5c897b67b.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emessaging-and-epackaging/emessage-requestresponse-i-guide-v-1-0-e5c897b67b.pdf",
+      "bytes": 223963,
+      "sha256": "fbb8e6444322e6a338074909a3343719e22649dba9f508d7ba741e8a7ed8b3b0",
+      "assetId": 841867917,
+      "at": "2026-12-06T17:27:00Z"
+    },
+    "closing-instructions/closing-instructions-vcr-f-251ad0a144.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/closing-instructions/closing-instructions-vcr-f-251ad0a144.zip",
+      "bytes": 2034434,
+      "sha256": "d5a4213168b7ed19020d6c4611b1d7a51b7a60514c6e44b250d96d6067cbbc44",
+      "assetId": 841868009,
+      "at": "2026-12-06T17:27:02Z"
+    },
+    "smart-doc-v3-power-of-attorney-specification/wr2024-04-poa-v3-smart-doc-vcr-e4d9d01281.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-v3-power-of-attorney-specification/wr2024-04-poa-v3-smart-doc-vcr-e4d9d01281.zip",
+      "bytes": 109809,
+      "sha256": "013ee1139eada0d59a9d95a35b16a6ba4ecda81002e357decea83f023e13441e",
+      "assetId": 841868111,
+      "at": "2026-12-06T17:27:04Z"
+    },
+    "erecording/emortgage-3157e-mapping-20091105-5004fb1cd3.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/erecording/emortgage-3157e-mapping-20091105-5004fb1cd3.zip",
+      "bytes": 31446,
+      "sha256": "777111baac356cc9ae65059fa69109bba2cf6d63c633be6e6ff0a59e11f908c7",
+      "assetId": 841868200,
+      "at": "2026-12-06T17:27:05Z"
+    },
+    "erecording/erecording-ipr-release-draft-v1-1-787678cf8e.doc": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/erecording/erecording-ipr-release-draft-v1-1-787678cf8e.doc",
+      "bytes": 388608,
+      "sha256": "c799350554254219abdfc8e1b80363c50878186b5e2094c8f453644378f48716",
+      "assetId": 841868231,
+      "at": "2026-12-06T17:27:06Z"
+    },
+    "mismo-version-2/aus-v2-0-c7eaa3925d.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/aus-v2-0-c7eaa3925d.zip",
+      "bytes": 82964,
+      "sha256": "4bb5d9e2d08ef43b6f313c4a1c0e2d27eca6e0335f7a8834e8db8b6855e8f340",
+      "assetId": 841868315,
+      "at": "2026-12-06T17:27:08Z"
+    },
+    "mismo-version-2/aus-v2-0-1-4c7de3b1f7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/aus-v2-0-1-4c7de3b1f7.zip",
+      "bytes": 75654,
+      "sha256": "344c2306449edf3b61e23e69f73723252e9d063f2441f20b684fc21244ea66fb",
+      "assetId": 841868340,
+      "at": "2026-12-06T17:27:08Z"
+    },
+    "mismo-version-2/credit-reporting-v2-1-a092b17f73.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/credit-reporting-v2-1-a092b17f73.zip",
+      "bytes": 444675,
+      "sha256": "4e8c471333c5599d2b6d59a577e99f375eaeb37660cf22ef61f1c605e661d0c6",
+      "assetId": 841868373,
+      "at": "2026-12-06T17:27:09Z"
+    },
+    "mismo-version-2/flood-v2-1-73ce33c89a.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/flood-v2-1-73ce33c89a.zip",
+      "bytes": 54863,
+      "sha256": "c9a669a093b81ffa0c4794196e926129d95e1c107dbdda834a55429fbfba1ea0",
+      "assetId": 841868420,
+      "at": "2026-12-06T17:27:10Z"
+    },
+    "mismo-version-2/mortgage-insurance-application-v2-1-c2ab46fd3f.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-insurance-application-v2-1-c2ab46fd3f.zip",
+      "bytes": 478124,
+      "sha256": "77fc4c006c214da9ce2c2ef43951c551ede5e26553ee25209040caf578326d90",
+      "assetId": 841868442,
+      "at": "2026-12-06T17:27:10Z"
+    },
+    "mismo-version-2/title-v2-1-7b64c27ab6.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/title-v2-1-7b64c27ab6.zip",
+      "bytes": 18594,
+      "sha256": "3d995f239bb553a7c068f99a79f2b449035d4674159ce4eee9ed78d3f59f528b",
+      "assetId": 841868474,
+      "at": "2026-12-06T17:27:11Z"
+    },
+    "mismo-version-2/servicing-transfer-v2-1-0-090515c7e8.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/servicing-transfer-v2-1-0-090515c7e8.zip",
+      "bytes": 344540,
+      "sha256": "cf8e0e2bf08f714de5ecfd335d4a1088b555abed511bcfea77e7c29e35d35660",
+      "assetId": 841868522,
+      "at": "2026-12-06T17:27:12Z"
+    },
+    "mismo-version-2/enveloping-v2-1-3c483d6dbb.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/enveloping-v2-1-3c483d6dbb.zip",
+      "bytes": 26793,
+      "sha256": "6a45269649a8d94a9275cae2fe47e4ab2a3560d91dbe9d642a08ff05c999e4b3",
+      "assetId": 841868563,
+      "at": "2026-12-06T17:27:13Z"
+    },
+    "mismo-version-2/mortgage-insurance-application-v2-1-1-f7130ce86e.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-insurance-application-v2-1-1-f7130ce86e.zip",
+      "bytes": 505003,
+      "sha256": "c84a92997b4f2b96eaa2e292541d2787c86c3e41f2558ba89b35eb4365287e88",
+      "assetId": 841868592,
+      "at": "2026-12-06T17:27:13Z"
+    },
+    "mismo-version-2/credit-reporting-v2-1-1-09f4429dbf.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/credit-reporting-v2-1-1-09f4429dbf.zip",
+      "bytes": 333207,
+      "sha256": "355730c3778fe4d69d9f0e8495a2ec2532ac32c142342a4647711b01fcbd064f",
+      "assetId": 841868635,
+      "at": "2026-12-06T17:27:14Z"
+    },
+    "mismo-version-2/enveloping-v2-1-1-b80d9ab5ef.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/enveloping-v2-1-1-b80d9ab5ef.zip",
+      "bytes": 11398,
+      "sha256": "d2dc3e910ebb9885718e699fcdc00b671333ded967a58dd11a8eb23d76f8bb65",
+      "assetId": 841868666,
+      "at": "2026-12-06T17:27:15Z"
+    },
+    "mismo-version-2/aus-v2-3-31cc157af8.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/aus-v2-3-31cc157af8.zip",
+      "bytes": 161775,
+      "sha256": "ed1dba3b3ad3b0b408a5023fdd5b5965b0fb0d1d572fe1420b4a037f3db66086",
+      "assetId": 841868717,
+      "at": "2026-12-06T17:27:16Z"
+    },
+    "mismo-version-2/closing-v2-3-8de00d8c3b.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/closing-v2-3-8de00d8c3b.zip",
+      "bytes": 230921,
+      "sha256": "8de659ab68a557e6bbb3bb6e1f95098c7a3f92d96f04c0bcc649f040b6ae2bb3",
+      "assetId": 841868753,
+      "at": "2026-12-06T17:27:16Z"
+    },
+    "mismo-version-2/mortgage-application-v2-3-9aad83c43f.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-application-v2-3-9aad83c43f.zip",
+      "bytes": 140666,
+      "sha256": "e5ec4b9ed98e8d11a701d11e950d0328ede0279f52706c8ff37937c56027c1bb",
+      "assetId": 841868785,
+      "at": "2026-12-06T17:27:17Z"
+    },
+    "mismo-version-2/credit-reporting-v2-3-9581843c68.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/credit-reporting-v2-3-9581843c68.zip",
+      "bytes": 597788,
+      "sha256": "0251ad0d05644a49a530b046c7b00731f640dfe0be514ef0829af5b3764aac7b",
+      "assetId": 841868817,
+      "at": "2026-12-06T17:27:18Z"
+    },
+    "mismo-version-2/data-item-change-v2-3-36379c7d3c.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/data-item-change-v2-3-36379c7d3c.zip",
+      "bytes": 124620,
+      "sha256": "98c8530729157ef3ead1701a8bfb77fe46cda2aab28941bd6c85f07267736bde",
+      "assetId": 841868838,
+      "at": "2026-12-06T17:27:19Z"
+    },
+    "mismo-version-2/enveloping-v2-3-ba5e0c136b.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/enveloping-v2-3-ba5e0c136b.zip",
+      "bytes": 45370,
+      "sha256": "823270e79e9f04c094671bb4fef5212332a4b06a62e343f4e67bdbcf119f7cba",
+      "assetId": 841868869,
+      "at": "2026-12-06T17:27:19Z"
+    },
+    "mismo-version-2/investor-reporting-v2-3-0ec8b6d98f.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/investor-reporting-v2-3-0ec8b6d98f.zip",
+      "bytes": 153000,
+      "sha256": "ad8a419ba55314a1f0a29b0f289a1bcfa9553594eb31f605d0b849ddc7a43cdc",
+      "assetId": 841868893,
+      "at": "2026-12-06T17:27:20Z"
+    },
+    "mismo-version-2/investor-servicing-transfer-request-v2-3-046ed16fb8.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/investor-servicing-transfer-request-v2-3-046ed16fb8.zip",
+      "bytes": 38994,
+      "sha256": "ba65bb174ff481f03020252b0ca78c584059489e68931ba423eac04857b85a48",
+      "assetId": 841868945,
+      "at": "2026-12-06T17:27:21Z"
+    },
+    "mismo-version-2/servicing-loan-set-v2-3-cd0a4497ba.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/servicing-loan-set-v2-3-cd0a4497ba.zip",
+      "bytes": 127166,
+      "sha256": "52aa244faa0011e237e4d318fb0e41546a36b4952b4d58f6f81b0f66e3fcae98",
+      "assetId": 841868971,
+      "at": "2026-12-06T17:27:21Z"
+    },
+    "mismo-version-2/servicing-transfer-v2-3-4c533b0793.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/servicing-transfer-v2-3-4c533b0793.zip",
+      "bytes": 521212,
+      "sha256": "bbb3db142e153728f89cc0ce30b4effee33e3acc078cad4fc2c251cd653c9885",
+      "assetId": 841868997,
+      "at": "2026-12-06T17:27:22Z"
+    },
+    "mismo-version-2/aus-v2-3-1-63b67cf548.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/aus-v2-3-1-63b67cf548.zip",
+      "bytes": 113232,
+      "sha256": "b9a54852f50800ba2cad594d13b97d66f4306eff2841a7b31cced8cae224eea1",
+      "assetId": 841869047,
+      "at": "2026-12-06T17:27:23Z"
+    },
+    "mismo-version-2/closing-v2-3-1-94166d892f.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/closing-v2-3-1-94166d892f.zip",
+      "bytes": 185462,
+      "sha256": "b98282913e3890aa4e9ef4fc69daa8dbabc93844c67880ada4263898d433e7fa",
+      "assetId": 841869076,
+      "at": "2026-12-06T17:27:24Z"
+    },
+    "mismo-version-2/mortgage-application-v2-3-1-1e0608ece2.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-application-v2-3-1-1e0608ece2.zip",
+      "bytes": 129573,
+      "sha256": "df7b9eaf5ce603320bcc4d6a88d80d41758df95f56cec6d895835879ac9a99fe",
+      "assetId": 841869105,
+      "at": "2026-12-06T17:27:24Z"
+    },
+    "mismo-version-2/enveloping-v2-3-1-b28255359d.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/enveloping-v2-3-1-b28255359d.zip",
+      "bytes": 36759,
+      "sha256": "4ba90468579ea1af36e863ab5b57e31ff40db6b53e714c64fbfdb3333426b273",
+      "assetId": 841869124,
+      "at": "2026-12-06T17:27:25Z"
+    },
+    "mismo-version-2/credit-reporting-v2-3-1-7cdf03f9e2.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/credit-reporting-v2-3-1-7cdf03f9e2.zip",
+      "bytes": 103916,
+      "sha256": "d1f4d96d141fac870ccbb73dfd85154eb247f3e4247cb1526250c49fcfb253fd",
+      "assetId": 841869141,
+      "at": "2026-12-06T17:27:26Z"
+    },
+    "mismo-version-2/mortgage-insurance-application-v2-3-1-3a3794f573.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-insurance-application-v2-3-1-3a3794f573.zip",
+      "bytes": 2071025,
+      "sha256": "355155f6654cd5d1ade94a92fd177e9eccd4dd2b3c39d7ffe2d4e8d68170d57e",
+      "assetId": 841869167,
+      "at": "2026-12-06T17:27:26Z"
+    },
+    "mismo-version-2/mortgage-insurance-query-v2-3-1-a774a346fa.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-insurance-query-v2-3-1-a774a346fa.zip",
+      "bytes": 123113,
+      "sha256": "e2fa0252975e568154bb92633fd6dfeee578c082ce4baa81ffc2b43cae27343e",
+      "assetId": 841869207,
+      "at": "2026-12-06T17:27:27Z"
+    },
+    "mismo-version-2/servicing-loan-set-v2-3-1-4b450c05da.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/servicing-loan-set-v2-3-1-4b450c05da.zip",
+      "bytes": 137589,
+      "sha256": "29988912c0aeb5ce31575bc6f0a18e4115ec4a59008ff1db373bda678929555f",
+      "assetId": 841869229,
+      "at": "2026-12-06T17:27:28Z"
+    },
+    "mismo-version-2/servicing-transfer-v2-3-1-9217883774.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/servicing-transfer-v2-3-1-9217883774.zip",
+      "bytes": 545290,
+      "sha256": "b06e59ffec50527f11a283fdd35058a57adb5f721ac4d208dbf8b137e1bc698c",
+      "assetId": 841869252,
+      "at": "2026-12-06T17:27:29Z"
+    },
+    "mismo-version-2/closing-v2-3-1-1-45847b7c3a.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/closing-v2-3-1-1-45847b7c3a.zip",
+      "bytes": 189957,
+      "sha256": "f2a22e0df7720e43ed8c470482339180b608266448e2690603f415670981a9ec",
+      "assetId": 841869284,
+      "at": "2026-12-06T17:27:29Z"
+    },
+    "mismo-version-2/flood-v2-3-2-errata-59dc963c26.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/flood-v2-3-2-errata-59dc963c26.zip",
+      "bytes": 44286,
+      "sha256": "52009d2d1d09408713b5ddae42260f5be258440f8faf5e3d66291012946eea8c",
+      "assetId": 841869325,
+      "at": "2026-12-06T17:27:30Z"
+    },
+    "mismo-version-2/property-v2-3-2-fab656331d.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/property-v2-3-2-fab656331d.zip",
+      "bytes": 109318,
+      "sha256": "c0ae2b8f063f82c4b5cd847aef9cd72f0ebd71e0e192ce0c93bf9e107f136847",
+      "assetId": 841869358,
+      "at": "2026-12-06T17:27:31Z"
+    },
+    "mismo-version-2/title-v2-3-2-errata-c822aa167e.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/title-v2-3-2-errata-c822aa167e.zip",
+      "bytes": 73771,
+      "sha256": "db413792b74e910217b9f2d17ef33e44e071e7dbf5c8e895f6da412d479a7e51",
+      "assetId": 841869396,
+      "at": "2026-12-06T17:27:31Z"
+    },
+    "mismo-version-2/real-estate-property-information-valuation-request-release-v-493aa58855.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/real-estate-property-information-valuation-request-release-v-493aa58855.zip",
+      "bytes": 2801201,
+      "sha256": "197687885b0ee8b9c295f0de55b736c0f8d922b270a10086b7bd9c2be7fc722a",
+      "assetId": 841869426,
+      "at": "2026-12-06T17:27:32Z"
+    },
+    "mismo-version-2/aus-v2-4-errata1-3f14c076c9.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/aus-v2-4-errata1-3f14c076c9.zip",
+      "bytes": 1302985,
+      "sha256": "e7b95d9191be89dd444ac4cc9e1c01b0d77c39295e863cc4653e68a096231054",
+      "assetId": 841869467,
+      "at": "2026-12-06T17:27:33Z"
+    },
+    "mismo-version-2/closing-v2-4-errata1-a88face93d.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/closing-v2-4-errata1-a88face93d.zip",
+      "bytes": 2259959,
+      "sha256": "7360a18cd31a73aa77d35d0d52cbc5f1e21d4c325c5ad28434fe82448dd1d2fc",
+      "assetId": 841869506,
+      "at": "2026-12-06T17:27:33Z"
+    },
+    "mismo-version-2/document-classification-document-information-v2-4-615b5dab31.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/document-classification-document-information-v2-4-615b5dab31.zip",
+      "bytes": 142014,
+      "sha256": "3233d9ee0f79e666c31d75752199f90b17c72ce05ac323961bb6978a49f36736",
+      "assetId": 841869571,
+      "at": "2026-12-06T17:27:34Z"
+    },
+    "mismo-version-2/credit-reporting-v2-4-e926b3a474.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/credit-reporting-v2-4-e926b3a474.zip",
+      "bytes": 2032359,
+      "sha256": "fbd3d6078d72ce9da1e21c1cc146a1c4222cdb5a9800bc08c8699bae9aa3ef76",
+      "assetId": 841869620,
+      "at": "2026-12-06T17:27:35Z"
+    },
+    "mismo-version-2/flood-v2-4-8aef0adefa.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/flood-v2-4-8aef0adefa.zip",
+      "bytes": 1255900,
+      "sha256": "b63be9c5b2bc21711128f7ea168d1485898d5f152ce242f000539e8651bc989a",
+      "assetId": 841869709,
+      "at": "2026-12-06T17:27:36Z"
+    },
+    "mismo-version-2/mortgage-insurance-application-v2-4-bf4496ef4b.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-insurance-application-v2-4-bf4496ef4b.zip",
+      "bytes": 1662178,
+      "sha256": "ae4e1002bda5a0fd4e7ddebeb094a59708f79d6bfc015864768c32d7a5e98892",
+      "assetId": 841869766,
+      "at": "2026-12-06T17:27:37Z"
+    },
+    "mismo-version-2/mortgage-insurance-policy-cancel-v2-4-62c17a0bb2.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/mortgage-insurance-policy-cancel-v2-4-62c17a0bb2.zip",
+      "bytes": 2145943,
+      "sha256": "be98cb0ca761507fa4e6ffabba5ec6f47486fc53aa4b35e8d5abbb2c1c71fef5",
+      "assetId": 841869817,
+      "at": "2026-12-06T17:27:38Z"
+    },
+    "mismo-version-2/secondary-loan-delivery-v2-4-errata-70143de075.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/secondary-loan-delivery-v2-4-errata-70143de075.zip",
+      "bytes": 1514619,
+      "sha256": "aaac0655575a187b99a6cf248a3d3b9d1d160a366d82f34cc335c001d389b3b3",
+      "assetId": 841869860,
+      "at": "2026-12-06T17:27:38Z"
+    },
+    "mismo-version-2/credit-reporting-v2-4-1-1-37c1ff542e.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/credit-reporting-v2-4-1-1-37c1ff542e.zip",
+      "bytes": 1984008,
+      "sha256": "6ed455f581d271c03fb06293010fcdcbda2961e43727b3d6005ca232a9794718",
+      "assetId": 841869890,
+      "at": "2026-12-06T17:27:39Z"
+    },
+    "mismo-version-2/closing-v2-5-dd6b78377a.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/closing-v2-5-dd6b78377a.zip",
+      "bytes": 1144204,
+      "sha256": "464b90a2291308cca6b55f59894eb08b95ee3f0e1c11b1a6c3fceb287adeacd1",
+      "assetId": 841869920,
+      "at": "2026-12-06T17:27:40Z"
+    },
+    "mismo-version-2/real-estate-property-information-valuation-response-v2-6-5a537c6d1d.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/real-estate-property-information-valuation-response-v2-6-5a537c6d1d.zip",
+      "bytes": 482226,
+      "sha256": "7e7beef65fe563e03a645c47a72bd1b1945254f036f53d25ec9bde99e09e6a8a",
+      "assetId": 841869953,
+      "at": "2026-12-06T17:27:40Z"
+    },
+    "mismo-version-2/closing-v2-6-03442a0044.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/closing-v2-6-03442a0044.zip",
+      "bytes": 739520,
+      "sha256": "f92b0fb5de4f93edd20dad7cad535beab7572adf8f830a4ae7bfc9d1b3fa4f3e",
+      "assetId": 841869973,
+      "at": "2026-12-06T17:27:41Z"
+    },
+    "mismo-version-2/real-estate-property-information-valuation-response-v2-6-err-8e3e436f51.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-2/real-estate-property-information-valuation-response-v2-6-err-8e3e436f51.zip",
+      "bytes": 462836,
+      "sha256": "15f0d211e099f2aa9168f155677115ab05fb5668d53c10972ca30ab30ef3b867",
+      "assetId": 841870000,
+      "at": "2026-12-06T17:27:42Z"
+    },
+    "eheloc-faq/wr-2024-19-eheloc-faq-20260901-vcp-2ac59cde3e.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/eheloc-faq/wr-2024-19-eheloc-faq-20260901-vcp-2ac59cde3e.zip",
+      "bytes": 5490303,
+      "sha256": "46d88797b12f137c31b3aae4223492d5a25155a2bbad3242f6da33a2a1544578",
+      "assetId": 841870108,
+      "at": "2026-12-06T17:27:44Z"
+    },
+    "commercial-financial-operating-statement-data-standard/financial-operating-statement-data-package-6e1c2cc07b.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-financial-operating-statement-data-standard/financial-operating-statement-data-package-6e1c2cc07b.zip",
+      "bytes": 944759,
+      "sha256": "17e5618ad9f42a0356c63e9257f51eeffdea747742fecaf877236a24efc8f2bd",
+      "assetId": 841870241,
+      "at": "2026-12-06T17:27:46Z"
+    },
+    "application-threshold-decision-model/respaapplicationdecisiondate-rc2-5-10-2022-bf5420c5df.doc": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/application-threshold-decision-model/respaapplicationdecisiondate-rc2-5-10-2022-bf5420c5df.doc",
+      "bytes": 1460224,
+      "sha256": "7871eff05772957e25dbafe85f2f87f3d89ef79c6f76ef9bc569e5c5be0405ba",
+      "assetId": 841870337,
+      "at": "2026-12-06T17:27:47Z"
+    },
+    "mismo-engineering-guidelines-0004-schema-language-recommendations-v1-0-x263615/meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines-0004-schema-language-recommendations-v1-0-x263615/meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx",
+      "bytes": 80907,
+      "sha256": "03530f8d822055ceb7c122284370a792e9d0c36c333527f0e6fb72ba9bf72a8d",
+      "assetId": 841870424,
+      "at": "2026-12-06T17:27:49Z"
+    },
+    "property-and-valuation-services-implementation-guide/wr2022-15-pavs-iguide-v3-6-0-vcr-c8aae7cd66.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/property-and-valuation-services-implementation-guide/wr2022-15-pavs-iguide-v3-6-0-vcr-c8aae7cd66.docx",
+      "bytes": 4080005,
+      "sha256": "b75f0ba9c7bac6f1d32b3bd7f7071f16abcadafd3a5bc5398626d500e3d2bf15",
+      "assetId": 841870489,
+      "at": "2026-12-06T17:27:51Z"
+    },
+    "servicing-transfer-catalog/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
+      "bytes": 250214,
+      "sha256": "61769a986f3ba02b674146b03d888ab75ee4d2eaadf839eb7798b1dcb0286399",
+      "assetId": 841870568,
+      "at": "2026-12-06T17:27:52Z"
+    },
+    "servicing-transfer-catalog/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
+      "bytes": 1179516,
+      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
+      "assetId": 841870593,
+      "at": "2026-12-06T17:27:53Z"
+    },
+    "servicing-transfer-catalog/servicing-transfer-catalog-08082023-vcr-1f16847102.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/servicing-transfer-catalog-08082023-vcr-1f16847102.zip",
+      "bytes": 2571190,
+      "sha256": "1f16b0fbbd0f7a98a67f651e9a41149a553d3e699f7277a407783167181c2c17",
+      "assetId": 841870620,
+      "at": "2026-12-06T17:27:54Z"
+    },
+    "mismo-engineering-guideline-meg-40/meg-0040-final-july2021-768db35689.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-40/meg-0040-final-july2021-768db35689.pdf",
+      "bytes": 353009,
+      "sha256": "b79230b0be294137766b398ab01e8cb9fcc2f35aeea18e9f99f13fae089f4b8a",
+      "assetId": 841870713,
+      "at": "2026-12-06T17:27:55Z"
+    },
+    "mismo-version-3-6-2-reference-model/mismo-v3-6-2-b373-reference-model-non-members-92fecf4a65.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-6-2-reference-model/mismo-v3-6-2-b373-reference-model-non-members-92fecf4a65.zip",
+      "bytes": 4491844,
+      "sha256": "1421791e41b18d624ce2ff53279b27f7e180962a3b86ee2af911abc72b697263",
+      "assetId": 841870825,
+      "at": "2026-12-06T17:27:57Z"
+    },
+    "industry-loan-application-dataset-ilad/ilad-materials-f109b75852.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad/ilad-materials-f109b75852.zip",
+      "bytes": 1990779,
+      "sha256": "6f37a9f8a2f70a133de63ff3e3f06fb98b5ee0d5d0db1620199b767d3c55dc25",
+      "assetId": 841870962,
+      "at": "2026-12-06T17:28:00Z"
+    },
+    "mismo-version-3-5/v3-5-b344-cr-2018-04-04-publication-4aa996341a.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-5/v3-5-b344-cr-2018-04-04-publication-4aa996341a.zip",
+      "bytes": 12266481,
+      "sha256": "c0a99257902e8f997a911a4f4c97097dac894b9c81b507a9fc9cc179a05d367c",
+      "assetId": 841871055,
+      "at": "2026-12-06T17:28:03Z"
+    },
+    "mismo-version-3-5/v3-5-b344-cr-2018-04-04-ldd-1-00ec87e759.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-5/v3-5-b344-cr-2018-04-04-ldd-1-00ec87e759.zip",
+      "bytes": 9727092,
+      "sha256": "c2d6184c875f31bd7e1ef22fce3e8d624f0a12f7aee9ad9d08cb3a1d3d32ef1c",
+      "assetId": 841871126,
+      "at": "2026-12-06T17:28:05Z"
+    },
+    "mismo-version-3-5/v3-5-b344-cr-2018-04-04-documentation-1-ff3fc03b83.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-5/v3-5-b344-cr-2018-04-04-documentation-1-ff3fc03b83.zip",
+      "bytes": 1265810,
+      "sha256": "fa3ff6762567787c13742e2ee4be8fb3df1d58c149a447c91a12bd9d1943ff88",
+      "assetId": 841871175,
+      "at": "2026-12-06T17:28:06Z"
+    },
+    "industry-recommendations/httppostnamevaluepairsv2-x-da00897ae5.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-recommendations/httppostnamevaluepairsv2-x-da00897ae5.pdf",
+      "bytes": 132612,
+      "sha256": "de21c9c61815ee1899975e7cff924df8aa93a7d6d19447d4b4207bd770e3d1a8",
+      "assetId": 841871253,
+      "at": "2026-12-06T17:28:08Z"
+    },
+    "industry-recommendations/implementingcaliforniacreditfreezelawv2-496a6db17d.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-recommendations/implementingcaliforniacreditfreezelawv2-496a6db17d.pdf",
+      "bytes": 166494,
+      "sha256": "982eccfb73c377d7dd7e298a4bc8a4dfda690c9a7936496732f2632f55938614",
+      "assetId": 841871308,
+      "at": "2026-12-06T17:28:09Z"
+    },
+    "industry-recommendations/factactimplications-recommendationsv2-a51bac550a.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-recommendations/factactimplications-recommendationsv2-a51bac550a.pdf",
+      "bytes": 196017,
+      "sha256": "0f14c5c11173ef1c0ffe1d89fbee3945d142a4f8b6f609a26a26a2b218197006",
+      "assetId": 841871347,
+      "at": "2026-12-06T17:28:10Z"
+    },
+    "industry-recommendations/credit-score-model-name-document-thru-v3-6-0-final-0248fbe97d.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-recommendations/credit-score-model-name-document-thru-v3-6-0-final-0248fbe97d.xlsx",
+      "bytes": 63722,
+      "sha256": "ec9f1faf846975e431ebaf46f123185972850d8ec196748b3e6aa801a011ef79",
+      "assetId": 841871385,
+      "at": "2026-12-06T17:28:11Z"
+    },
+    "industry-recommendations/creditworkgroupriskbasedpricingdisclosuresrecommendation-f0a83e3e25.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-recommendations/creditworkgroupriskbasedpricingdisclosuresrecommendation-f0a83e3e25.pdf",
+      "bytes": 562550,
+      "sha256": "3d6c237122a646fa83a838a5ec0f70acdd8918929a88edefb7cdd03b398ab877",
+      "assetId": 841871405,
+      "at": "2026-12-06T17:28:12Z"
+    },
+    "industry-recommendations/creditworkgroupreissuereportingrecommendation-748e0487a2.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-recommendations/creditworkgroupreissuereportingrecommendation-748e0487a2.pdf",
+      "bytes": 100728,
+      "sha256": "0ca34abef69c12caa19570a176ce133934c9f6c5c0e1e43cb11874f59068c027",
+      "assetId": 841871440,
+      "at": "2026-12-06T17:28:13Z"
+    },
+    "esg-reference-material-defining-data-considered-e-s/define-the-e-and-s-20240731-vcr-968594af74.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/esg-reference-material-defining-data-considered-e-s/define-the-e-and-s-20240731-vcr-968594af74.zip",
+      "bytes": 385455,
+      "sha256": "7180e5c59484b41628526a225fcf955f03539a8a30a4202ec95f41a9a541268f",
+      "assetId": 841871507,
+      "at": "2026-12-06T17:28:15Z"
+    },
+    "federal-government-housing-agency-servicing-dataset/cr-federal-govt-housing-agency-servicing-dataset-version-1-0-5bf908e1c5.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/federal-government-housing-agency-servicing-dataset/cr-federal-govt-housing-agency-servicing-dataset-version-1-0-5bf908e1c5.zip",
+      "bytes": 1605637,
+      "sha256": "37135d1289568b75d695c4f51f5aff17a50656c2ce751a5df541768d5a9c3665",
+      "assetId": 841871582,
+      "at": "2026-12-06T17:28:17Z"
+    },
+    "mismo-engineering-guideline-meg-16/meg-0016-v1-3-66fd20d789.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-16/meg-0016-v1-3-66fd20d789.docx",
+      "bytes": 51072,
+      "sha256": "e743fa610d62388479801586f4e1fc773186f69377371072c9c1a07c932a52a2",
+      "assetId": 841871724,
+      "at": "2026-12-06T17:28:20Z"
+    },
+    "automated-valuation-model-common-confidence-score-standard-and-guidance/wr2024-18-avm-common-confidence-score-standard-and-guidance--5f72681c03.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/automated-valuation-model-common-confidence-score-standard-and-guidance/wr2024-18-avm-common-confidence-score-standard-and-guidance--5f72681c03.docx",
+      "bytes": 87875,
+      "sha256": "d3d320b13e9cb4248d09d395021e26577ecd1ccc6a86151b3db21fb4ca724c22",
+      "assetId": 841871821,
+      "at": "2026-12-06T17:28:23Z"
+    },
+    "fips-code-api/temp1-cr-final-work-product-fips-code-api-20230119-7748693f15.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/fips-code-api/temp1-cr-final-work-product-fips-code-api-20230119-7748693f15.zip",
+      "bytes": 829346,
+      "sha256": "4148808aaee3a0649d21dbee4959cfedd900cafb67cc9d374ef688e97f62a49b",
+      "assetId": 841872022,
+      "at": "2026-12-06T17:28:26Z"
+    },
+    "flood-risk-disclosure-guide/mismo-homeowners-insurance-disclosure-final.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/flood-risk-disclosure-guide/mismo-homeowners-insurance-disclosure-final.pdf",
+      "bytes": 331946,
+      "sha256": "82c0291ac3b35d59bb19b1e3ed17761cc2991830d4f48923a0012bd4633ed4da",
+      "assetId": 841872124,
+      "at": "2026-12-06T17:28:28Z"
+    },
+    "va-form-26-1820-report-and-certification-of-loan-disbursement/va-report-and-certification-of-loan-disbursement-dataset-03--a9b22bca47.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-1820-report-and-certification-of-loan-disbursement/va-report-and-certification-of-loan-disbursement-dataset-03--a9b22bca47.xlsx",
+      "bytes": 4496381,
+      "sha256": "3b050a22603364dd86fe6f5d7a684afbff6e90af04f963a0d2fae55b5cef538b",
+      "assetId": 841872223,
+      "at": "2026-12-06T17:28:30Z"
+    },
+    "esignatures/emortgageesignedpdfguidelinesv1-0-3af791ea3c.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/esignatures/emortgageesignedpdfguidelinesv1-0-3af791ea3c.pdf",
+      "bytes": 417924,
+      "sha256": "21dc565ce82d9110cd04f184d31781be4588706a082de442994d1bbc5049a24a",
+      "assetId": 841872340,
+      "at": "2026-12-06T17:28:31Z"
+    },
+    "commercial-green-borrower-questionnaire/green-borrower-questionnaire-6995e30bd6.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-green-borrower-questionnaire/green-borrower-questionnaire-6995e30bd6.docx",
+      "bytes": 96288,
+      "sha256": "33e7dbe17953707f0213198b73abff8ab96f87c163bca96ce16a74115cd89c32",
+      "assetId": 841872435,
+      "at": "2026-12-06T17:28:33Z"
+    },
+    "smart-doc-faq/smartdocfaqs-20240716-vcr-7465078a39.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-faq/smartdocfaqs-20240716-vcr-7465078a39.pdf",
+      "bytes": 345723,
+      "sha256": "7052d2eeef778b956b6fb8d9434ff418eb466638b01e31f8000d39bcde6a930b",
+      "assetId": 841872533,
+      "at": "2026-12-06T17:28:36Z"
+    },
+    "va-form-26-1817-va-request-for-determination-of-loan-guaranty-eligibility-unmarried-surviving-spouses/request-for-determination-of-loan-guaranty-eligibility-unmar-6de3555e31.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-1817-va-request-for-determination-of-loan-guaranty-eligibility-unmarried-surviving-spouses/request-for-determination-of-loan-guaranty-eligibility-unmar-6de3555e31.xlsx",
+      "bytes": 1661854,
+      "sha256": "28b5f08244f1567abe30d79ef2ba4ae7010e7c0663a006b0f98f7fd3613b6d9a",
+      "assetId": 841872671,
+      "at": "2026-12-06T17:28:39Z"
+    },
+    "life-of-loan/wr2025-27-mismolifeofloan-2026-01-20260909-vcp-b1b2a75e89.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/life-of-loan/wr2025-27-mismolifeofloan-2026-01-20260909-vcp-b1b2a75e89.zip",
+      "bytes": 3528640,
+      "sha256": "5d1dd5786e601e660dffdf458957b474e8c40cd7b9b780470b0362b3bfa330f8",
+      "assetId": 841872826,
+      "at": "2026-12-06T17:28:42Z"
+    },
+    "document-mappings/originationwgloanestimatemapping-0-619c2ff087.xls": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/document-mappings/originationwgloanestimatemapping-0-619c2ff087.xls",
+      "bytes": 115694,
+      "sha256": "a4ad720969a68971aaafd7776beafc876ce458281144eaef4304d8b1ca9282a8",
+      "assetId": 841872935,
+      "at": "2026-12-06T17:28:43Z"
+    },
+    "document-mappings/originationwgloanestimatepurchasesample-8d881d1df7.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/document-mappings/originationwgloanestimatepurchasesample-8d881d1df7.pdf",
+      "bytes": 689312,
+      "sha256": "239aaa62ca5097dceffeff794712cd60923da71ad4e85d05b0d8541e919db3be",
+      "assetId": 841872998,
+      "at": "2026-12-06T17:28:44Z"
+    },
+    "document-mappings/originationwgloanestimatenonsellersample-98f492ca90.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/document-mappings/originationwgloanestimatenonsellersample-98f492ca90.pdf",
+      "bytes": 784590,
+      "sha256": "121c1b9e2ee1a37f06cba935e1a816b7da8be20497be8e5c38bc9a3dc0344ce5",
+      "assetId": 841873037,
+      "at": "2026-12-06T17:28:45Z"
+    },
+    "document-mappings/originationurlamapping-3f65b75f6e.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/document-mappings/originationurlamapping-3f65b75f6e.zip",
+      "bytes": 924254,
+      "sha256": "e29241895198a53b4aa076e569f8df61de83656959c700fb545f52905f90d99d",
+      "assetId": 841873092,
+      "at": "2026-12-06T17:28:46Z"
+    },
+    "meg-0024/meg-0024-v1-0-may-2023-final-a471c0900a.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/meg-0024/meg-0024-v1-0-may-2023-final-a471c0900a.pdf",
+      "bytes": 284279,
+      "sha256": "ec16edda15cb73b676e8e9e30869baa1859df03265a9aeed4472fd7b252b6cad",
+      "assetId": 841873195,
+      "at": "2026-12-06T17:28:48Z"
+    },
+    "adverse-action-notice-dataset/adverse-action-candidate-recommendation-5bfff5aab0.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/adverse-action-notice-dataset/adverse-action-candidate-recommendation-5bfff5aab0.zip",
+      "bytes": 2374674,
+      "sha256": "3835089314631905d3b2a69d455c360ef2798caa514a6d321361a81ce3676ff3",
+      "assetId": 841873323,
+      "at": "2026-12-06T17:28:51Z"
+    },
+    "decision-modeling-cop-white-paper-ability-to-repay/abilitytorepaywhitepaper-20240621-vcr-10d834f448.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/decision-modeling-cop-white-paper-ability-to-repay/abilitytorepaywhitepaper-20240621-vcr-10d834f448.docx",
+      "bytes": 370959,
+      "sha256": "38245d364c2c75f011071b429a99bc1a2c63ad21a81a6cf2a42b519a0fc4281e",
+      "assetId": 841873419,
+      "at": "2026-12-06T17:28:53Z"
+    },
+    "fee-modernization-white-paper/fee-modernization-white-paper-cf26796f91.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/fee-modernization-white-paper/fee-modernization-white-paper-cf26796f91.pdf",
+      "bytes": 579175,
+      "sha256": "104279057e8639074bed86a9fb8f6742bc37856ede3f6341d37745a205d5603b",
+      "assetId": 841873536,
+      "at": "2026-12-06T17:28:56Z"
+    },
+    "rent-roll-dataset/commercial-rent-roll-package-0209677657.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/rent-roll-dataset/commercial-rent-roll-package-0209677657.zip",
+      "bytes": 322436,
+      "sha256": "2768ab74cc5178363c4455764e30da08def53420c7f9e5f703c7c7f30fefb4a8",
+      "assetId": 841873735,
+      "at": "2026-12-06T17:28:59Z"
+    },
+    "credit-reporting-forbearance-guide/cwg-recommendation-forbearance-reporting-final-1a2b6b5b6d.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/credit-reporting-forbearance-guide/cwg-recommendation-forbearance-reporting-final-1a2b6b5b6d.zip",
+      "bytes": 105803,
+      "sha256": "773dee3bef82a1d217043e2f8b92d6d0424ebde326455ebc4f8929edd6edf9cd",
+      "assetId": 841873857,
+      "at": "2026-12-06T17:29:01Z"
+    },
+    "schedule-al-reg-ab-ii-mapping/credit-score-model-name-document-v3-4-0-2016-07-06-6639843058.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/schedule-al-reg-ab-ii-mapping/credit-score-model-name-document-v3-4-0-2016-07-06-6639843058.xlsx",
+      "bytes": 75356,
+      "sha256": "8c3cd013799e3e61cd87cbe7581fb1f804bdf99c6e11eda6a53cdc25274f3f75",
+      "assetId": 841873986,
+      "at": "2026-12-06T17:29:03Z"
+    },
+    "emortgage-closing-guide/2020-04-08-mismo-emortgage-closing-guide-commercial-distribu-8067d9a908.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/emortgage-closing-guide/2020-04-08-mismo-emortgage-closing-guide-commercial-distribu-8067d9a908.pdf",
+      "bytes": 939488,
+      "sha256": "c0976daa5cec81c3d02a636850e468597ce4bae780afc1ebcfb6ffb4776af82c",
+      "assetId": 841874116,
+      "at": "2026-12-06T17:29:05Z"
+    },
+    "logical-data-model-3-6/v3-6-logical-data-model-cr-bff032918b.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/logical-data-model-3-6/v3-6-logical-data-model-cr-bff032918b.zip",
+      "bytes": 7890528,
+      "sha256": "d9e3148cdc080c46a485ec6cb842cc9d7e91b09524235287700806147db53842",
+      "assetId": 841874207,
+      "at": "2026-12-06T17:29:08Z"
+    },
+    "mismo-version-3-1/v3-1-r-2011-04-0571267525.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-1/v3-1-r-2011-04-0571267525.zip",
+      "bytes": 1433538,
+      "sha256": "742276c89d56b54db9572c4476323c11f129a2d1789a72298f5908fe927cacbd",
+      "assetId": 841874355,
+      "at": "2026-12-06T17:29:10Z"
+    },
+    "va-form-26-1880/request-for-certificate-of-eligibility-va-form-26-1880-datas-288ac3b347.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-1880/request-for-certificate-of-eligibility-va-form-26-1880-datas-288ac3b347.xlsx",
+      "bytes": 2282936,
+      "sha256": "343fa4be276658fe2c50aadbb37f862e763e2f5903b0eb66cbb6d7be00d47ace",
+      "assetId": 841874458,
+      "at": "2026-12-06T17:29:12Z"
+    },
+    "eclosing-white-paper/wr2024-09-eclosewhitepaper-vcr-617c8cb4b8.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/eclosing-white-paper/wr2024-09-eclosewhitepaper-vcr-617c8cb4b8.zip",
+      "bytes": 111342,
+      "sha256": "1cb35f8d4542b8fcbfd0b77ebf43461c7d601362edf4c7370cdf03457c094f18",
+      "assetId": 841874584,
+      "at": "2026-12-06T17:29:13Z"
+    },
+    "meg-45/meg-0045-v1-1-5f2c4cca51.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/meg-45/meg-0045-v1-1-5f2c4cca51.docx",
+      "bytes": 103864,
+      "sha256": "31c0e4fe18fcdb85e9a2fee9a821a79086262788740dc8ab3531e1c1909471a4",
+      "assetId": 841874743,
+      "at": "2026-12-06T17:29:16Z"
+    },
+    "housing-counseling-dataset-specification/wr-2025-09-housingcounselingdatasetv1-1-vcr-ed58be9af8.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/housing-counseling-dataset-specification/wr-2025-09-housingcounselingdatasetv1-1-vcr-ed58be9af8.zip",
+      "bytes": 1580179,
+      "sha256": "01ea7eaca3fa96c931eea8184b02ce28ed271479205ebb9c7368c401519a1ffc",
+      "assetId": 841874899,
+      "at": "2026-12-06T17:29:18Z"
+    },
+    "evault-standards-and-smart-doc-validation-rules/wr-2025-25-evaultstandardsv1-1-vcr-82276fdb43.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/evault-standards-and-smart-doc-validation-rules/wr-2025-25-evaultstandardsv1-1-vcr-82276fdb43.zip",
+      "bytes": 1497740,
+      "sha256": "63892d6e8d6414544beeb3ebc12ce516ecf4e077d6781069a9edd2ed7350183b",
+      "assetId": 841874993,
+      "at": "2026-12-06T17:29:20Z"
+    },
+    "closing-instructions-enhanced/closing-instructions-enhanced-vcr-d5a4213168.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/closing-instructions-enhanced/closing-instructions-enhanced-vcr-d5a4213168.zip",
+      "bytes": 2034434,
+      "sha256": "d5a4213168b7ed19020d6c4611b1d7a51b7a60514c6e44b250d96d6067cbbc44",
+      "assetId": 841875083,
+      "at": "2026-12-06T17:29:22Z"
+    },
+    "closing-instructions-commercial/closing-instructions-commercial-distributor-bundle-8c16d43a7c.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/closing-instructions-commercial/closing-instructions-commercial-distributor-bundle-8c16d43a7c.zip",
+      "bytes": 1740955,
+      "sha256": "8c16d43a7c9611c8d76feb1b3be71307d4f71be87e418ef61c492eae1fd7fef6",
+      "assetId": 841875178,
+      "at": "2026-12-06T17:29:24Z"
+    },
+    "closing-instructions-non-commercial/closing-instructions-non-commercial-distributor-bundle-b05ae58657.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/closing-instructions-non-commercial/closing-instructions-non-commercial-distributor-bundle-b05ae58657.zip",
+      "bytes": 1549360,
+      "sha256": "b05ae58657fc0ce381b4d3ae4fd0ba49b2cfad78dcdb1aa24144fbb70ad0b178",
+      "assetId": 841875280,
+      "at": "2026-12-06T17:29:26Z"
+    },
+    "closing-instructions-internal/closing-instructions-internal-use-only-bundle-d2e4942580.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/closing-instructions-internal/closing-instructions-internal-use-only-bundle-d2e4942580.zip",
+      "bytes": 1511671,
+      "sha256": "d2e4942580ea1a5fc769da34c9c69ec95b5d5c9df7ae2a8d56b1aee364e75c2f",
+      "assetId": 841875379,
+      "at": "2026-12-06T17:29:28Z"
+    },
+    "avm-testing-guidance/avm-testing-guidance-and-best-practices-09-28-26-final.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/avm-testing-guidance/avm-testing-guidance-and-best-practices-09-28-26-final.docx",
+      "bytes": 217346,
+      "sha256": "9e6d5cb19fe42cdf10738c85c00c6b4eb9611b6e36e880de67d607be50819b0b",
+      "assetId": 841875484,
+      "at": "2026-12-06T17:29:30Z"
+    }
+  }
+}
