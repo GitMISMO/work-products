@@ -13,11 +13,10 @@
       catalog build gives the website the release address for every file recorded here.
    4. Once .github/wp/take-off exists (Dec 6, 2026, after every link was moved and checked), a file recorded here with
       the same contents is taken off the website copy (removed from files/ on main; every earlier version stays in this
-      repository's history and on its release). A file the MMS Robot saved in the last 15 minutes stays, because the robot
-      reads it back right after saving it. Old addresses under /work-products/files/ go to the release through 404.html.
+      repository's history and on its release). A file that reached its release in the last 15 minutes stays until a later run,
+      because the MMS Robot reads a new file back right after saving it. Old addresses under /work-products/files/ go to the release through 404.html.
    Uses the workflow's own key (GITHUB_TOKEN, contents: write). Nothing is sent anywhere else. */
-import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process';
-import { checkBuf } from './filecheck.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { checkBuf } from './filecheck.mjs';
 const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPOSITORY || 'GitMISMO/work-products';
 const API = `https://api.github.com/repos/${REPO}`, UP = `https://uploads.github.com/repos/${REPO}`, DL = `https://github.com/${REPO}/releases/download/`;
 const REC = 'releases.json', TAKE_OFF = fs.existsSync('.github/wp/take-off'), FRESH_MIN = 15, SAFE = /^[A-Za-z0-9_.-]+$/;
@@ -96,8 +95,7 @@ for (const [tag, x] of rel) for (const a of x.assets || []) {
 if (TAKE_OFF) for (const [key, r] of Object.entries(rec.files)) {
   const lp = path.join('files', key); if (!fs.existsSync(lp)) continue;
   const buf = fs.readFileSync(lp); if (buf.length !== r.bytes || sha256(buf) !== r.sha256) continue;
-  let when = 0; try { when = Number(execFileSync('git', ['log', '-1', '--format=%ct', '--', lp], { encoding: 'utf8' }).trim()) * 1000; } catch (e) {}
-  if (when && Date.now() - when < FRESH_MIN * 60000) continue;
+  if (Date.now() - Date.parse(r.at || 0) < FRESH_MIN * 60000) continue;   /* on its release under 15 minutes: the next run takes it off (the checkout is shallow, so git can't say when the file was saved) */
   fs.rmSync(lp); takenOff.push(key);
   const dir = path.dirname(lp); if (!fs.readdirSync(dir).length) fs.rmdirSync(dir);
 }
