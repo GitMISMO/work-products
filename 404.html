@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MISMO Work Products</title>
+<link rel="icon" type="image/png" sizes="48x48" href="https://resources.mismo.org/assets/favicon-48x48.png">
+<meta name="robots" content="noindex">
+<style>body{font-family:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;color:#0d314c;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.5}a{color:#1a6fb5}</style>
+</head><body>
+<h1 style="font-size:22px">Finding Your Download</h1>
+<p id="msg">One moment…</p>
+<script>
+/* CN-297 (Dec 6, 2026): work product files moved from this website copy to GitHub Releases, where there is room for all of
+   them. An old address (/work-products/files/<product id>/<file>) is sent to the file's new home, found in catalog.json;
+   anything else goes to Standards & Resources on www.mismo.org. */
+(function(){
+  var FIND='https://www.mismo.org/standards-resources', msg=document.getElementById('msg');
+  function say(h){ msg.innerHTML=h; }
+  var m=/\/work-products\/files\/([^\/?#]+)\/([^\/?#]+)/.exec(location.pathname);
+  if(!m){ say('This page isn’t here. MISMO work products are on <a href="'+FIND+'">Standards &amp; Resources</a>.'); return; }
+  var id=decodeURIComponent(m[1]), file=decodeURIComponent(m[2]);
+  fetch('/work-products/catalog.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(c){
+    var p=((c&&c.products)||[]).filter(function(x){ return x.id===id; })[0];
+    var f=p&&(p.files||[]).filter(function(x){ return x.file===file; })[0];
+    if(f&&f.url&&f.url.indexOf('/work-products/files/')<0){ say('This file has moved. Your download is starting; if it doesn’t, <a href="'+f.url+'">download it here</a>.'); location.replace(f.url); return; }
+    if(p){ var share=FIND+'?get='+encodeURIComponent(id); say('That file has been replaced by a newer one. <a href="'+share+'">Get '+String(p.title||'the work product').replace(/[<>&"]/g,'')+' here</a>.'); location.replace(share); return; }
+    say('That file isn’t offered any more. MISMO work products are on <a href="'+FIND+'">Standards &amp; Resources</a>.');
+  }).catch(function(){ say('That file has moved. MISMO work products are on <a href="'+FIND+'">Standards &amp; Resources</a>.'); });
+})();
+</script>
+</body></html>

@@ -8,6 +8,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { checkBuf } from
 const d = JSON.parse(fs.readFileSync('data/products.json', 'utf8'));
 const SRC = process.env.SRC_BASE || String(d.loadedFrom || '').replace(/[^/]*$/, '');
 const IN = 'incoming', used = new Set();
+const REL = fs.existsSync('releases.json') ? (JSON.parse(fs.readFileSync('releases.json', 'utf8')).files || {}) : {};   /* CN-297 */
 function incoming(name) {   /* an original put in incoming/, whole or in numbered parts */
   if (!fs.existsSync(IN)) return null;
   const whole = path.join(IN, name); if (fs.existsSync(whole)) { used.add(whole); return fs.readFileSync(whole); }
@@ -42,6 +43,7 @@ for (const p of d.products || []) {
   for (const f of p.files || []) {
     const dest = path.join('files', p.id, f.file); checked.files++; if (/\.zip$/i.test(f.file)) checked.zips++;
     const saved = fs.existsSync(dest) ? fs.readFileSync(dest) : null;
+    if (!saved && REL[p.id + '/' + f.file] && REL[p.id + '/' + f.file].bytes === f.bytes) { checked.files--; if (/\.zip$/i.test(f.file)) checked.zips--; continue; }   /* kept on its release, off the website copy (CN-297) */
     const problem = saved ? checkBuf(saved, f.file, f.bytes) || checkBuf(saved, f.file) : 'is not saved';
     if (!problem) continue;
     const row = { id: p.id, file: f.file, problem, savedBytes: saved ? saved.length : 0 };

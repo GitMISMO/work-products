@@ -10,10 +10,12 @@ git commit -q -m "Work products: catalog.json rebuilt"
 for i in 1 2 3; do
   git fetch -q origin main || { sleep 5; continue; }
   if ! git rebase -q origin/main; then
-    other=$(git diff --name-only --diff-filter=U | grep -vx -e catalog.json -e checks.json || true)
+    other=$(git diff --name-only --diff-filter=U | grep -vx -e catalog.json -e checks.json -e releases.json || true)
     if [ -n "$other" ]; then echo "Conflict in $other (not a rebuilt list); stopping"; git rebase --abort; exit 1; fi
     # Only the rebuilt lists conflict: start from main's copies; they are rebuilt below.
     git checkout -q --ours catalog.json checks.json 2>/dev/null || true
+    # releases.json (CN-297): this run's copy, read from the releases after main's (releases are only added to)
+    if git diff --name-only --diff-filter=U | grep -qx releases.json; then git checkout -q --theirs releases.json; git add releases.json; fi
     git add catalog.json checks.json
     if git diff --cached --quiet; then GIT_EDITOR=true git rebase --skip >/dev/null
     else GIT_EDITOR=true git rebase --continue >/dev/null; fi
