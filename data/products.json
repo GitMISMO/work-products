@@ -2574,26 +2574,29 @@
     },
     {
       "id": "eheloc-faq",
-      "title": "eHELOC FAQ",
-      "summary": "MISMO® announced the release of the eHELOC FAQ for a 30-day public comment period, open through October 29, 2026. The public comment period allows those who participated in the proposal at least 30-days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 1,
+      "title": "eHELOC Adoption Support",
+      "summary": "The MISMO eHELOC FAQ addresses common industry questions and key implementation considerations to support the adoption of electronic Home Equity Lines of Credit (eHELOCs).",
+      "category": "White Papers and FAQs",
+      "version": "WR2024-19",
+      "status": "Final",
+      "published": "2026-12-07",
+      "license": 4,
       "membersOnly": false,
       "libraryUrl": "https://www.mismo.org/viewdocument/eheloc-faq",
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
         {
-          "name": "WR 2024 19 eHELOC FAQ 20260901 vCP (ZIP)",
-          "file": "wr-2024-19-eheloc-faq-20260901-vcp-2ac59cde3e.zip",
-          "url": "https://resources.mismo.org/work-products/files/eheloc-faq/wr-2024-19-eheloc-faq-20260901-vcp-2ac59cde3e.zip",
-          "bytes": 5490303
+          "name": "eHELOCFAQ 2026110 vCR (DOCX)",
+          "file": "ehelocfaq-2026110-vcr.docx",
+          "url": "https://resources.mismo.org/work-products/files/eheloc-faq/ehelocfaq-2026110-vcr.docx",
+          "bytes": 5683289
         }
       ],
-      "aliases": []
+      "aliases": [
+        "eHELOC FAQ"
+      ],
+      "ticket": "WR2024_19"
     },
     {
       "id": "commercial-financial-operating-statement-data-standard",
