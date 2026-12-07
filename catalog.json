@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T20:54:56Z",
+  "updated": "2026-12-07T21:24:46Z",
   "source": "MISMO Manufacturing System",
-  "count": 129,
+  "count": 131,
   "products": [
     {
       "id": "decision-modeling-cop-white-paper-ability-to-repay",
@@ -433,25 +433,26 @@
     {
       "id": "commercial-enotes-data-glossary",
       "title": "Commercial eNotes Data Glossary",
-      "summary": "MISMO® announced the release of the Commercial eNotes Data Glossary for a 30-day public comment period, open through November 7, 2026. The public comment period allows those who participated in the proposal at least 30-days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 1,
+      "summary": "Standardized terminology and definitions supporting digital notes for commercial and other real estate transactions.",
+      "category": "Digital Mortgage",
+      "version": "WR2025-05",
+      "status": "Final",
+      "published": "2026-12-07",
+      "license": 4,
       "membersOnly": false,
-      "libraryUrl": null,
+      "libraryUrl": "https://www.mismo.org/viewdocument/commercial-enotes-data-glossary-1",
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
         {
-          "name": "WR  Commercial eNotes Glossary 20260925 vCP (ZIP)",
-          "file": "wr-commercial-enotes-glossary-20260925-vcp-6f5babfab1.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-enotes-data-glossary/wr-commercial-enotes-glossary-20260925-vcp-6f5babfab1.zip",
-          "bytes": 105502
+          "name": "CommercialeNoteGlossary 20261110 vCR (DOCX)",
+          "file": "commercialenoteglossary-20261110-vcr.docx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-enotes-data-glossary/commercialenoteglossary-20261110-vcr.docx",
+          "bytes": 114084
         }
       ],
-      "aliases": []
+      "aliases": [],
+      "ticket": "WR2025_05"
     },
     {
       "id": "commercial-financial-operating-statement-data-standard",
@@ -3232,6 +3233,36 @@
       "aliases": []
     },
     {
+      "id": "va-documents-to-data-va-form-26-1805",
+      "title": "VA Documents to Data - VA Form 26-1805",
+      "summary": "",
+      "category": "Datasets",
+      "version": "WR2023-20",
+      "status": "Candidate Recommendation",
+      "published": "2026-12-07",
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": null,
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "MISMO VA Form 26 1805 Dataset Version 1.0 12.07.26 CR (XLSX)",
+          "file": "mismo-va-form-26-1805-dataset-version-1-0-12-07-26-cr.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/va-documents-to-data-va-form-26-1805/mismo-va-form-26-1805-dataset-version-1-0-12-07-26-cr.xlsx",
+          "bytes": 1613151
+        },
+        {
+          "name": "MISMO VA Form 26-1805 Schema Extension Sample File 12.07.26 CR (ZIP)",
+          "file": "mismo-va-form-26-1805-schema-extension-sample-file-12-07-26-cr.zip",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/va-documents-to-data-va-form-26-1805/mismo-va-form-26-1805-schema-extension-sample-file-12-07-26-cr.zip",
+          "bytes": 7821
+        }
+      ],
+      "aliases": [],
+      "ticket": "WR2023_20_03"
+    },
+    {
       "id": "va-form-26-1805-va-request-for-determination-of-reasonable-value",
       "title": "VA Form 26-1805 (VA Request for Determination of Reasonable Value)",
       "summary": "MISMO® announced the release of the VA Form 26-1805 (VA Request for Determination of Reasonable Value) dataset for a 30-day public comment period, open through December 3, 2026. It is part of MISMO’s VA Documents to Data work.",
@@ -3733,6 +3764,30 @@
         }
       ],
       "aliases": []
+    },
+    {
+      "id": "version-3-xml-general-implementation-guide",
+      "title": "Version 3 XML General Implementation Guide",
+      "summary": "The foundational implementation guide for Version 3 of the MISMO Reference Model has been enhanced to include prescriptive guidance for creating wrappers.",
+      "category": "Guides and Guidelines",
+      "version": "WR2024-22",
+      "status": "Final",
+      "published": "2026-12-07",
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/xml-general-implementation-guide",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "MISMO V3 XML Reference Model General iGuide Final (PDF)",
+          "file": "mismo-v3-xml-reference-model-general-iguide-final.pdf",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/version-3-xml-general-implementation-guide/mismo-v3-xml-reference-model-general-iguide-final.pdf",
+          "bytes": 2940729
+        }
+      ],
+      "aliases": [],
+      "ticket": "WR2024_22"
     },
     {
       "id": "version-3-implementation-guides",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:54:56Z",
+  "updated": "2026-12-07T21:24:46Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "va-form-26-1805-va-request-for-determination-of-reasonable-value/mismo-va-form-26-1805-dataset-version-1-0-10-16-26-cp-165c5a49e2.xlsx": {
@@ -849,12 +849,12 @@
       "assetId": 841867346,
       "at": "2026-12-06T17:26:49Z"
     },
-    "commercial-enotes-data-glossary/wr-commercial-enotes-glossary-20260925-vcp-6f5babfab1.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-enotes-data-glossary/wr-commercial-enotes-glossary-20260925-vcp-6f5babfab1.zip",
-      "bytes": 105502,
-      "sha256": "5b5be94e95e2e0e70c0a01349229942b6aaa397f791c221a7ec5b2fe8dcaaed0",
-      "assetId": 841867446,
-      "at": "2026-12-06T17:26:51Z"
+    "commercial-enotes-data-glossary/commercialenoteglossary-20261110-vcr.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-enotes-data-glossary/commercialenoteglossary-20261110-vcr.docx",
+      "bytes": 114084,
+      "sha256": "6520a4c691c0cacccff66226390f557985d311d4a1b94537a38b1d51bd57ae6a",
+      "assetId": 847437831,
+      "at": "2026-12-07T21:24:41Z"
     },
     "mismo-engineering-guidelines-0005-unicode-and-internationalization-v1-0-x263614/meg-0005-unicode-and-internationalization-final-399b6be98f.docx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines-0005-unicode-and-internationalization-v1-0-x263614/meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
@@ -1667,6 +1667,27 @@
       "sha256": "9e6d5cb19fe42cdf10738c85c00c6b4eb9611b6e36e880de67d607be50819b0b",
       "assetId": 841875484,
       "at": "2026-12-06T17:29:30Z"
+    },
+    "version-3-xml-general-implementation-guide/mismo-v3-xml-reference-model-general-iguide-final.pdf": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/version-3-xml-general-implementation-guide/mismo-v3-xml-reference-model-general-iguide-final.pdf",
+      "bytes": 2940729,
+      "sha256": "63c6b31b97091f6f0d01f2ba878959868f5ab6fb4e0c348046b1fc873a98e800",
+      "assetId": 847437912,
+      "at": "2026-12-07T21:24:43Z"
+    },
+    "va-documents-to-data-va-form-26-1805/mismo-va-form-26-1805-dataset-version-1-0-12-07-26-cr.xlsx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-documents-to-data-va-form-26-1805/mismo-va-form-26-1805-dataset-version-1-0-12-07-26-cr.xlsx",
+      "bytes": 1613151,
+      "sha256": "f2cffe27e5e34122a23d3867eb28c2913c7d45a844c84d0db004195de9d5bd75",
+      "assetId": 847438015,
+      "at": "2026-12-07T21:24:45Z"
+    },
+    "va-documents-to-data-va-form-26-1805/mismo-va-form-26-1805-schema-extension-sample-file-12-07-26-cr.zip": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/va-documents-to-data-va-form-26-1805/mismo-va-form-26-1805-schema-extension-sample-file-12-07-26-cr.zip",
+      "bytes": 7821,
+      "sha256": "533b6d4c7aa10b5b04f716bf6c2dd17a1d235c637181a1238da3ad394e4a9e9e",
+      "assetId": 847438054,
+      "at": "2026-12-07T21:24:46Z"
     }
   }
 }
