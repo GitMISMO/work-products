@@ -22,6 +22,13 @@ on:
   push:
     branches: [main]
     paths: ['data/**', 'incoming/**']
+  # CN-363 (Dec 7, 2026): after each website deploy, and hourly as a backup, so a release file the website's catalog
+  # stopped offering (the comment-period file once the final listing is live) is archived then, never before.
+  workflow_run:
+    workflows: [pages-build-deployment]
+    types: [completed]
+  schedule:
+    - cron: '41 * * * *'
 permissions:
   contents: write
 concurrency: { group: work-products, cancel-in-progress: false }

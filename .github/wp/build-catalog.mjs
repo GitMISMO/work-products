@@ -19,11 +19,18 @@ for (const p of products) for (const f of p.files || []) { const fp = path.join(
 const listed = new Set(products.flatMap(p => (p.files || []).map(f => p.id + '/' + f.file))), unlistedFiles = [];
 if (fs.existsSync('files')) for (const dir of fs.readdirSync('files').sort()) { const dp = path.join('files', dir); if (!fs.statSync(dp).isDirectory()) continue;
   for (const f of fs.readdirSync(dp).sort()) if (!listed.has(dir + '/' + f)) unlistedFiles.push(dir + '/' + f); }
-const checks = { at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), products: products.length, filesWithoutLicense: noLicense, badFiles, unlistedFiles };
+/* CN-363 (Dec 7, 2026): every file link in the catalog must be its GitHub Releases address (releases.json, written from the
+   release itself in this run). Any that isn't (not uploaded yet, an upload that failed, a file saved nowhere) is listed as
+   notOnReleases for System Health, which shows it as a Warning naming each one. */
+const REL_URL = /^https:\/\/github\.com\/GitMISMO\/work-products\/releases\/download\/[^/]+\/[^/]+$/;
+const notOnReleases = [];
+for (const p of products) for (const f of p.files || []) if (!(REL_URL.test(f.url || '') && onRelease(p, f) && onRelease(p, f).url === f.url)) notOnReleases.push({ id: p.id, file: f.file, url: f.url || '' });
+const checks = { at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), products: products.length, filesWithoutLicense: noLicense, badFiles, unlistedFiles, notOnReleases };
 const pc = fs.existsSync('checks.json') ? JSON.parse(fs.readFileSync('checks.json', 'utf8')) : null;
-if (!pc || JSON.stringify(pc.filesWithoutLicense) !== JSON.stringify(noLicense) || pc.products !== products.length || JSON.stringify(pc.badFiles || []) !== JSON.stringify(badFiles) || JSON.stringify(pc.unlistedFiles || []) !== JSON.stringify(unlistedFiles)) fs.writeFileSync('checks.json', JSON.stringify(checks, null, 2));
+if (!pc || JSON.stringify(pc.filesWithoutLicense) !== JSON.stringify(noLicense) || pc.products !== products.length || JSON.stringify(pc.badFiles || []) !== JSON.stringify(badFiles) || JSON.stringify(pc.unlistedFiles || []) !== JSON.stringify(unlistedFiles) || JSON.stringify(pc.notOnReleases || null) !== JSON.stringify(notOnReleases)) fs.writeFileSync('checks.json', JSON.stringify(checks, null, 2));
 if (badFiles.length) console.log('Damaged files:', badFiles.map(b => b.id + '/' + b.file + ' ' + b.problem).join('; '));
 if (unlistedFiles.length) console.log('Files no product lists:', unlistedFiles.join(', '));
+if (notOnReleases.length) console.log('File links not on GitHub Releases:', notOnReleases.map(x => x.id + '/' + x.file).join(', '));
 if (noLicense.length) console.log('Products with files but no license:', noLicense.join(', '));
 const prev = fs.existsSync('catalog.json') ? JSON.parse(fs.readFileSync('catalog.json', 'utf8')) : null;
 if (prev && JSON.stringify(prev.products) === JSON.stringify(products)) { console.log('No change'); process.exit(0); }

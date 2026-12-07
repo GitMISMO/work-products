@@ -15,10 +15,17 @@
       the same contents is taken off the website copy (removed from files/ on main; every earlier version stays in this
       repository's history and on its release). A file that reached its release in the last 15 minutes stays until a later run,
       because the MMS Robot reads a new file back right after saving it. Old addresses under /work-products/files/ go to the release through 404.html.
+   5. CN-363 (Dec 7, 2026, Jonna): a release file is archived only once the website's catalog no longer lists it. eHELOC
+      Adoption Support (WR2024_19) went to Not Found: the comment-period zip was archived in the same run that saved the
+      final listing, but the live catalog (GitHub Pages, whose deploy sat in Queued) still offered the old zip. So a file
+      still listed by the live catalog (resources.mismo.org/work-products/catalog.json) or by the catalog.json in this
+      checkout is kept as it is; the workflow runs again after each website deploy (and hourly as a backup), and the run
+      that finds the final listing live archives it. If the live catalog can't be read, nothing is archived that run.
    Uses the workflow's own key (GITHUB_TOKEN, contents: write). Nothing is sent anywhere else. */
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { checkBuf } from './filecheck.mjs';
 const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPOSITORY || 'GitMISMO/work-products';
-const API = `https://api.github.com/repos/${REPO}`, UP = `https://uploads.github.com/repos/${REPO}`, DL = `https://github.com/${REPO}/releases/download/`;
+const API = `${process.env.WP_API_BASE || 'https://api.github.com'}/repos/${REPO}`, UP = `${process.env.WP_UPLOAD_BASE || 'https://uploads.github.com'}/repos/${REPO}`, DL = `https://github.com/${REPO}/releases/download/`;
+const LIVE = process.env.WP_LIVE_CATALOG || 'https://resources.mismo.org/work-products/catalog.json';
 const REC = 'releases.json', TAKE_OFF = fs.existsSync('.github/wp/take-off'), FRESH_MIN = 15, SAFE = /^[A-Za-z0-9_.-]+$/;
 if (!TOKEN) { console.log('Releases: no GITHUB_TOKEN; nothing done.'); process.exit(0); }
 const H = { Authorization: `Bearer ${TOKEN}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'mismo-work-products' };
@@ -56,7 +63,14 @@ async function archiveAsset(x, a) {
   a.name = name; return name;
 }
 
-const uploaded = [], archived = [], missing = [], failed = [], takenOff = [];
+/* CN-363: what the website's catalog offers right now (live), and what this checkout's catalog.json offers (before this
+   run rebuilds it). A release file either one lists is never archived. null = the live catalog couldn't be read. */
+const offered = new Set(); let liveRead = false;
+const addCat = c => { for (const p of (c && c.products) || []) for (const f of p.files || []) if (p.id && f && f.file) offered.add(p.id + '/' + f.file); };
+try { const r = await fetch(LIVE + (LIVE.includes('?') ? '&' : '?') + 'at=' + Date.now(), { cache: 'no-store', headers: { 'User-Agent': 'mismo-work-products' } });
+  if (r.ok) { const c = await r.json(); if (Array.isArray(c.products) && c.products.length) { addCat(c); liveRead = true; } } } catch (e) { /* liveRead stays false */ }
+try { if (fs.existsSync('catalog.json')) addCat(JSON.parse(fs.readFileSync('catalog.json', 'utf8'))); } catch (e) {}
+const uploaded = [], archived = [], missing = [], failed = [], takenOff = [], held = [];
 const listed = new Map();   /* product id -> Set of file names it lists */
 for (const p of d.products || []) {
   if (p.membersOnly || !p.id || !SAFE.test(p.id)) continue;
@@ -89,6 +103,8 @@ for (const p of d.products || []) {
 for (const [tag, x] of rel) for (const a of x.assets || []) {
   if (/^archived-/.test(a.name)) continue;
   const L = listed.get(tag); if (L && L.has(a.name)) continue;
+  if (!liveRead) { held.push(`${tag}/${a.name} (the website's catalog couldn't be read)`); continue; }
+  if (offered.has(tag + '/' + a.name)) { held.push(`${tag}/${a.name} (the website's catalog still offers it)`); continue; }   /* CN-363 */
   try { archived.push(`${tag}/${a.name} → ${await archiveAsset(x, a)}`); } catch (e) { failed.push(`${tag}/${a.name}: ${e.message || e}`); }
 }
 /* take the moved files off the website copy (only once take-off is switched on) */
@@ -101,9 +117,10 @@ if (TAKE_OFF) for (const [key, r] of Object.entries(rec.files)) {
 }
 const sig = o => JSON.stringify(Object.entries(o.files || {}).sort());
 if (sig(rec) !== sig(prev)) { rec.updated = new Date().toISOString().replace(/\.\d+Z$/, 'Z'); fs.writeFileSync(REC, JSON.stringify(rec, null, 2) + '\n'); }
-console.log(`Releases: ${Object.keys(rec.files).length} files on releases; ${uploaded.length} uploaded, ${archived.length} archived, ${takenOff.length} taken off the website copy${TAKE_OFF ? '' : ' (take-off is off)'}, ${missing.length} not saved anywhere, ${failed.length} failed.`);
+console.log(`Releases: ${Object.keys(rec.files).length} files on releases; ${uploaded.length} uploaded, ${archived.length} archived, ${held.length} kept until the website's catalog stops offering them, ${takenOff.length} taken off the website copy${TAKE_OFF ? '' : ' (take-off is off)'}, ${missing.length} not saved anywhere, ${failed.length} failed.`);
 for (const x of uploaded) console.log('Uploaded', x);
 for (const x of archived) console.log('Archived', x);
+for (const x of held) console.log('Kept for now (CN-363):', x);
 for (const x of missing) console.log('Not saved anywhere:', x);
 for (const x of failed) console.log('NOT done:', x);
 if (failed.length) process.exit(1);
