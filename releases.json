@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:29:30Z",
+  "updated": "2026-12-07T20:54:56Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "va-form-26-1805-va-request-for-determination-of-reasonable-value/mismo-va-form-26-1805-dataset-version-1-0-10-16-26-cp-165c5a49e2.xlsx": {
@@ -1276,12 +1276,12 @@
       "assetId": 841870000,
       "at": "2026-12-06T17:27:42Z"
     },
-    "eheloc-faq/wr-2024-19-eheloc-faq-20260901-vcp-2ac59cde3e.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/eheloc-faq/wr-2024-19-eheloc-faq-20260901-vcp-2ac59cde3e.zip",
-      "bytes": 5490303,
-      "sha256": "46d88797b12f137c31b3aae4223492d5a25155a2bbad3242f6da33a2a1544578",
-      "assetId": 841870108,
-      "at": "2026-12-06T17:27:44Z"
+    "eheloc-faq/ehelocfaq-2026110-vcr.docx": {
+      "url": "https://github.com/GitMISMO/work-products/releases/download/eheloc-faq/ehelocfaq-2026110-vcr.docx",
+      "bytes": 5683289,
+      "sha256": "5d82412a86e5c13a8f9513ddc8b5468568f0139ee4b21879b35aad5c29e5d89c",
+      "assetId": 847336300,
+      "at": "2026-12-07T20:54:56Z"
     },
     "commercial-financial-operating-statement-data-standard/financial-operating-statement-data-package-6e1c2cc07b.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/commercial-financial-operating-statement-data-standard/financial-operating-statement-data-package-6e1c2cc07b.zip",
