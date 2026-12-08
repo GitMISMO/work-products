@@ -3,29 +3,6 @@
   "loadedFrom": "https://higherlogicdownload.s3.amazonaws.com/MISMO/b0af7660-1193-44cf-ad90-4073559f7527/UploadedImages/Standards_Downloads/mm-catalog-c04028a0b1.js",
   "products": [
     {
-      "id": "va-form-26-1805-va-request-for-determination-of-reasonable-value",
-      "title": "VA Form 26-1805 (VA Request for Determination of Reasonable Value)",
-      "summary": "MISMO® announced the release of the VA Form 26-1805 (VA Request for Determination of Reasonable Value) dataset for a 30-day public comment period, open through December 3, 2026. It is part of MISMO’s VA Documents to Data work.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 1,
-      "membersOnly": false,
-      "libraryUrl": "https://www.mismo.org/viewdocument/va-form-26-1805-va-request-for-determination-of-reasonable-value",
-      "externalUrl": null,
-      "purchaseUrl": null,
-      "files": [
-        {
-          "name": "MISMO VA Form 26-1805 Dataset Version 1.0 10.16.26 CP (XLSX)",
-          "file": "mismo-va-form-26-1805-dataset-version-1-0-10-16-26-cp-165c5a49e2.xlsx",
-          "url": "https://resources.mismo.org/work-products/files/va-form-26-1805-va-request-for-determination-of-reasonable-value/mismo-va-form-26-1805-dataset-version-1-0-10-16-26-cp-165c5a49e2.xlsx",
-          "bytes": 1606189
-        }
-      ],
-      "aliases": []
-    },
-    {
       "id": "loan-estimate-mapping",
       "title": "Revised Loan Estimate Mapping",
       "summary": "MISMO® announced the release of the revised Loan Estimate Mapping for a 30-day public comment period, open through December 3, 2026. The public comment period allows those who participated in the proposal at least 30 days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
@@ -3808,7 +3785,9 @@
           "bytes": 7821
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "VA Form 26-1805 (VA Request for Determination of Reasonable Value)"
+      ],
       "ticket": "WR2023_20_03"
     }
   ]
