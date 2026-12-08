@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:04:48Z",
+  "updated": "2026-12-08T14:54:52Z",
   "source": "MISMO Manufacturing System",
   "count": 130,
   "products": [
@@ -2935,6 +2935,32 @@
       "aliases": []
     },
     {
+      "id": "smart-doc-version-3",
+      "title": "SMART Doc V3 iGuide Updates",
+      "summary": "The MISMO SMART Doc® V3 iGuide provides practical guidance for implementing SMART Doc V3 specifications, including document creation, data integration, validation, and electronic signatures.",
+      "category": "Digital Mortgage",
+      "version": "WR2026-04",
+      "status": "Final",
+      "published": "2026-12-07",
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/smart-doc-version-3",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "WR2026 04 SMARTDocV3iGuide Updates vCR (ZIP)",
+          "file": "wr2026-04-smartdocv3iguide-updates-vcr.zip",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-version-3/wr2026-04-smartdocv3iguide-updates-vcr.zip",
+          "bytes": 8849883
+        }
+      ],
+      "aliases": [
+        "SMART Doc® Version 3"
+      ],
+      "ticket": "WR2026_04"
+    },
+    {
       "id": "smart-doc-faq",
       "title": "SMART Doc® FAQ",
       "summary": "MISMO's consolidated SMART Doc ® FAQ was approved as final in September of 2024. This updated product will streamline information about two specifications into one, easily accessible document.",
@@ -3038,29 +3064,6 @@
           "file": "wr2023-02-securityinstrument-vcr-6bee502d89.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-v3-security-instrument-specification/wr2023-02-securityinstrument-vcr-6bee502d89.zip",
           "bytes": 42742774
-        }
-      ],
-      "aliases": []
-    },
-    {
-      "id": "smart-doc-version-3",
-      "title": "SMART Doc® Version 3",
-      "summary": "The acronym SMART represents: • Securable • Manageable • Archivable • Retrievable • Transferable MISMO® announced revisions to the SMART Doc® Version 3 PDF Implementation Guidefor a 30-day public comment period, open through October 29, 2026.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 1,
-      "membersOnly": false,
-      "libraryUrl": "https://www.mismo.org/viewdocument/smart-doc-version-3",
-      "externalUrl": null,
-      "purchaseUrl": null,
-      "files": [
-        {
-          "name": "WR 2026 04 SMARTDOCV3iGuideUpdates vCP (ZIP)",
-          "file": "wr-2026-04-smartdocv3iguideupdates-vcp-3df3cff8c7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-version-3/wr-2026-04-smartdocv3iguideupdates-vcp-3df3cff8c7.zip",
-          "bytes": 8842379
         }
       ],
       "aliases": []
