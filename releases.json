@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:55:08Z",
+  "updated": "2026-12-08T14:55:28Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -356,8 +356,8 @@
       "url": "https://github.com/GitMISMO/work-products/releases/download/smart-doc-version-3/wr2026-04-smartdocv3iguide-updates-vcr.zip",
       "bytes": 8849883,
       "sha256": "c00455fa632a46bfbd6812d17ae5ac3d7bcc7c5f34523f23b23e37a8189d0fb8",
-      "assetId": 850920000,
-      "at": "2026-12-08T14:55:08Z"
+      "assetId": 850921277,
+      "at": "2026-12-08T14:55:28Z"
     },
     "mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx",
