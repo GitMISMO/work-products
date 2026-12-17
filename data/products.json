@@ -5,7 +5,7 @@
     {
       "id": "loan-estimate-mapping",
       "title": "Revised Loan Estimate Mapping",
-      "summary": "MISMO® announced the release of the revised Loan Estimate Mapping for a 30-day public comment period, open through December 3, 2026. The public comment period allows those who participated in the proposal at least 30 days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
+      "summary": "The revised Loan Estimate Mapping shows how the data points on the Loan Estimate map to the MISMO Reference Model, giving the industry a consistent way to exchange Loan Estimate data.",
       "category": null,
       "version": null,
       "status": null,
@@ -28,7 +28,7 @@
     {
       "id": "title-order-dataset-specification-part-b",
       "title": "Title and Closing Order Dataset Specification",
-      "summary": "MISMO® announced the release of the Title and Closing Order Dataset Specification for a 30-day public comment period, open through December 3, 2026. It was developed by the Title and Closing Documents to Data Development Workgroup to give the industry a consistent way to exchange title and closing order data.",
+      "summary": "The Title and Closing Order Dataset Specification was developed by the Title and Closing Documents to Data Development Workgroup to give the industry a consistent way to exchange title and closing order data.",
       "category": null,
       "version": null,
       "status": null,
@@ -514,7 +514,7 @@
     {
       "id": "version-3-implementation-guides",
       "title": "Version 3 XML General Information Guide",
-      "summary": "MISMO® announced the release of the Version 3 XML General Implementation Guide for a 30-day public comment period, open through November 7, 2026. The public comment period allows those who participated in the proposal at least 30-days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
+      "summary": "The Version 3 XML General Implementation Guide (General Information Guide) explains how to use MISMO Version 3 XML and the Reference Model to exchange mortgage data.",
       "category": null,
       "version": null,
       "status": null,
@@ -1311,7 +1311,7 @@
     {
       "id": "remote-online-notarization-standards",
       "title": "Remote Online Notarization (RON) Standards V2",
-      "summary": "The Remote Online Notarization Standards (RON) V2 public comment period ended August 27, 2024. Comments were received that the development workgroup is still working through to resolve.",
+      "summary": "The Remote Online Notarization (RON) Standards V2 describe the standards for performing remote online notarizations in the mortgage industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -1444,7 +1444,7 @@
     {
       "id": "title-settlement-pricing-dataset",
       "title": "Title & Settlement Pricing Dataset",
-      "summary": "MISMO® announced the release of the Title & Settlement Pricing Dataset for a 30-day public comment period, open through October 29, 2026. The public comment period allows those who participated in the proposal at least 30-days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
+      "summary": "The Title & Settlement Pricing Dataset gives the industry a consistent way to exchange title and settlement pricing data.",
       "category": null,
       "version": null,
       "status": null,
@@ -1628,7 +1628,7 @@
     {
       "id": "industry-loan-application-dataset-ilad-2-3-0",
       "title": "Industry Loan Application Dataset (iLAD) 2.3.0",
-      "summary": "The iLAD version 2.3.0 extends the capabilities and increases the effectiveness of this dataset which serves as the industry’s standard method for exchanging data associated with originating and underwriting mortgage loans. The 30-day public comment period for this dataset runs through April 20th, 2023.",
+      "summary": "The iLAD version 2.3.0 extends the capabilities and increases the effectiveness of this dataset, which serves as the industry’s standard method for exchanging data associated with originating and underwriting mortgage loans.",
       "category": null,
       "version": null,
       "status": null,
@@ -1656,7 +1656,7 @@
     },
     {
       "id": "mortgage-insurance-estimated-rate-quote-api",
-      "title": "MI Estimated Rate Quote JSON API Annual Maintenance",
+      "title": "MI Estimated Rate Quote JSON API",
       "summary": "The JSON Estimated Rate Quote is designed to provide lenders with the MI Rate prior to submitting an MI Order. Generally this type of rate quote is used early in the process to obtain a rate quote for disclosure. The JSON Estimated Rate Quote was created for trading partners who would like to utilize a more lightweight REST Based API transaction than the XML Estimated Rate Quote.",
       "category": "APIs",
       "version": "WR2025-03",
@@ -1681,7 +1681,9 @@
           "bytes": 21671
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "MI Estimated Rate Quote JSON API Annual Maintenance"
+      ],
       "ticket": "WR2025_03"
     },
     {
@@ -3153,7 +3155,7 @@
     {
       "id": "life-of-loan",
       "title": "MISMO Life of Loan",
-      "summary": "MISMO® announced updates to the MISMO Life of Loan for a 30-day public comment period, open through October 14, 2026. The public comment period allows those who participated in the proposal at least 30-days’ notice prior to final release to review and disclose any applicable Patent Rights (as defined by MISMO’s 2018 Intellectual Property Rights Policy).",
+      "summary": "The MISMO Life of Loan shows the stages of a mortgage loan from origination through servicing and the data and documents exchanged at each stage.",
       "category": null,
       "version": null,
       "status": null,
@@ -3763,8 +3765,8 @@
     },
     {
       "id": "va-documents-to-data-va-form-26-1805",
-      "title": "VA Documents to Data - VA Form 26-1805",
-      "summary": "",
+      "title": "VA Form 26-1805 (VA Request for Determination of Reasonable Value)",
+      "summary": "The VA Form 26-1805 (VA Request for Determination of Reasonable Value) dataset, developed by the VA Documents to Data effort, gives the industry a consistent way to exchange the data on this VA form.",
       "category": "Datasets",
       "version": "WR2023-20",
       "status": "Candidate Recommendation",
@@ -3789,7 +3791,7 @@
         }
       ],
       "aliases": [
-        "VA Form 26-1805 (VA Request for Determination of Reasonable Value)"
+        "VA Documents to Data - VA Form 26-1805"
       ],
       "ticket": "WR2023_20_03"
     }
