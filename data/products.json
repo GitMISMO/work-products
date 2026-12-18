@@ -40,10 +40,10 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "Title and Closing Dataset Specification 11.5.2026, with Order Dataset CP (ZIP)",
-          "file": "title-and-closing-dataset-specification-11-5-2026-cp-9a81b6de3a.zip",
-          "url": "https://resources.mismo.org/work-products/files/title-order-dataset-specification-part-b/title-and-closing-dataset-specification-11-5-2026-cp-9a81b6de3a.zip",
-          "bytes": 18451119
+          "name": "Title and Closing Order Dataset Specification 10.19.26 CP (XLSX)",
+          "file": "title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/title-order-dataset-specification-part-b/title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
+          "bytes": 1732061
         }
       ],
       "aliases": []
@@ -420,31 +420,6 @@
       "purchaseUrl": null,
       "files": [],
       "aliases": []
-    },
-    {
-      "id": "business-glossary-user-guide",
-      "title": "Business Glossary User Guide",
-      "summary": "The Business Glossary and associated User Guide was published as Final status on January 8, 2026. Recent updates incorporate terms from the MISMO Artificial Intelligence Glossary, key terminology related to Housing Counseling participants and practices, and terms associated with the MISMO Life of Loan Process Model related to Origination and Servicing.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 4,
-      "membersOnly": false,
-      "libraryUrl": "https://www.mismo.org/viewdocument/business-glossary",
-      "externalUrl": "https://resources.mismo.org/glossary/",
-      "purchaseUrl": null,
-      "files": [
-        {
-          "name": "Business Glossary User Guide 11.10.25 Final (ZIP)",
-          "file": "business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
-          "url": "https://resources.mismo.org/work-products/files/business-glossary-user-guide/business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
-          "bytes": 2163609
-        }
-      ],
-      "aliases": [],
-      "externalLabel": "Open the Business Glossary",
-      "externalText": "Every term is searchable in the MISMO Business Glossary, open to everyone."
     },
     {
       "id": "loan-boarding-data-segment-of-the-industry-transfer-of-servicing-dataset-itsd",
@@ -1197,6 +1172,98 @@
           "file": "title-and-closing-dataset-specification-11-5-2026-vcr.zip",
           "url": "https://resources.mismo.org/work-products/files/title-and-closing-dataset-specifications/title-and-closing-dataset-specification-11-5-2026-vcr.zip",
           "bytes": 18451119
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "alta-title-commitment-dataset",
+      "title": "ALTA Title Commitment Dataset",
+      "summary": "The ALTA Title Commitment Dataset maps the information on an ALTA title commitment to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 4, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "ALTA Title Commitment 05.04.2023 vCR (XLSX)",
+          "file": "alta-title-commitment-05-04-2023-vcr.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/alta-title-commitment-dataset/alta-title-commitment-05-04-2023-vcr.xlsx",
+          "bytes": 5916147
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "closing-protection-letter-dataset",
+      "title": "Closing Protection Letter Dataset",
+      "summary": "The Closing Protection Letter Dataset maps the information on a closing protection letter to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 4, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Closing Protection Letter 05.04.2023 vCR (XLSX)",
+          "file": "closing-protection-letter-05-04-2023-vcr.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/closing-protection-letter-dataset/closing-protection-letter-05-04-2023-vcr.xlsx",
+          "bytes": 3549774
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "fee-sheet-dataset",
+      "title": "Fee Sheet Dataset",
+      "summary": "The Fee Sheet Dataset maps the information on a title and settlement fee sheet to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 16, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Fee Sheet 05.16.2023 vCR (XLSX)",
+          "file": "fee-sheet-05-16-2023-vcr.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/fee-sheet-dataset/fee-sheet-05-16-2023-vcr.xlsx",
+          "bytes": 2653925
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "title-endorsements-dataset",
+      "title": "Title Endorsements Dataset",
+      "summary": "The Title Endorsements Dataset maps title insurance endorsement information to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 17, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Title Endorsements Dataset 05.17.2023 CR (XLSX)",
+          "file": "title-endorsements-dataset-05-17-2023-cr.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/title-endorsements-dataset/title-endorsements-dataset-05-17-2023-cr.xlsx",
+          "bytes": 2033911
         }
       ],
       "aliases": []
@@ -2637,24 +2704,6 @@
         }
       ],
       "aliases": []
-    },
-    {
-      "id": "business-glossary-details",
-      "title": "Business Glossary Details",
-      "summary": "Business Glossary The MISMO Business Glossary is a business-friendly glossary of terms and definitions representing content from MISMO and non-MISMO sources. The glossary includes information about common business processes, business events, business terms, calculations, documents, forms and much more.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": null,
-      "membersOnly": false,
-      "libraryUrl": null,
-      "externalUrl": "https://resources.mismo.org/glossary/",
-      "purchaseUrl": null,
-      "files": [],
-      "aliases": [],
-      "externalLabel": "Open the Business Glossary",
-      "externalText": "Every term is searchable in the MISMO Business Glossary, open to everyone."
     },
     {
       "id": "industry-recommendations",
