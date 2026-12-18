@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:32:36Z",
+  "updated": "2026-12-18T16:33:24Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -12,7 +12,7 @@
     "title-order-dataset-specification-part-b/title-and-closing-order-dataset-specification-10-19-26-cp.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/title-order-dataset-specification-part-b/title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
       "bytes": 1732061,
-      "sha256": "b84c40e938f559b24ca12fab2087b1dac1baa63ba1cfd69729e63eaff2acb2df",
+      "sha256": "",
       "assetId": 901984489,
       "at": "2026-12-18T16:32:26Z"
     },
@@ -481,28 +481,28 @@
     "alta-title-commitment-dataset/alta-title-commitment-05-04-2023-vcr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/alta-title-commitment-dataset/alta-title-commitment-05-04-2023-vcr.xlsx",
       "bytes": 5916147,
-      "sha256": "4f93c50975501655efadf034127690dd960cd9ff89555a77bbc2a82e52aa4ae9",
+      "sha256": "",
       "assetId": 901984624,
       "at": "2026-12-18T16:32:29Z"
     },
     "closing-protection-letter-dataset/closing-protection-letter-05-04-2023-vcr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/closing-protection-letter-dataset/closing-protection-letter-05-04-2023-vcr.xlsx",
       "bytes": 3549774,
-      "sha256": "f3c86ae68f0a05fdb8ee4b416e6d01a8c0cb139a43054d8f8ef79346fa9fb60d",
+      "sha256": "",
       "assetId": 901984872,
-      "at": "2026-12-18T16:32:32Z"
+      "at": "2026-12-18T16:32:31Z"
     },
     "fee-sheet-dataset/fee-sheet-05-16-2023-vcr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/fee-sheet-dataset/fee-sheet-05-16-2023-vcr.xlsx",
       "bytes": 2653925,
-      "sha256": "bb34a4c93ca2153a2eb625a0f464fc05a470a8360763b7f89ba6fb9461be493f",
+      "sha256": "",
       "assetId": 901985070,
       "at": "2026-12-18T16:32:34Z"
     },
     "title-endorsements-dataset/title-endorsements-dataset-05-17-2023-cr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/title-endorsements-dataset/title-endorsements-dataset-05-17-2023-cr.xlsx",
       "bytes": 2033911,
-      "sha256": "7d87a99b44b3854c6cd4846d94c9f8d0086e0bc5dcd6c9f078a3b6d946669240",
+      "sha256": "",
       "assetId": 901985245,
       "at": "2026-12-18T16:32:36Z"
     },
