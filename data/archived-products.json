@@ -1,0 +1,52 @@
+{
+  "note": "Work products taken off the public list (catalog.json), kept here so nothing is lost. build-catalog.mjs does not read this file.",
+  "products": [
+    {
+      "archivedOn": "2026-12-18",
+      "reason": "MISMO staff request (CN-628, approved by Jonna): not a work product; its text was out of date.",
+      "id": "business-glossary-details",
+      "title": "Business Glossary Details",
+      "summary": "Business Glossary The MISMO Business Glossary is a business-friendly glossary of terms and definitions representing content from MISMO and non-MISMO sources. The glossary includes information about common business processes, business events, business terms, calculations, documents, forms and much more.",
+      "category": null,
+      "version": null,
+      "status": null,
+      "published": null,
+      "license": null,
+      "membersOnly": false,
+      "libraryUrl": null,
+      "externalUrl": "https://resources.mismo.org/glossary/",
+      "purchaseUrl": null,
+      "files": [],
+      "aliases": [],
+      "externalLabel": "Open the Business Glossary",
+      "externalText": "Every term is searchable in the MISMO Business Glossary, open to everyone."
+    },
+    {
+      "archivedOn": "2026-12-18",
+      "reason": "MISMO staff request (CN-628, approved by Jonna): no longer applies; replaced by the Guided Tour on the Business Glossary page.",
+      "id": "business-glossary-user-guide",
+      "title": "Business Glossary User Guide",
+      "summary": "The Business Glossary and associated User Guide was published as Final status on January 8, 2026. Recent updates incorporate terms from the MISMO Artificial Intelligence Glossary, key terminology related to Housing Counseling participants and practices, and terms associated with the MISMO Life of Loan Process Model related to Origination and Servicing.",
+      "category": null,
+      "version": null,
+      "status": null,
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/business-glossary",
+      "externalUrl": "https://resources.mismo.org/glossary/",
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Business Glossary User Guide 11.10.25 Final (ZIP)",
+          "file": "business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
+          "url": "https://resources.mismo.org/work-products/files/business-glossary-user-guide/business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
+          "bytes": 2163609
+        }
+      ],
+      "aliases": [],
+      "externalLabel": "Open the Business Glossary",
+      "externalText": "Every term is searchable in the MISMO Business Glossary, open to everyone."
+    }
+  ]
+}
