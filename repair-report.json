@@ -1,20 +1,11 @@
 {
-  "at": "2026-12-18T16:29:16Z",
+  "at": "2026-12-18T16:31:04Z",
   "source": "https://higherlogicdownload.s3.amazonaws.com/MISMO/b0af7660-1193-44cf-ad90-4073559f7527/UploadedImages/Standards_Downloads/",
   "checked": {
     "files": 1,
     "zips": 0
   },
-  "fixed": [
-    {
-      "id": "schedule-al-reg-ab-ii-mapping",
-      "file": "schedule-al-fields-mismo-map-6dec2016.xlsx",
-      "problem": "is not saved",
-      "savedBytes": 0,
-      "from": "incoming",
-      "bytes": 310372
-    }
-  ],
+  "fixed": [],
   "failed": [],
   "comment": []
 }
