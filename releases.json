@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:29:42Z",
+  "updated": "2026-12-18T16:30:22Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -1482,9 +1482,9 @@
     "schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx",
       "bytes": 310372,
-      "sha256": "",
-      "assetId": 901971414,
-      "at": "2026-12-18T16:29:18Z"
+      "sha256": "08bd0f5aedcf46c79fd24b372cbafa36c3f3c8323cd10b2321f6729ee0edbca6",
+      "assetId": 901975931,
+      "at": "2026-12-18T16:30:22Z"
     },
     "emortgage-closing-guide/2020-04-08-mismo-emortgage-closing-guide-commercial-distribu-8067d9a908.pdf": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/emortgage-closing-guide/2020-04-08-mismo-emortgage-closing-guide-commercial-distribu-8067d9a908.pdf",
