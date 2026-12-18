@@ -1446,7 +1446,7 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "MEG 0047 MISMO Unique Identifiers v1.0 02.05.2025 (1) (DOCX)",
+          "name": "MISMO Unique Identifiers iGuide v1.0 5.13.25 (DOCX)",
           "file": "meg-0047-mismo-unique-identifiers-v1-0-02-05-2025-1-b372aa8228.docx",
           "url": "https://resources.mismo.org/work-products/files/mismo-unique-identifiers-implementation-guide/meg-0047-mismo-unique-identifiers-v1-0-02-05-2025-1-b372aa8228.docx",
           "bytes": 125130
@@ -3201,10 +3201,10 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "Credit Score Model Name Document - V3 4 0 (2016-07-06) (XLSX)",
-          "file": "credit-score-model-name-document-v3-4-0-2016-07-06-6639843058.xlsx",
-          "url": "https://resources.mismo.org/work-products/files/schedule-al-reg-ab-ii-mapping/credit-score-model-name-document-v3-4-0-2016-07-06-6639843058.xlsx",
-          "bytes": 75356
+          "name": "Schedule AL fields-MISMO Map 6Dec2016 (XLSX)",
+          "file": "schedule-al-fields-mismo-map-6dec2016.xlsx",
+          "url": "https://resources.mismo.org/work-products/files/schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx",
+          "bytes": 310372
         }
       ],
       "aliases": []
