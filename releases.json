@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:29:18Z",
+  "updated": "2026-12-18T16:29:42Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -1482,7 +1482,7 @@
     "schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx",
       "bytes": 310372,
-      "sha256": "08bd0f5aedcf46c79fd24b372cbafa36c3f3c8323cd10b2321f6729ee0edbca6",
+      "sha256": "",
       "assetId": 901971414,
       "at": "2026-12-18T16:29:18Z"
     },
