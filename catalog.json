@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:28:59Z",
+  "updated": "2026-12-18T16:29:19Z",
   "source": "MISMO Manufacturing System",
   "count": 130,
   "products": [
@@ -2628,7 +2628,7 @@
         {
           "name": "Schedule AL fields-MISMO Map 6Dec2016 (XLSX)",
           "file": "schedule-al-fields-mismo-map-6dec2016.xlsx",
-          "url": "https://resources.mismo.org/work-products/files/schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx",
           "bytes": 310372
         }
       ],
