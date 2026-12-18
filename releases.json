@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:01:10Z",
+  "updated": "2026-12-18T15:47:11Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -44,26 +44,12 @@
       "assetId": 841858157,
       "at": "2026-12-06T17:24:05Z"
     },
-    "va-form-26-8937-verification-of-va-benefits/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-8937-verification-of-va-benefits/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-      "bytes": 1179516,
-      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
-      "assetId": 841858287,
-      "at": "2026-12-06T17:24:07Z"
-    },
     "va-form-26-8937-verification-of-va-benefits/va-verification-of-benefits-form-26-8937-final-c8a8c17426.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-8937-verification-of-va-benefits/va-verification-of-benefits-form-26-8937-final-c8a8c17426.zip",
       "bytes": 2343113,
       "sha256": "c626e2e642f6dadf70ecb7e78ded06801fe508797d7fc18a4638cc34e8a02dd7",
       "assetId": 841858368,
       "at": "2026-12-06T17:24:08Z"
-    },
-    "mismo-engineering-guideline-meg-0042/meg-0016-v1-3-66fd20d789.docx": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-0042/meg-0016-v1-3-66fd20d789.docx",
-      "bytes": 51072,
-      "sha256": "e743fa610d62388479801586f4e1fc773186f69377371072c9c1a07c932a52a2",
-      "assetId": 841858514,
-      "at": "2026-12-06T17:24:10Z"
     },
     "mismo-engineering-guideline-meg-0042/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-0042/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
@@ -78,20 +64,6 @@
       "sha256": "7e7412dd1790b99d8053a6874422289287edd2b6c60a092a6ca364c10106732c",
       "assetId": 841858603,
       "at": "2026-12-06T17:24:12Z"
-    },
-    "industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-      "bytes": 1324468,
-      "sha256": "89792c083972b3c4d3719b24063998dd18c732322f7a3c0c189c3a9261a32adf",
-      "assetId": 841858685,
-      "at": "2026-12-06T17:24:13Z"
-    },
-    "industry-loan-application-dataset-ilad-2-5-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-      "bytes": 1179516,
-      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
-      "assetId": 841858720,
-      "at": "2026-12-06T17:24:14Z"
     },
     "industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-v2-5-0-cr-27e174778e.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-v2-5-0-cr-27e174778e.zip",
@@ -247,20 +219,6 @@
       "assetId": 841860365,
       "at": "2026-12-06T17:24:42Z"
     },
-    "artificial-intelligence-glossary/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-      "bytes": 1324468,
-      "sha256": "89792c083972b3c4d3719b24063998dd18c732322f7a3c0c189c3a9261a32adf",
-      "assetId": 841860476,
-      "at": "2026-12-06T17:24:44Z"
-    },
-    "artificial-intelligence-glossary/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-      "bytes": 1179516,
-      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
-      "assetId": 841860510,
-      "at": "2026-12-06T17:24:44Z"
-    },
     "artificial-intelligence-glossary/wr2024-14-aiglossary-vcr-f1c5ada964.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/wr2024-14-aiglossary-vcr-f1c5ada964.zip",
       "bytes": 216975,
@@ -358,13 +316,6 @@
       "sha256": "c00455fa632a46bfbd6812d17ae5ac3d7bcc7c5f34523f23b23e37a8189d0fb8",
       "assetId": 850942088,
       "at": "2026-12-08T15:01:10Z"
-    },
-    "mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx",
-      "bytes": 51072,
-      "sha256": "e743fa610d62388479801586f4e1fc773186f69377371072c9c1a07c932a52a2",
-      "assetId": 841861637,
-      "at": "2026-12-06T17:25:06Z"
     },
     "mismo-engineering-guideline-meg-47/meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-47/meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx",
@@ -541,25 +492,11 @@
       "assetId": 841864124,
       "at": "2026-12-06T17:25:47Z"
     },
-    "industry-loan-application-dataset-ilad-2-4-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-      "bytes": 1179516,
-      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
-      "assetId": 841864057,
-      "at": "2026-12-06T17:25:46Z"
-    },
     "remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
       "bytes": 43928,
       "sha256": "e07404a0e8fed6a9636d556946bd91c84bfbd435cde25b5422286cf8f6f51732",
       "assetId": 841864264,
-      "at": "2026-12-06T17:25:50Z"
-    },
-    "remote-online-notarization-standards/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-      "bytes": 423606,
-      "sha256": "1b441463e242379a08d4cd1578084d122f807b1450817bdaa98d98bca3a06393",
-      "assetId": 841864297,
       "at": "2026-12-06T17:25:50Z"
     },
     "industry-loan-application-dataset-ilad-2-1-0/ilad-2-1-0-candidate-recommendation-ca4e0f2adb.zip": {
@@ -679,13 +616,6 @@
       "bytes": 250214,
       "sha256": "61769a986f3ba02b674146b03d888ab75ee4d2eaadf839eb7798b1dcb0286399",
       "assetId": 841866095,
-      "at": "2026-12-06T17:26:23Z"
-    },
-    "blockchain-white-paper/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/blockchain-white-paper/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-      "bytes": 1179516,
-      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
-      "assetId": 841866058,
       "at": "2026-12-06T17:26:23Z"
     },
     "mismo-engineering-guideline-meg-3/meg-0003-final-april2021-50445a9777.pdf": {
@@ -1303,20 +1233,6 @@
       "sha256": "b75f0ba9c7bac6f1d32b3bd7f7071f16abcadafd3a5bc5398626d500e3d2bf15",
       "assetId": 841870489,
       "at": "2026-12-06T17:27:51Z"
-    },
-    "servicing-transfer-catalog/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-      "bytes": 250214,
-      "sha256": "61769a986f3ba02b674146b03d888ab75ee4d2eaadf839eb7798b1dcb0286399",
-      "assetId": 841870568,
-      "at": "2026-12-06T17:27:52Z"
-    },
-    "servicing-transfer-catalog/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-      "bytes": 1179516,
-      "sha256": "4fa48d2792a1a09f001f915b4f3cbb5ded5049ceea8add506eb3d73db1cb3156",
-      "assetId": 841870593,
-      "at": "2026-12-06T17:27:53Z"
     },
     "servicing-transfer-catalog/servicing-transfer-catalog-08082023-vcr-1f16847102.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/servicing-transfer-catalog-08082023-vcr-1f16847102.zip",
