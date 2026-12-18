@@ -25,12 +25,21 @@ if (fs.existsSync('files')) for (const dir of fs.readdirSync('files').sort()) { 
 const REL_URL = /^https:\/\/github\.com\/GitMISMO\/work-products\/releases\/download\/[^/]+\/[^/]+$/;
 const notOnReleases = [];
 for (const p of products) for (const f of p.files || []) if (!(REL_URL.test(f.url || '') && onRelease(p, f) && onRelease(p, f).url === f.url)) notOnReleases.push({ id: p.id, file: f.file, url: f.url || '' });
-const checks = { at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), products: products.length, filesWithoutLicense: noLicense, badFiles, unlistedFiles, notOnReleases };
+/* CN-627 (Dec 18, 2026): a file listed twice in one product (duplicateFiles), or one file listed under unrelated products
+   (sharedFiles; a collection product with 10 or more files, like the MEG list, may repeat its members' files, and the two SMART Doc
+   products share one iGuide on purpose). The MMS first loaded 19 products from the website's old backup list with these mix-ups. */
+const duplicateFiles = [], sharedFiles = [], byFile = {};
+for (const p of products) { const seen = new Set(); for (const f of p.files || []) { if (seen.has(f.file)) duplicateFiles.push({ id: p.id, file: f.file }); seen.add(f.file); (byFile[f.file] = byFile[f.file] || new Set()).add(p.id); } }
+const bigOf = id => (products.find(p => p.id === id).files || []).length >= 10, SHARED_OK = [['smart-doc-components', 'smart-doc-1-02-specification-x142958']];
+for (const [file, ids] of Object.entries(byFile)) { const a = [...ids]; if (a.length < 2 || a.some(bigOf) || SHARED_OK.some(pr => pr.every(x => ids.has(x)) && a.length === pr.length)) continue; sharedFiles.push({ file, ids: a }); }
+const checks = { at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), products: products.length, filesWithoutLicense: noLicense, badFiles, unlistedFiles, notOnReleases, duplicateFiles, sharedFiles };
 const pc = fs.existsSync('checks.json') ? JSON.parse(fs.readFileSync('checks.json', 'utf8')) : null;
-if (!pc || JSON.stringify(pc.filesWithoutLicense) !== JSON.stringify(noLicense) || pc.products !== products.length || JSON.stringify(pc.badFiles || []) !== JSON.stringify(badFiles) || JSON.stringify(pc.unlistedFiles || []) !== JSON.stringify(unlistedFiles) || JSON.stringify(pc.notOnReleases || null) !== JSON.stringify(notOnReleases)) fs.writeFileSync('checks.json', JSON.stringify(checks, null, 2));
+if (!pc || JSON.stringify(pc.filesWithoutLicense) !== JSON.stringify(noLicense) || pc.products !== products.length || JSON.stringify(pc.badFiles || []) !== JSON.stringify(badFiles) || JSON.stringify(pc.unlistedFiles || []) !== JSON.stringify(unlistedFiles) || JSON.stringify(pc.notOnReleases || null) !== JSON.stringify(notOnReleases) || JSON.stringify(pc.duplicateFiles || []) !== JSON.stringify(duplicateFiles) || JSON.stringify(pc.sharedFiles || []) !== JSON.stringify(sharedFiles)) fs.writeFileSync('checks.json', JSON.stringify(checks, null, 2));
 if (badFiles.length) console.log('Damaged files:', badFiles.map(b => b.id + '/' + b.file + ' ' + b.problem).join('; '));
 if (unlistedFiles.length) console.log('Files no product lists:', unlistedFiles.join(', '));
 if (notOnReleases.length) console.log('File links not on GitHub Releases:', notOnReleases.map(x => x.id + '/' + x.file).join(', '));
+if (duplicateFiles.length) console.log('Files listed twice in one product:', duplicateFiles.map(x => x.id + '/' + x.file).join(', '));
+if (sharedFiles.length) console.log('Files listed under unrelated products:', sharedFiles.map(x => x.file + ' (' + x.ids.join(', ') + ')').join('; '));
 if (noLicense.length) console.log('Products with files but no license:', noLicense.join(', '));
 const prev = fs.existsSync('catalog.json') ? JSON.parse(fs.readFileSync('catalog.json', 'utf8')) : null;
 if (prev && JSON.stringify(prev.products) === JSON.stringify(products)) { console.log('No change'); process.exit(0); }

@@ -92,18 +92,6 @@
           "bytes": 243014
         },
         {
-          "name": "Reference Model v3 0 CR 2010-12 B263-14 20101203 (ZIP)",
-          "file": "reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
-          "url": "https://resources.mismo.org/work-products/files/mismo-version-3-0/reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
-          "bytes": 243014
-        },
-        {
-          "name": "V3 CR 2010-05 LDD B263-14 2010-12-03 (ZIP)",
-          "file": "v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
-          "url": "https://resources.mismo.org/work-products/files/mismo-version-3-0/v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
-          "bytes": 937417
-        },
-        {
           "name": "V3 CR 2010-05 LDD B263-14 2010-12-03 (ZIP)",
           "file": "v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
           "url": "https://resources.mismo.org/work-products/files/mismo-version-3-0/v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
@@ -131,12 +119,6 @@
           "file": "remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
           "url": "https://resources.mismo.org/work-products/files/remote-online-notarization-ron-standards-v1/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
           "bytes": 423606
-        },
-        {
-          "name": "Remote Online Notarization Standards - FINAL Candidate Recommendation (CR) Commercial Use Version (PDF)",
-          "file": "remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "url": "https://resources.mismo.org/work-products/files/remote-online-notarization-ron-standards-v1/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "bytes": 423606
         }
       ],
       "aliases": []
@@ -144,7 +126,7 @@
     {
       "id": "va-form-26-8937-verification-of-va-benefits",
       "title": "VA Form 26-8937 Verification of VA Benefits",
-      "summary": "A MISMO dataset mapping for the Veterans Affairs (VA) Verification of Benefits (Form 26-8937) has reached “Candidate Recommendation” status, which means it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry. MISMO developed this dataset in alignment with the transformation underway at the U.S.",
+      "summary": "A MISMO dataset mapping for the Veterans Affairs (VA) Verification of Benefits (Form 26-8937) has reached \u201cCandidate Recommendation\u201d status, which means it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry. MISMO developed this dataset in alignment with the transformation underway at the U.S.",
       "category": null,
       "version": null,
       "status": null,
@@ -155,12 +137,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/va-form-26-8937-verification-of-va-benefits/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "VA Verification of Benefits Form 26 8937 FINAL (ZIP)",
           "file": "va-verification-of-benefits-form-26-8937-final-c8a8c17426.zip",
@@ -189,7 +165,7 @@
     {
       "id": "mismo-engineering-guideline-meg-0042",
       "title": "MISMO Engineering Guideline (MEG) 0042",
-      "summary": "MISMO Engineering Guideline (MEG) 0042 recommends that all MISMO Version 3 documents use PDF as the single format for views to ensure industry-wide document interoperability. The MISMO Version 3 SMART Doc ® PDF implementation guide provides details on use and implementation of these views MEG 0042 was approved as final in February of 2022.",
+      "summary": "MISMO Engineering Guideline (MEG) 0042 recommends that all MISMO Version 3 documents use PDF as the single format for views to ensure industry-wide document interoperability. The MISMO Version 3 SMART Doc \u00ae PDF implementation guide provides details on use and implementation of these views MEG 0042 was approved as final in February of 2022.",
       "category": null,
       "version": null,
       "status": null,
@@ -200,12 +176,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guideline-meg-0042/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
-        },
         {
           "name": "MEG 0042 v2.0 FINAL Feb2022 (PDF)",
           "file": "meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
@@ -218,7 +188,7 @@
     {
       "id": "appraisal-procurement-dataset-specification",
       "title": "Property and Valuation Services Procurement Dataset Specification",
-      "summary": "MISMO® published updates to the Property and Valuation Services Procurement Dataset Specification as Candidate Recommendation status on June 9, 2026.",
+      "summary": "MISMO\u00ae published updates to the Property and Valuation Services Procurement Dataset Specification as Candidate Recommendation status on June 9, 2026.",
       "category": null,
       "version": null,
       "status": null,
@@ -252,18 +222,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://resources.mismo.org/work-products/files/industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/industry-loan-application-dataset-ilad-2-5-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "MISMO iLAD V2 5 0 CR (ZIP)",
           "file": "mismo-ilad-v2-5-0-cr-27e174778e.zip",
@@ -560,7 +518,7 @@
     {
       "id": "servicing-transfer-phase-2-loan-boarding-dataset-schema-wrapper-file",
       "title": "Servicing Transfer Phase 2: Loan Boarding Dataset Schema Wrapper File",
-      "summary": "MISMO® published the Loan Boarding Data Segment as Candidate Recommendation status on May 26, 2026.",
+      "summary": "MISMO\u00ae published the Loan Boarding Data Segment as Candidate Recommendation status on May 26, 2026.",
       "category": null,
       "version": null,
       "status": null,
@@ -582,8 +540,8 @@
     },
     {
       "id": "smart-doc-v3-sample-package",
-      "title": "SMART Doc® V3 Sample Package",
-      "summary": "MISMO published the SMART Doc® V3 Sample Package as Final status on March 6, 2025. The SMART Doc® V3 Verifiable Profile specification allows document data to travel with the PDF and to be automatically verified with the document image, providing assurance that loan documents and associated data are consistent, reliable, and unaltered.",
+      "title": "SMART Doc\u00ae V3 Sample Package",
+      "summary": "MISMO published the SMART Doc\u00ae V3 Sample Package as Final status on March 6, 2025. The SMART Doc\u00ae V3 Verifiable Profile specification allows document data to travel with the PDF and to be automatically verified with the document image, providing assurance that loan documents and associated data are consistent, reliable, and unaltered.",
       "category": null,
       "version": null,
       "status": null,
@@ -599,7 +557,7 @@
     {
       "id": "mortgage-insurance-implementation-guide-for-v3-4",
       "title": "Mortgage Insurance Implementation Guide V3.4",
-      "summary": "MISMO® published updates to the Mortgage Insurance Implementation Guide v3.4 as Candidate Recommendation status on June 30, 2026. The MI v3.4 iGuide contains guidance for the data requirements necessary to facilitate the electronic ordering of MI rate quotes, MI commitments, contract underwrites, document packages and querying for MI order responses.",
+      "summary": "MISMO\u00ae published updates to the Mortgage Insurance Implementation Guide v3.4 as Candidate Recommendation status on June 30, 2026. The MI v3.4 iGuide contains guidance for the data requirements necessary to facilitate the electronic ordering of MI rate quotes, MI commitments, contract underwrites, document packages and querying for MI order responses.",
       "category": null,
       "version": null,
       "status": null,
@@ -622,7 +580,7 @@
     {
       "id": "artificial-intelligence-glossary",
       "title": "Artificial Intelligence Glossary",
-      "summary": "MISMO ® announced the release of the Artificial Intelligence (AI) Glossary as Candidate Recommendation status on September 30, 2025. This glossary serves as a growing collection of key AI terms and definitions to foster a shared language and mutual understanding among all mortgage stakeholders.",
+      "summary": "MISMO \u00ae announced the release of the Artificial Intelligence (AI) Glossary as Candidate Recommendation status on September 30, 2025. This glossary serves as a growing collection of key AI terms and definitions to foster a shared language and mutual understanding among all mortgage stakeholders.",
       "category": null,
       "version": null,
       "status": null,
@@ -633,18 +591,6 @@
       "externalUrl": "https://resources.mismo.org/glossary/",
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://resources.mismo.org/work-products/files/artificial-intelligence-glossary/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/artificial-intelligence-glossary/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "WR2024 14 AIGlossary vCR (ZIP)",
           "file": "wr2024-14-aiglossary-vcr-f1c5ada964.zip",
@@ -659,7 +605,7 @@
     {
       "id": "smart-doc-components",
       "title": "SMART Doc Components",
-      "summary": "The acronym SMART represents: • Securable • Manageable • Archivable • Retrievable • Transferable An electronic document created to conform to a specification standardized by MISMO®. A SMART Doc® can lock together data and presentation in such a way that it can be system-validated to guarantee the integrity of the document.",
+      "summary": "The acronym SMART represents: \u2022 Securable \u2022 Manageable \u2022 Archivable \u2022 Retrievable \u2022 Transferable An electronic document created to conform to a specification standardized by MISMO\u00ae. A SMART Doc\u00ae can lock together data and presentation in such a way that it can be system-validated to guarantee the integrity of the document.",
       "category": null,
       "version": null,
       "status": null,
@@ -759,18 +705,6 @@
           "bytes": 9327980
         },
         {
-          "name": "V3 4 B324 R 2016-01-28 LDD (ZIP)",
-          "file": "v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
-          "url": "https://resources.mismo.org/work-products/files/mismo-version-3-4/v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
-          "bytes": 9327980
-        },
-        {
-          "name": "V3 4 B324 R 2016-01-28 DOCUMENTATION (ZIP)",
-          "file": "v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
-          "url": "https://resources.mismo.org/work-products/files/mismo-version-3-4/v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
-          "bytes": 1607028
-        },
-        {
           "name": "V3 4 B324 R 2016-01-28 DOCUMENTATION (ZIP)",
           "file": "v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
           "url": "https://resources.mismo.org/work-products/files/mismo-version-3-4/v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
@@ -805,7 +739,7 @@
     {
       "id": "irs-form-4506-c-4506-t",
       "title": "IRS Form 4506-C",
-      "summary": "MISMO ® published an update to the previously-published IRS Form 4506-C dataset. The revised dataset aligns with Form 4506-C, the IRS form used for requesting tax transcripts.",
+      "summary": "MISMO \u00ae published an update to the previously-published IRS Form 4506-C dataset. The revised dataset aligns with Form 4506-C, the IRS form used for requesting tax transcripts.",
       "category": null,
       "version": null,
       "status": null,
@@ -828,7 +762,7 @@
     {
       "id": "smart-doc-version-3",
       "title": "SMART Doc V3 iGuide Updates",
-      "summary": "The MISMO SMART Doc® V3 iGuide provides practical guidance for implementing SMART Doc V3 specifications, including document creation, data integration, validation, and electronic signatures.",
+      "summary": "The MISMO SMART Doc\u00ae V3 iGuide provides practical guidance for implementing SMART Doc V3 specifications, including document creation, data integration, validation, and electronic signatures.",
       "category": "Digital Mortgage",
       "version": "WR2026-04",
       "status": "Final",
@@ -847,7 +781,7 @@
         }
       ],
       "aliases": [
-        "SMART Doc® Version 3"
+        "SMART Doc\u00ae Version 3"
       ],
       "ticket": "WR2026_04"
     },
@@ -866,12 +800,6 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
-        },
-        {
           "name": "MEG 0047 MISMO Unique Identifiers v1.0 5.13.25 (DOCX)",
           "file": "meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx",
           "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guideline-meg-47/meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx",
@@ -883,7 +811,7 @@
     {
       "id": "bpm-reference-model-toolkit",
       "title": "BPM + Reference Model Toolkit",
-      "summary": "MISMO® published the BPM + Reference Model Toolkit as Final status on May 5th, 2026. The BPM+ Reference Model Toolkit enables lenders, vendors, and investors to leverage the MISMO Reference Model by providing a neutral, implementation‑ready representation of MISMO data and processes.",
+      "summary": "MISMO\u00ae published the BPM + Reference Model Toolkit as Final status on May 5th, 2026. The BPM+ Reference Model Toolkit enables lenders, vendors, and investors to leverage the MISMO Reference Model by providing a neutral, implementation\u2011ready representation of MISMO data and processes.",
       "category": null,
       "version": null,
       "status": null,
@@ -975,7 +903,7 @@
     {
       "id": "mismo-version-3-6",
       "title": "MISMO Version 3.6 Reference Model",
-      "summary": "Version 3.6 of the Reference Model was published as candidate recommendation status in May of 2025. This version includes a corresponding YAML file set that conforms to the OpenAPI specification; the logical data dictionary (LDD) which provides a business centric view of the model; and the MISMO SMART Doc® standards which provide formats for electronic formatting of documents; and more.",
+      "summary": "Version 3.6 of the Reference Model was published as candidate recommendation status in May of 2025. This version includes a corresponding YAML file set that conforms to the OpenAPI specification; the logical data dictionary (LDD) which provides a business centric view of the model; and the MISMO SMART Doc\u00ae standards which provide formats for electronic formatting of documents; and more.",
       "category": null,
       "version": null,
       "status": null,
@@ -1142,8 +1070,8 @@
     },
     {
       "id": "smart-doc-v3-security-instrument-specification",
-      "title": "SMART Doc® V3 Security Instrument Specification",
-      "summary": "MISMO published the SMART Doc® V3 Security Instrument Specification as Final status on June 24, 2025. The SMART Doc® V3 Verifiable Profile allows document data to travel with the PDF and then be automatically verified with the document image, providing assurance that loan documents and associated data are consistent, reliable, and unaltered.",
+      "title": "SMART Doc\u00ae V3 Security Instrument Specification",
+      "summary": "MISMO published the SMART Doc\u00ae V3 Security Instrument Specification as Final status on June 24, 2025. The SMART Doc\u00ae V3 Verifiable Profile allows document data to travel with the PDF and then be automatically verified with the document image, providing assurance that loan documents and associated data are consistent, reliable, and unaltered.",
       "category": null,
       "version": null,
       "status": null,
@@ -1195,7 +1123,7 @@
     {
       "id": "private-label-rmbs-dataset",
       "title": "Private Label RMBS Dataset",
-      "summary": "The Private Label Residential Mortgage-Backed Securities (PL RMBS) Specification has reached “Candidate Recommendation” status, meaning that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
+      "summary": "The Private Label Residential Mortgage-Backed Securities (PL RMBS) Specification has reached \u201cCandidate Recommendation\u201d status, meaning that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -1253,7 +1181,7 @@
     {
       "id": "title-and-closing-dataset-specifications",
       "title": "Title and Closing Dataset Specifications",
-      "summary": "The industry standard data set mapping for several pre-closing and closing datasets have achieved “Candidate Recommendation” status, which means they have been thoroughly reviewed by a wide range of organizations and industry participants and are available for use across the industry.",
+      "summary": "The industry standard data set mapping for several pre-closing and closing datasets have achieved \u201cCandidate Recommendation\u201d status, which means they have been thoroughly reviewed by a wide range of organizations and industry participants and are available for use across the industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -1276,7 +1204,7 @@
     {
       "id": "industry-loan-application-dataset-ilad-2-4-0",
       "title": "Industry Loan Application Dataset (iLAD) 2.4.0",
-      "summary": "The iLAD version 2.4.0 extends the capabilities and increases the effectiveness of the dataset, which serves as the industry’s standard method for exchanging data associated with originating and underwriting mortgage loans.",
+      "summary": "The iLAD version 2.4.0 extends the capabilities and increases the effectiveness of the dataset, which serves as the industry\u2019s standard method for exchanging data associated with originating and underwriting mortgage loans.",
       "category": null,
       "version": null,
       "status": null,
@@ -1287,18 +1215,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://resources.mismo.org/work-products/files/industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/industry-loan-application-dataset-ilad-2-4-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
           "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
@@ -1327,18 +1243,6 @@
           "file": "remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
           "url": "https://resources.mismo.org/work-products/files/remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
           "bytes": 43928
-        },
-        {
-          "name": "Remote Online Notarization StandardsV2 20240510 vCP (DOCX)",
-          "file": "remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
-          "url": "https://resources.mismo.org/work-products/files/remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
-          "bytes": 43928
-        },
-        {
-          "name": "Remote Online Notarization Standards - FINAL Candidate Recommendation (CR) Commercial Use Version (PDF)",
-          "file": "remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "url": "https://resources.mismo.org/work-products/files/remote-online-notarization-standards/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "bytes": 423606
         }
       ],
       "aliases": []
@@ -1426,12 +1330,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MISMO TAXPAYER CONSENT LANGUAGE Recommendation Status (PDF)",
-          "file": "mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
-          "url": "https://resources.mismo.org/work-products/files/taxpayer-consent-language/mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
-          "bytes": 192878
-        },
         {
           "name": "MISMO TAXPAYER CONSENT LANGUAGE Recommendation Status (PDF)",
           "file": "mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
@@ -1529,12 +1427,6 @@
           "file": "public-ldm-final-a4821d26ed.zip",
           "url": "https://resources.mismo.org/work-products/files/logical-data-model-3-5/public-ldm-final-a4821d26ed.zip",
           "bytes": 2830243
-        },
-        {
-          "name": "Public LDM - Final (ZIP)",
-          "file": "public-ldm-final-a4821d26ed.zip",
-          "url": "https://resources.mismo.org/work-products/files/logical-data-model-3-5/public-ldm-final-a4821d26ed.zip",
-          "bytes": 2830243
         }
       ],
       "aliases": []
@@ -1605,7 +1497,7 @@
     {
       "id": "smart-doc-1-02-specification-x142958",
       "title": "SMART Doc 1.02 Specification",
-      "summary": "The SMART Doc® Specification is a technical framework for representing documents in an electronic format. The SMART Doc® v1.02is used industry wide as the base for eNotes.",
+      "summary": "The SMART Doc\u00ae Specification is a technical framework for representing documents in an electronic format. The SMART Doc\u00ae v1.02is used industry wide as the base for eNotes.",
       "category": null,
       "version": null,
       "status": null,
@@ -1628,7 +1520,7 @@
     {
       "id": "industry-loan-application-dataset-ilad-2-3-0",
       "title": "Industry Loan Application Dataset (iLAD) 2.3.0",
-      "summary": "The iLAD version 2.3.0 extends the capabilities and increases the effectiveness of this dataset, which serves as the industry’s standard method for exchanging data associated with originating and underwriting mortgage loans.",
+      "summary": "The iLAD version 2.3.0 extends the capabilities and increases the effectiveness of this dataset, which serves as the industry\u2019s standard method for exchanging data associated with originating and underwriting mortgage loans.",
       "category": null,
       "version": null,
       "status": null,
@@ -1639,12 +1531,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/industry-loan-application-dataset-ilad-2-3-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
           "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
@@ -1689,7 +1575,7 @@
     {
       "id": "data-governance-and-management-resources-v2",
       "title": "Data Governance and Management Resources",
-      "summary": "MISMO ® published the Data Governance and Management Program Implementation Resource Package , which includes a series of templates, guides, and educational resources that can be used to establish a Data Governance and Management program within an organization. This package was developed with input from the mortgage finance industry.",
+      "summary": "MISMO \u00ae published the Data Governance and Management Program Implementation Resource Package , which includes a series of templates, guides, and educational resources that can be used to establish a Data Governance and Management program within an organization. This package was developed with input from the mortgage finance industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -1728,7 +1614,7 @@
     {
       "id": "consumer-facing-charge-and-fee-guide",
       "title": "Consumer-Facing Charge and Fee Guide",
-      "summary": "MISMO® announced publication of updates to its Consumer-Facing Charge and Fee Naming Guide as Candidate Recommendation status on September 11, 2025. This work enables lenders to: Improve Fee Transparency : By replacing vague “other” fee labels with specific, standardized names, lenders can present clearer, more consumer-friendly disclosures on Loan Estimates and Closing Disclosures.",
+      "summary": "MISMO\u00ae announced publication of updates to its Consumer-Facing Charge and Fee Naming Guide as Candidate Recommendation status on September 11, 2025. This work enables lenders to: Improve Fee Transparency : By replacing vague \u201cother\u201d fee labels with specific, standardized names, lenders can present clearer, more consumer-friendly disclosures on Loan Estimates and Closing Disclosures.",
       "category": null,
       "version": null,
       "status": null,
@@ -1751,7 +1637,7 @@
     {
       "id": "blockchain-white-paper",
       "title": "Blockchain White Paper",
-      "summary": "MISMO published a white paper entitled, “Blockchain in the Mortgage Industry.” The white paper outlines findings describing how blockchain technology could enhance the way mortgages are originated, serviced, sold, and traded while improving efficiency, enabling transparency, and increasing trust among market participants.",
+      "summary": "MISMO published a white paper entitled, \u201cBlockchain in the Mortgage Industry.\u201d The white paper outlines findings describing how blockchain technology could enhance the way mortgages are originated, serviced, sold, and traded while improving efficiency, enabling transparency, and increasing trust among market participants.",
       "category": null,
       "version": null,
       "status": null,
@@ -1762,18 +1648,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Blockchain Outlook for the Mortgage Industry 20230623 vCR (DOCX)",
-          "file": "blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "url": "https://resources.mismo.org/work-products/files/blockchain-white-paper/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "bytes": 250214
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/blockchain-white-paper/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "Blockchain Outlook for the Mortgage Industry 20230623 vCR (DOCX)",
           "file": "blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
@@ -1809,7 +1683,7 @@
     {
       "id": "mismo-version-3-6-3-reference-model",
       "title": "MISMO Version 3.6.3 Reference Model",
-      "summary": "MISMO® published the MISMO Version 3.6.3 Reference Model as Candidate Recommendation status on June 2, 2026.",
+      "summary": "MISMO\u00ae published the MISMO Version 3.6.3 Reference Model as Candidate Recommendation status on June 2, 2026.",
       "category": null,
       "version": null,
       "status": null,
@@ -1831,8 +1705,8 @@
     },
     {
       "id": "smart-doc-v3-eheloc-specification",
-      "title": "SMART Doc® V3 eHELOC Specification",
-      "summary": "MISMO published the SMART Doc® V3 eHELOC Specification as Candidate Recommendation status on September 9, 2025. This standard was developed to meet requests for natively created electronic documents to support the growth of home equity lines of credit (HELOCs).",
+      "title": "SMART Doc\u00ae V3 eHELOC Specification",
+      "summary": "MISMO published the SMART Doc\u00ae V3 eHELOC Specification as Candidate Recommendation status on September 9, 2025. This standard was developed to meet requests for natively created electronic documents to support the growth of home equity lines of credit (HELOCs).",
       "category": null,
       "version": null,
       "status": null,
@@ -1909,12 +1783,6 @@
           "bytes": 210247
         },
         {
-          "name": "MEG 0003 FINAL APRIL2021 (PDF)",
-          "file": "meg-0003-final-april2021-50445a9777.pdf",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0003-final-april2021-50445a9777.pdf",
-          "bytes": 260555
-        },
-        {
           "name": "MEG 0004 Schema Profile Recommendations FINAL (DOCX)",
           "file": "meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx",
           "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx",
@@ -1925,12 +1793,6 @@
           "file": "meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
           "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
           "bytes": 56928
-        },
-        {
-          "name": "MEG 0006 FINAL MAY2021 (PDF)",
-          "file": "meg-0006-final-may2021-227cc3183f.pdf",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0006-final-may2021-227cc3183f.pdf",
-          "bytes": 217861
         },
         {
           "name": "MEG 0007 Class Words and Definition Guidelines v1.5 FINAL (DOCX)",
@@ -1951,18 +1813,6 @@
           "bytes": 131811
         },
         {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
-        },
-        {
-          "name": "MEG 0021 FINAL  July2021 (PDF)",
-          "file": "meg-0021-final-july2021-a3291be170.pdf",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0021-final-july2021-a3291be170.pdf",
-          "bytes": 266850
-        },
-        {
           "name": "MEG 0024 v1.0 May 2023 Final (PDF)",
           "file": "meg-0024-v1-0-may-2023-final-a471c0900a.pdf",
           "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0024-v1-0-may-2023-final-a471c0900a.pdf",
@@ -1975,22 +1825,10 @@
           "bytes": 73194
         },
         {
-          "name": "MEG 0040 FINAL July2021 (PDF)",
-          "file": "meg-0040-final-july2021-768db35689.pdf",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0040-final-july2021-768db35689.pdf",
-          "bytes": 353009
-        },
-        {
           "name": "MEG 0041 v 1 1 (PDF)",
           "file": "meg-0041-v-1-1-064d74c1fb.pdf",
           "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0041-v-1-1-064d74c1fb.pdf",
           "bytes": 54443
-        },
-        {
-          "name": "MEG 0042 v2.0 FINAL Feb2022 (PDF)",
-          "file": "meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guidelines/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
-          "bytes": 148482
         },
         {
           "name": "MEG 0043 v1.0 Final (PDF)",
@@ -2016,7 +1854,7 @@
     {
       "id": "mismo-reference-model-version-3-5-yaml-files",
       "title": "MISMO Reference Model Version 3.5 YAML Files",
-      "summary": "MISMO announced that an updated set of Reference Model Version 3.5 YAML Files has reached “Candidate Recommendation” status, which means that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
+      "summary": "MISMO announced that an updated set of Reference Model Version 3.5 YAML Files has reached \u201cCandidate Recommendation\u201d status, which means that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -2079,7 +1917,7 @@
     {
       "id": "mismo-engineering-guidelines-0005-unicode-and-internationalization-v1-0-x263614",
       "title": "MISMO Engineering Guideline (MEG) 0005: Unicode and Internationalization, V2.0",
-      "summary": "MEG 0005 wasapproved as final in September of 2025. Updates to this MEG include: Updated formatting Replaced outdated terms and conditions with the current disclaimer, licensing, and copyright Improved terminology and added more detailed explanations Replaced the “assumptions” section with document status As described in MEG0002, MISMO has defined a profile for XML within the context of Real Estate Finance.",
+      "summary": "MEG 0005 wasapproved as final in September of 2025. Updates to this MEG include: Updated formatting Replaced outdated terms and conditions with the current disclaimer, licensing, and copyright Improved terminology and added more detailed explanations Replaced the \u201cassumptions\u201d section with document status As described in MEG0002, MISMO has defined a profile for XML within the context of Real Estate Finance.",
       "category": null,
       "version": null,
       "status": null,
@@ -2102,7 +1940,7 @@
     {
       "id": "mortgage-compliance-dataset-mcd",
       "title": "Mortgage Compliance Dataset (MCD)",
-      "summary": "MISMO ® published the MISMO® Mortgage Compliance Dataset (MCD) Version 2.0 as Candidate Recommendation status on December 11, 2025. The MCD specification replaces the fixed format Loan Examination File (LEF) with an XML schema-based version tied to version 3.6.0 of the MISMO Reference Model.",
+      "summary": "MISMO \u00ae published the MISMO\u00ae Mortgage Compliance Dataset (MCD) Version 2.0 as Candidate Recommendation status on December 11, 2025. The MCD specification replaces the fixed format Loan Examination File (LEF) with an XML schema-based version tied to version 3.6.0 of the MISMO Reference Model.",
       "category": null,
       "version": null,
       "status": null,
@@ -2200,8 +2038,8 @@
     },
     {
       "id": "smart-doc-v3-power-of-attorney-specification",
-      "title": "SMART Doc® V3 Power of Attorney Specification",
-      "summary": "MISMO ® published the SMART Doc® V3 Power of Attorney Specification as Candidate Recommendation status on January 8th, 2026. The SMART Doc® V3 Verifiable Profile allows document data to travel with the PDF and then be automatically verified with the document image, providing assurance that loan documents and associated data are consistent, reliable, and unaltered.",
+      "title": "SMART Doc\u00ae V3 Power of Attorney Specification",
+      "summary": "MISMO \u00ae published the SMART Doc\u00ae V3 Power of Attorney Specification as Candidate Recommendation status on January 8th, 2026. The SMART Doc\u00ae V3 Verifiable Profile allows document data to travel with the PDF and then be automatically verified with the document image, providing assurance that loan documents and associated data are consistent, reliable, and unaltered.",
       "category": null,
       "version": null,
       "status": null,
@@ -2224,7 +2062,7 @@
     {
       "id": "erecording",
       "title": "eRecording",
-      "summary": "This document describes the business requirements to allow for the eRecording of electronic recordable instruments in common electronic document formats such as MISMO SMART Doc ® , eSigned PDF and Adobe Intelligent Document Format, and Microsoft ® Word with embedded-XML. It also includes business functions, a process flow diagram, and project assumptions, constraints, and dependencies.",
+      "summary": "This document describes the business requirements to allow for the eRecording of electronic recordable instruments in common electronic document formats such as MISMO SMART Doc \u00ae , eSigned PDF and Adobe Intelligent Document Format, and Microsoft \u00ae Word with embedded-XML. It also includes business functions, a process flow diagram, and project assumptions, constraints, and dependencies.",
       "category": null,
       "version": null,
       "status": null,
@@ -2653,7 +2491,7 @@
     {
       "id": "property-and-valuation-services-implementation-guide",
       "title": "Property and Valuation Services Implementation Guide",
-      "summary": "MISMO has published the Version 3.6.0 Property and Valuation Services (PaVS) Implementation Guide (iGuide) as Final. The i-guide is a key reference for implementers in the property information and valuation services sector as MISMO Version 3.6 XML Reference Model underlies the Federal Housing Finance Agency’s Uniform Mortgage Data Program (UMDP) new version of the Uniform Appraisal Dataset (UAD).",
+      "summary": "MISMO has published the Version 3.6.0 Property and Valuation Services (PaVS) Implementation Guide (iGuide) as Final. The i-guide is a key reference for implementers in the property information and valuation services sector as MISMO Version 3.6 XML Reference Model underlies the Federal Housing Finance Agency\u2019s Uniform Mortgage Data Program (UMDP) new version of the Uniform Appraisal Dataset (UAD).",
       "category": null,
       "version": null,
       "status": null,
@@ -2676,7 +2514,7 @@
     {
       "id": "servicing-transfer-catalog",
       "title": "Servicing Transfer Catalog",
-      "summary": "The MISMO's Servicing Transfer Catalog (MSTC), created by the hard work and dedication of the members of the MISMO Servicing Transfers Development Workgroup (ST DWG) , has reached “Candidate Recommendation” status, which means it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
+      "summary": "The MISMO's Servicing Transfer Catalog (MSTC), created by the hard work and dedication of the members of the MISMO Servicing Transfers Development Workgroup (ST DWG) , has reached \u201cCandidate Recommendation\u201d status, which means it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -2687,18 +2525,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Blockchain Outlook for the Mortgage Industry 20230623 vCR (DOCX)",
-          "file": "blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "url": "https://resources.mismo.org/work-products/files/servicing-transfer-catalog/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "bytes": 250214
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://resources.mismo.org/work-products/files/servicing-transfer-catalog/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "Servicing Transfer Catalog 08082023 vCR (ZIP)",
           "file": "servicing-transfer-catalog-08082023-vcr-1f16847102.zip",
@@ -2768,12 +2594,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "iLAD materials (ZIP)",
-          "file": "ilad-materials-f109b75852.zip",
-          "url": "https://resources.mismo.org/work-products/files/industry-loan-application-dataset-ilad/ilad-materials-f109b75852.zip",
-          "bytes": 1990779
-        },
         {
           "name": "iLAD materials (ZIP)",
           "file": "ilad-materials-f109b75852.zip",
@@ -2915,7 +2735,7 @@
     {
       "id": "federal-government-housing-agency-servicing-dataset",
       "title": "Federal Government Housing Agency Servicing Dataset",
-      "summary": "MISMO ® published the Federal Government Housing Agency Servicing Dataset as Candidate Recommendation status on November 20, 2025.",
+      "summary": "MISMO \u00ae published the Federal Government Housing Agency Servicing Dataset as Candidate Recommendation status on November 20, 2025.",
       "category": null,
       "version": null,
       "status": null,
@@ -2954,12 +2774,6 @@
           "file": "meg-0016-v1-3-66fd20d789.docx",
           "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guideline-meg-16/meg-0016-v1-3-66fd20d789.docx",
           "bytes": 51072
-        },
-        {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://resources.mismo.org/work-products/files/mismo-engineering-guideline-meg-16/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
         }
       ],
       "aliases": []
@@ -2967,7 +2781,7 @@
     {
       "id": "automated-valuation-model-common-confidence-score-standard-and-guidance",
       "title": "Automated Valuation Model Common Confidence Score Standard and Guidance",
-      "summary": "MISMO® published the Automated Valuation Model Common Confidence Score Standard and Guidance as Recommendation status on April 21, 2026.",
+      "summary": "MISMO\u00ae published the Automated Valuation Model Common Confidence Score Standard and Guidance as Recommendation status on April 21, 2026.",
       "category": null,
       "version": null,
       "status": null,
@@ -2990,7 +2804,7 @@
     {
       "id": "fips-code-api",
       "title": "FIPS Code API",
-      "summary": "The FIPS Code Lending Limit API Specification illustrates how to define a standard REST based OpenAPI for searching lending limits based on a property’s postal code and county name. This specification has achieved \"Candidate Recommendation” status, which means that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
+      "summary": "The FIPS Code Lending Limit API Specification illustrates how to define a standard REST based OpenAPI for searching lending limits based on a property\u2019s postal code and county name. This specification has achieved \"Candidate Recommendation\u201d status, which means that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
       "category": null,
       "version": null,
       "status": null,
@@ -3013,7 +2827,7 @@
     {
       "id": "flood-risk-disclosure-guide",
       "title": "Homeowners Insurance Disclosure",
-      "summary": "The Homeowners Insurance Disclosure gives homeowners an at-a-glance overview of homeowners insurance: what their policy covers, where common gaps exist, and when additional coverage such as flood insurance may be needed. It replaces MISMO’s Flood Risk Disclosure Guide.",
+      "summary": "The Homeowners Insurance Disclosure gives homeowners an at-a-glance overview of homeowners insurance: what their policy covers, where common gaps exist, and when additional coverage such as flood insurance may be needed. It replaces MISMO\u2019s Flood Risk Disclosure Guide.",
       "category": null,
       "version": "WR2025-24",
       "status": "Final",
@@ -3108,8 +2922,8 @@
     },
     {
       "id": "smart-doc-faq",
-      "title": "SMART Doc® FAQ",
-      "summary": "MISMO's consolidated SMART Doc ® FAQ was approved as final in September of 2024. This updated product will streamline information about two specifications into one, easily accessible document.",
+      "title": "SMART Doc\u00ae FAQ",
+      "summary": "MISMO's consolidated SMART Doc \u00ae FAQ was approved as final in September of 2024. This updated product will streamline information about two specifications into one, easily accessible document.",
       "category": null,
       "version": null,
       "status": null,
@@ -3131,7 +2945,7 @@
     },
     {
       "id": "va-form-26-1817-va-request-for-determination-of-loan-guaranty-eligibility-unmarried-surviving-spouses",
-      "title": "VA Form 26-1817 (VA Request for Determination of Loan Guaranty Eligibility – Unmarried Surviving Spouses)",
+      "title": "VA Form 26-1817 (VA Request for Determination of Loan Guaranty Eligibility \u2013 Unmarried Surviving Spouses)",
       "summary": "The VA Form 26-1817 mapping was published as a Candidate Recommendation in June of 2026. Unmarried Surviving Spouses who complete and send in VA Form 26-1817 are applying for a Certificate of Eligibility.",
       "category": null,
       "version": null,
@@ -3144,7 +2958,7 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "Request for Determination of Loan Guaranty Eligibility UnmarriedSurvivingSpouses VAForm26‐1817 Dataset (XLSX)",
+          "name": "Request for Determination of Loan Guaranty Eligibility UnmarriedSurvivingSpouses VAForm26\u20101817 Dataset (XLSX)",
           "file": "request-for-determination-of-loan-guaranty-eligibility-unmar-6de3555e31.xlsx",
           "url": "https://resources.mismo.org/work-products/files/va-form-26-1817-va-request-for-determination-of-loan-guaranty-eligibility-unmarried-surviving-spouses/request-for-determination-of-loan-guaranty-eligibility-unmar-6de3555e31.xlsx",
           "bytes": 1661854
@@ -3306,7 +3120,7 @@
     {
       "id": "fee-modernization-white-paper",
       "title": "Fee Modernization White Paper",
-      "summary": "MISMO® published the MISMO Fee Modernization White Paper as Final status on May 21, 2026.",
+      "summary": "MISMO\u00ae published the MISMO Fee Modernization White Paper as Final status on May 21, 2026.",
       "category": null,
       "version": null,
       "status": null,
@@ -3340,12 +3154,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Commercial Rent Roll Package (ZIP)",
-          "file": "commercial-rent-roll-package-0209677657.zip",
-          "url": "https://resources.mismo.org/work-products/files/rent-roll-dataset/commercial-rent-roll-package-0209677657.zip",
-          "bytes": 322436
-        },
         {
           "name": "Commercial Rent Roll Package (ZIP)",
           "file": "commercial-rent-roll-package-0209677657.zip",
@@ -3496,7 +3304,7 @@
     {
       "id": "eclosing-white-paper",
       "title": "eClosing White Paper",
-      "summary": "MISMO® published the eClosing White Paper as Candidate Recommendation status on July 9, 2026. The paper provides guidance for originators, warehouse lenders, investors, and technology providers to implement digital mortgage solutions.",
+      "summary": "MISMO\u00ae published the eClosing White Paper as Candidate Recommendation status on July 9, 2026. The paper provides guidance for originators, warehouse lenders, investors, and technology providers to implement digital mortgage solutions.",
       "category": null,
       "version": null,
       "status": null,
@@ -3580,8 +3388,8 @@
     },
     {
       "id": "evault-standards-and-smart-doc-validation-rules",
-      "title": "eVault Standards and SMART Doc® Validation Rules",
-      "summary": "MISMO published revisions to the eVault Standards and SMART Doc® Validation Rules as Final status on October 6, 2025. The MISMO eVault standards were designed to ensure that eVaults have the proper functionality for all industry participants.",
+      "title": "eVault Standards and SMART Doc\u00ae Validation Rules",
+      "summary": "MISMO published revisions to the eVault Standards and SMART Doc\u00ae Validation Rules as Final status on October 6, 2025. The MISMO eVault standards were designed to ensure that eVaults have the proper functionality for all industry participants.",
       "category": null,
       "version": null,
       "status": null,
@@ -3715,7 +3523,7 @@
     {
       "id": "avm-testing-guidance",
       "title": "Automated Valuation Model Testing Guidance and Best Practices",
-      "summary": "MISMO® published the Automated Valuation Model Testing Guidance and Best Practices as Final on September 29, 2026. Prepared by the MISMO Automated Valuation Model Development Workgroup, it gives guidance and best practices for testing automated valuation models.",
+      "summary": "MISMO\u00ae published the Automated Valuation Model Testing Guidance and Best Practices as Final on September 29, 2026. Prepared by the MISMO Automated Valuation Model Development Workgroup, it gives guidance and best practices for testing automated valuation models.",
       "category": "Guides and Guidelines",
       "version": "WR2024-18",
       "status": "Final",

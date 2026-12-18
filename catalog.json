@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:21:56Z",
+  "updated": "2026-12-18T15:46:48Z",
   "source": "MISMO Manufacturing System",
   "count": 130,
   "products": [
@@ -119,18 +119,6 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
-        {
           "name": "WR2024 14 AIGlossary vCR (ZIP)",
           "file": "wr2024-14-aiglossary-vcr-f1c5ada964.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/artificial-intelligence-glossary/wr2024-14-aiglossary-vcr-f1c5ada964.zip",
@@ -205,18 +193,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Blockchain Outlook for the Mortgage Industry 20230623 vCR (DOCX)",
-          "file": "blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/blockchain-white-paper/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "bytes": 250214
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/blockchain-white-paper/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "Blockchain Outlook for the Mortgage Industry 20230623 vCR (DOCX)",
           "file": "blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
@@ -537,12 +513,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Commercial Rent Roll Package (ZIP)",
-          "file": "commercial-rent-roll-package-0209677657.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/rent-roll-dataset/commercial-rent-roll-package-0209677657.zip",
-          "bytes": 322436
-        },
         {
           "name": "Commercial Rent Roll Package (ZIP)",
           "file": "commercial-rent-roll-package-0209677657.zip",
@@ -1196,12 +1166,6 @@
           "file": "ilad-materials-f109b75852.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad/ilad-materials-f109b75852.zip",
           "bytes": 1990779
-        },
-        {
-          "name": "iLAD materials (ZIP)",
-          "file": "ilad-materials-f109b75852.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad/ilad-materials-f109b75852.zip",
-          "bytes": 1990779
         }
       ],
       "aliases": []
@@ -1271,12 +1235,6 @@
           "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-3-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
           "bytes": 1179516
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-3-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
         }
       ],
       "aliases": []
@@ -1300,18 +1258,6 @@
           "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
           "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
-        {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
         }
       ],
       "aliases": []
@@ -1330,18 +1276,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MISMO iLAD industry Loan Application Dataset version 2.4.0 04112023 CR (ZIP)",
-          "file": "mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
-          "bytes": 1324468
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-5-0/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "MISMO iLAD V2 5 0 CR (ZIP)",
           "file": "mismo-ilad-v2-5-0-cr-27e174778e.zip",
@@ -1464,12 +1398,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Public LDM - Final (ZIP)",
-          "file": "public-ldm-final-a4821d26ed.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/logical-data-model-3-5/public-ldm-final-a4821d26ed.zip",
-          "bytes": 2830243
-        },
         {
           "name": "Public LDM - Final (ZIP)",
           "file": "public-ldm-final-a4821d26ed.zip",
@@ -1691,12 +1619,6 @@
           "file": "meg-0016-v1-3-66fd20d789.docx",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-16/meg-0016-v1-3-66fd20d789.docx",
           "bytes": 51072
-        },
-        {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-16/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
         }
       ],
       "aliases": []
@@ -1831,12 +1753,6 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-0042/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
-        },
-        {
           "name": "MEG 0042 v2.0 FINAL Feb2022 (PDF)",
           "file": "meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-0042/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
@@ -1882,12 +1798,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guideline-meg-47/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
-        },
         {
           "name": "MEG 0047 MISMO Unique Identifiers v1.0 5.13.25 (DOCX)",
           "file": "meg-0047-mismo-unique-identifiers-v1-0-5-13-25-bfa36400d5.docx",
@@ -1954,12 +1864,6 @@
           "bytes": 210247
         },
         {
-          "name": "MEG 0003 FINAL APRIL2021 (PDF)",
-          "file": "meg-0003-final-april2021-50445a9777.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0003-final-april2021-50445a9777.pdf",
-          "bytes": 260555
-        },
-        {
           "name": "MEG 0004 Schema Profile Recommendations FINAL (DOCX)",
           "file": "meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0004-schema-profile-recommendations-final-6d1500e1a1.docx",
@@ -1970,12 +1874,6 @@
           "file": "meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0005-unicode-and-internationalization-final-399b6be98f.docx",
           "bytes": 56928
-        },
-        {
-          "name": "MEG 0006 FINAL MAY2021 (PDF)",
-          "file": "meg-0006-final-may2021-227cc3183f.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0006-final-may2021-227cc3183f.pdf",
-          "bytes": 217861
         },
         {
           "name": "MEG 0007 Class Words and Definition Guidelines v1.5 FINAL (DOCX)",
@@ -1996,18 +1894,6 @@
           "bytes": 131811
         },
         {
-          "name": "MEG 0016 v1.3 (DOCX)",
-          "file": "meg-0016-v1-3-66fd20d789.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0016-v1-3-66fd20d789.docx",
-          "bytes": 51072
-        },
-        {
-          "name": "MEG 0021 FINAL  July2021 (PDF)",
-          "file": "meg-0021-final-july2021-a3291be170.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0021-final-july2021-a3291be170.pdf",
-          "bytes": 266850
-        },
-        {
           "name": "MEG 0024 v1.0 May 2023 Final (PDF)",
           "file": "meg-0024-v1-0-may-2023-final-a471c0900a.pdf",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0024-v1-0-may-2023-final-a471c0900a.pdf",
@@ -2020,22 +1906,10 @@
           "bytes": 73194
         },
         {
-          "name": "MEG 0040 FINAL July2021 (PDF)",
-          "file": "meg-0040-final-july2021-768db35689.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0040-final-july2021-768db35689.pdf",
-          "bytes": 353009
-        },
-        {
           "name": "MEG 0041 v 1 1 (PDF)",
           "file": "meg-0041-v-1-1-064d74c1fb.pdf",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0041-v-1-1-064d74c1fb.pdf",
           "bytes": 54443
-        },
-        {
-          "name": "MEG 0042 v2.0 FINAL Feb2022 (PDF)",
-          "file": "meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-engineering-guidelines/meg-0042-v2-0-final-feb2022-c9aae8c210.pdf",
-          "bytes": 148482
         },
         {
           "name": "MEG 0043 v1.0 Final (PDF)",
@@ -2172,18 +2046,6 @@
           "file": "reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-0/reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
           "bytes": 243014
-        },
-        {
-          "name": "Reference Model v3 0 CR 2010-12 B263-14 20101203 (ZIP)",
-          "file": "reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-0/reference-model-v3-0-cr-2010-12-b263-14-20101203-eab70a8a72.zip",
-          "bytes": 243014
-        },
-        {
-          "name": "V3 CR 2010-05 LDD B263-14 2010-12-03 (ZIP)",
-          "file": "v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-0/v3-cr-2010-05-ldd-b263-14-2010-12-03-63df9c6ffc.zip",
-          "bytes": 937417
         },
         {
           "name": "V3 CR 2010-05 LDD B263-14 2010-12-03 (ZIP)",
@@ -2341,18 +2203,6 @@
           "file": "v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-4/v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
           "bytes": 9327980
-        },
-        {
-          "name": "V3 4 B324 R 2016-01-28 LDD (ZIP)",
-          "file": "v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-4/v3-4-b324-r-2016-01-28-ldd-911707be46.zip",
-          "bytes": 9327980
-        },
-        {
-          "name": "V3 4 B324 R 2016-01-28 DOCUMENTATION (ZIP)",
-          "file": "v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/mismo-version-3-4/v3-4-b324-r-2016-01-28-documentation-12f33c1e60.zip",
-          "bytes": 1607028
         },
         {
           "name": "V3 4 B324 R 2016-01-28 DOCUMENTATION (ZIP)",
@@ -2711,12 +2561,6 @@
           "file": "remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
           "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-ron-standards-v1/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
           "bytes": 423606
-        },
-        {
-          "name": "Remote Online Notarization Standards - FINAL Candidate Recommendation (CR) Commercial Use Version (PDF)",
-          "file": "remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-ron-standards-v1/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "bytes": 423606
         }
       ],
       "aliases": []
@@ -2740,18 +2584,6 @@
           "file": "remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
           "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
           "bytes": 43928
-        },
-        {
-          "name": "Remote Online Notarization StandardsV2 20240510 vCP (DOCX)",
-          "file": "remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standardsv2-20240510-vcp-15ac5377f5.docx",
-          "bytes": 43928
-        },
-        {
-          "name": "Remote Online Notarization Standards - FINAL Candidate Recommendation (CR) Commercial Use Version (PDF)",
-          "file": "remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/remote-online-notarization-standards/remote-online-notarization-standards-final-candidate-recomme-3c38a99311.pdf",
-          "bytes": 423606
         }
       ],
       "aliases": []
@@ -2816,18 +2648,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Blockchain Outlook for the Mortgage Industry 20230623 vCR (DOCX)",
-          "file": "blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/blockchain-outlook-for-the-mortgage-industry-20230623-vcr-16e743fba7.docx",
-          "bytes": 250214
-        },
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/servicing-transfer-catalog/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "Servicing Transfer Catalog 08082023 vCR (ZIP)",
           "file": "servicing-transfer-catalog-08082023-vcr-1f16847102.zip",
@@ -3084,12 +2904,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "MISMO TAXPAYER CONSENT LANGUAGE Recommendation Status (PDF)",
-          "file": "mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/taxpayer-consent-language/mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
-          "bytes": 192878
-        },
         {
           "name": "MISMO TAXPAYER CONSENT LANGUAGE Recommendation Status (PDF)",
           "file": "mismo-taxpayer-consent-language-recommendation-status-b7a1961048.pdf",
@@ -3352,12 +3166,6 @@
       "externalUrl": null,
       "purchaseUrl": null,
       "files": [
-        {
-          "name": "Comment Period MISMO iLAD 2 3 0 (ZIP)",
-          "file": "comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/va-form-26-8937-verification-of-va-benefits/comment-period-mismo-ilad-2-3-0-f4e70b8cc7.zip",
-          "bytes": 1179516
-        },
         {
           "name": "VA Verification of Benefits Form 26 8937 FINAL (ZIP)",
           "file": "va-verification-of-benefits-form-26-8937-final-c8a8c17426.zip",
