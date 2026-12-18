@@ -1,8 +1,22 @@
 {
-  "at": "2026-12-08T01:04:48Z",
+  "at": "2026-12-18T16:28:59Z",
   "products": 130,
   "filesWithoutLicense": [],
-  "badFiles": [],
+  "badFiles": [
+    {
+      "id": "schedule-al-reg-ab-ii-mapping",
+      "file": "schedule-al-fields-mismo-map-6dec2016.xlsx",
+      "problem": "is not saved"
+    }
+  ],
   "unlistedFiles": [],
-  "notOnReleases": []
+  "notOnReleases": [
+    {
+      "id": "schedule-al-reg-ab-ii-mapping",
+      "file": "schedule-al-fields-mismo-map-6dec2016.xlsx",
+      "url": "https://resources.mismo.org/work-products/files/schedule-al-reg-ab-ii-mapping/schedule-al-fields-mismo-map-6dec2016.xlsx"
+    }
+  ],
+  "duplicateFiles": [],
+  "sharedFiles": []
 }

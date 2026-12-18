@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:47:11Z",
+  "updated": "2026-12-18T16:28:59Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -1478,13 +1478,6 @@
       "sha256": "773dee3bef82a1d217043e2f8b92d6d0424ebde326455ebc4f8929edd6edf9cd",
       "assetId": 841873857,
       "at": "2026-12-06T17:29:01Z"
-    },
-    "schedule-al-reg-ab-ii-mapping/credit-score-model-name-document-v3-4-0-2016-07-06-6639843058.xlsx": {
-      "url": "https://github.com/GitMISMO/work-products/releases/download/schedule-al-reg-ab-ii-mapping/credit-score-model-name-document-v3-4-0-2016-07-06-6639843058.xlsx",
-      "bytes": 75356,
-      "sha256": "8c3cd013799e3e61cd87cbe7581fb1f804bdf99c6e11eda6a53cdc25274f3f75",
-      "assetId": 841873986,
-      "at": "2026-12-06T17:29:03Z"
     },
     "emortgage-closing-guide/2020-04-08-mismo-emortgage-closing-guide-commercial-distribu-8067d9a908.pdf": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/emortgage-closing-guide/2020-04-08-mismo-emortgage-closing-guide-commercial-distribu-8067d9a908.pdf",
