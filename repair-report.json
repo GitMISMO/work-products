@@ -1,11 +1,52 @@
 {
-  "at": "2026-12-18T16:31:04Z",
+  "at": "2026-12-18T16:32:24Z",
   "source": "https://higherlogicdownload.s3.amazonaws.com/MISMO/b0af7660-1193-44cf-ad90-4073559f7527/UploadedImages/Standards_Downloads/",
   "checked": {
-    "files": 1,
+    "files": 6,
     "zips": 0
   },
-  "fixed": [],
+  "fixed": [
+    {
+      "id": "title-order-dataset-specification-part-b",
+      "file": "title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
+      "problem": "is not saved",
+      "savedBytes": 0,
+      "from": "incoming",
+      "bytes": 1732061
+    },
+    {
+      "id": "alta-title-commitment-dataset",
+      "file": "alta-title-commitment-05-04-2023-vcr.xlsx",
+      "problem": "is not saved",
+      "savedBytes": 0,
+      "from": "incoming",
+      "bytes": 5916147
+    },
+    {
+      "id": "closing-protection-letter-dataset",
+      "file": "closing-protection-letter-05-04-2023-vcr.xlsx",
+      "problem": "is not saved",
+      "savedBytes": 0,
+      "from": "incoming",
+      "bytes": 3549774
+    },
+    {
+      "id": "fee-sheet-dataset",
+      "file": "fee-sheet-05-16-2023-vcr.xlsx",
+      "problem": "is not saved",
+      "savedBytes": 0,
+      "from": "incoming",
+      "bytes": 2653925
+    },
+    {
+      "id": "title-endorsements-dataset",
+      "file": "title-endorsements-dataset-05-17-2023-cr.xlsx",
+      "problem": "is not saved",
+      "savedBytes": 0,
+      "from": "incoming",
+      "bytes": 2033911
+    }
+  ],
   "failed": [],
   "comment": []
 }

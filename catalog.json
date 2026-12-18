@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T16:29:19Z",
+  "updated": "2026-12-18T16:32:37Z",
   "source": "MISMO Manufacturing System",
-  "count": 130,
+  "count": 132,
   "products": [
     {
       "id": "decision-modeling-cop-white-paper-ability-to-repay",
@@ -45,6 +45,29 @@
           "file": "adverse-action-candidate-recommendation-5bfff5aab0.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/adverse-action-notice-dataset/adverse-action-candidate-recommendation-5bfff5aab0.zip",
           "bytes": 2374674
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "alta-title-commitment-dataset",
+      "title": "ALTA Title Commitment Dataset",
+      "summary": "The ALTA Title Commitment Dataset maps the information on an ALTA title commitment to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 4, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "ALTA Title Commitment 05.04.2023 vCR (XLSX)",
+          "file": "alta-title-commitment-05-04-2023-vcr.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/alta-title-commitment-dataset/alta-title-commitment-05-04-2023-vcr.xlsx",
+          "bytes": 5916147
         }
       ],
       "aliases": []
@@ -226,49 +249,6 @@
       "aliases": []
     },
     {
-      "id": "business-glossary-details",
-      "title": "Business Glossary Details",
-      "summary": "Business Glossary The MISMO Business Glossary is a business-friendly glossary of terms and definitions representing content from MISMO and non-MISMO sources. The glossary includes information about common business processes, business events, business terms, calculations, documents, forms and much more.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": null,
-      "membersOnly": false,
-      "libraryUrl": null,
-      "externalUrl": "https://resources.mismo.org/glossary/",
-      "purchaseUrl": null,
-      "files": [],
-      "aliases": [],
-      "externalLabel": "Open the Business Glossary",
-      "externalText": "Every term is searchable in the MISMO Business Glossary, open to everyone."
-    },
-    {
-      "id": "business-glossary-user-guide",
-      "title": "Business Glossary User Guide",
-      "summary": "The Business Glossary and associated User Guide was published as Final status on January 8, 2026. Recent updates incorporate terms from the MISMO Artificial Intelligence Glossary, key terminology related to Housing Counseling participants and practices, and terms associated with the MISMO Life of Loan Process Model related to Origination and Servicing.",
-      "category": null,
-      "version": null,
-      "status": null,
-      "published": null,
-      "license": 4,
-      "membersOnly": false,
-      "libraryUrl": "https://www.mismo.org/viewdocument/business-glossary",
-      "externalUrl": "https://resources.mismo.org/glossary/",
-      "purchaseUrl": null,
-      "files": [
-        {
-          "name": "Business Glossary User Guide 11.10.25 Final (ZIP)",
-          "file": "business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/business-glossary-user-guide/business-glossary-user-guide-11-10-25-final-f14c94b9ff.zip",
-          "bytes": 2163609
-        }
-      ],
-      "aliases": [],
-      "externalLabel": "Open the Business Glossary",
-      "externalText": "Every term is searchable in the MISMO Business Glossary, open to everyone."
-    },
-    {
       "id": "bwic-template-mapping-specification",
       "title": "BWIC Template and Mapping Specification",
       "summary": "The Bids Wanted in Competition (BWIC) template and mapping specification are in Candidate Recommendation Status which means that it has been thoroughly reviewed by a wide range of organizations and industry participants and is available for use across the industry.",
@@ -379,6 +359,29 @@
           "file": "closing-instructions-vcr-f-251ad0a144.zip",
           "url": "https://github.com/GitMISMO/work-products/releases/download/closing-instructions/closing-instructions-vcr-f-251ad0a144.zip",
           "bytes": 2034434
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "closing-protection-letter-dataset",
+      "title": "Closing Protection Letter Dataset",
+      "summary": "The Closing Protection Letter Dataset maps the information on a closing protection letter to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 4, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Closing Protection Letter 05.04.2023 vCR (XLSX)",
+          "file": "closing-protection-letter-05-04-2023-vcr.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/closing-protection-letter-dataset/closing-protection-letter-05-04-2023-vcr.xlsx",
+          "bytes": 3549774
         }
       ],
       "aliases": []
@@ -1024,6 +1027,29 @@
           "file": "fee-modernization-white-paper-cf26796f91.pdf",
           "url": "https://github.com/GitMISMO/work-products/releases/download/fee-modernization-white-paper/fee-modernization-white-paper-cf26796f91.pdf",
           "bytes": 579175
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "fee-sheet-dataset",
+      "title": "Fee Sheet Dataset",
+      "summary": "The Fee Sheet Dataset maps the information on a title and settlement fee sheet to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 16, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Fee Sheet 05.16.2023 vCR (XLSX)",
+          "file": "fee-sheet-05-16-2023-vcr.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/fee-sheet-dataset/fee-sheet-05-16-2023-vcr.xlsx",
+          "bytes": 2653925
         }
       ],
       "aliases": []
@@ -2974,10 +3000,10 @@
       "purchaseUrl": null,
       "files": [
         {
-          "name": "Title and Closing Dataset Specification 11.5.2026, with Order Dataset CP (ZIP)",
-          "file": "title-and-closing-dataset-specification-11-5-2026-cp-9a81b6de3a.zip",
-          "url": "https://github.com/GitMISMO/work-products/releases/download/title-order-dataset-specification-part-b/title-and-closing-dataset-specification-11-5-2026-cp-9a81b6de3a.zip",
-          "bytes": 18451119
+          "name": "Title and Closing Order Dataset Specification 10.19.26 CP (XLSX)",
+          "file": "title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/title-order-dataset-specification-part-b/title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
+          "bytes": 1732061
         }
       ],
       "aliases": []
@@ -3024,6 +3050,29 @@
           "file": "title-policy-dataset-specification-mapping-1-28-26-cr-d8444b7f79.xlsx",
           "url": "https://github.com/GitMISMO/work-products/releases/download/title-and-settlement-as-data-post-closing-title-policy/title-policy-dataset-specification-mapping-1-28-26-cr-d8444b7f79.xlsx",
           "bytes": 1547995
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "title-endorsements-dataset",
+      "title": "Title Endorsements Dataset",
+      "summary": "The Title Endorsements Dataset maps title insurance endorsement information to MISMO data points, so title companies, lenders and technology providers can exchange it as data. This version is dated May 17, 2023. It is one of MISMO’s Title and Closing Dataset Specifications, published at Candidate Recommendation status, and is also included in the full Title and Closing Dataset Specifications package.",
+      "category": "Datasets",
+      "version": null,
+      "status": "Candidate Recommendation",
+      "published": null,
+      "license": 4,
+      "membersOnly": false,
+      "libraryUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifica",
+      "externalUrl": null,
+      "purchaseUrl": null,
+      "files": [
+        {
+          "name": "Title Endorsements Dataset 05.17.2023 CR (XLSX)",
+          "file": "title-endorsements-dataset-05-17-2023-cr.xlsx",
+          "url": "https://github.com/GitMISMO/work-products/releases/download/title-endorsements-dataset/title-endorsements-dataset-05-17-2023-cr.xlsx",
+          "bytes": 2033911
         }
       ],
       "aliases": []
