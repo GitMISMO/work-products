@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:34:18Z",
+  "updated": "2026-12-18T16:34:48Z",
   "note": "Where each public work product file is served from (GitHub Releases). Written only by the Work Products workflow (.github/wp/releases.mjs).",
   "files": {
     "loan-estimate-mapping/revised-loan-estimate-mapping-cp-181db57004.zip": {
@@ -13,8 +13,8 @@
       "url": "https://github.com/GitMISMO/work-products/releases/download/title-order-dataset-specification-part-b/title-and-closing-order-dataset-specification-10-19-26-cp.xlsx",
       "bytes": 1732061,
       "sha256": "b84c40e938f559b24ca12fab2087b1dac1baa63ba1cfd69729e63eaff2acb2df",
-      "assetId": 901991305,
-      "at": "2026-12-18T16:34:11Z"
+      "assetId": 901993686,
+      "at": "2026-12-18T16:34:42Z"
     },
     "mortgage-insurance-activation-api/mismo-3-5-json-mi-activation-api-cr-57e20671ef.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/mortgage-insurance-activation-api/mismo-3-5-json-mi-activation-api-cr-57e20671ef.zip",
@@ -482,29 +482,29 @@
       "url": "https://github.com/GitMISMO/work-products/releases/download/alta-title-commitment-dataset/alta-title-commitment-05-04-2023-vcr.xlsx",
       "bytes": 5916147,
       "sha256": "4f93c50975501655efadf034127690dd960cd9ff89555a77bbc2a82e52aa4ae9",
-      "assetId": 901991415,
-      "at": "2026-12-18T16:34:13Z"
+      "assetId": 901993785,
+      "at": "2026-12-18T16:34:43Z"
     },
     "closing-protection-letter-dataset/closing-protection-letter-05-04-2023-vcr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/closing-protection-letter-dataset/closing-protection-letter-05-04-2023-vcr.xlsx",
       "bytes": 3549774,
       "sha256": "f3c86ae68f0a05fdb8ee4b416e6d01a8c0cb139a43054d8f8ef79346fa9fb60d",
-      "assetId": 901991588,
-      "at": "2026-12-18T16:34:14Z"
+      "assetId": 901993892,
+      "at": "2026-12-18T16:34:45Z"
     },
     "fee-sheet-dataset/fee-sheet-05-16-2023-vcr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/fee-sheet-dataset/fee-sheet-05-16-2023-vcr.xlsx",
       "bytes": 2653925,
       "sha256": "bb34a4c93ca2153a2eb625a0f464fc05a470a8360763b7f89ba6fb9461be493f",
-      "assetId": 901991726,
-      "at": "2026-12-18T16:34:16Z"
+      "assetId": 901993983,
+      "at": "2026-12-18T16:34:47Z"
     },
     "title-endorsements-dataset/title-endorsements-dataset-05-17-2023-cr.xlsx": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/title-endorsements-dataset/title-endorsements-dataset-05-17-2023-cr.xlsx",
       "bytes": 2033911,
       "sha256": "7d87a99b44b3854c6cd4846d94c9f8d0086e0bc5dcd6c9f078a3b6d946669240",
-      "assetId": 901991858,
-      "at": "2026-12-18T16:34:18Z"
+      "assetId": 901994099,
+      "at": "2026-12-18T16:34:48Z"
     },
     "industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip": {
       "url": "https://github.com/GitMISMO/work-products/releases/download/industry-loan-application-dataset-ilad-2-4-0/mismo-ilad-industry-loan-application-dataset-version-2-4-0-0-05b7bb5a38.zip",
